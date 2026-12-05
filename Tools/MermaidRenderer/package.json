@@ -1,0 +1,8 @@
+{
+  "name": "cx-rai-mermaid-renderer",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "mermaid": "12.2.0", "core-js": "3.51.0" },
+  "devDependencies": { "esbuild": "0.28.2", "@babel/core": "8.0.10", "@babel/preset-env": "8.0.7" }
+}

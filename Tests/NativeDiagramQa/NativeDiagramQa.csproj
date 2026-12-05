@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" />
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)' == ''">Debug</Configuration>
+    <Platform>x64</Platform>
+    <ProjectGuid>{153CFD18-3AE8-488C-B434-B4957867E728}</ProjectGuid>
+    <OutputType>AppContainerExe</OutputType>
+    <RootNamespace>NativeDiagramQa</RootNamespace>
+    <AssemblyName>NativeDiagramQa</AssemblyName>
+    <DefaultLanguage>en-US</DefaultLanguage>
+    <TargetPlatformIdentifier>UAP</TargetPlatformIdentifier>
+    <TargetPlatformVersion>10.0.19041.0</TargetPlatformVersion>
+    <TargetPlatformMinVersion>10.0.14393.0</TargetPlatformMinVersion>
+    <MinimumVisualStudioVersion>14</MinimumVisualStudioVersion>
+    <ProjectTypeGuids>{A5A43C5B-DE2A-4C0C-9213-0A381AF9435A};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <OutputPath>bin\x64\$(Configuration)\</OutputPath>
+    <PlatformTarget>x64</PlatformTarget>
+    <DefineConstants>DEBUG;TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <UseDotNetNativeToolchain>false</UseDotNetNativeToolchain>
+    <AppxPackageSigningEnabled>false</AppxPackageSigningEnabled>
+    <GenerateAppxPackageOnBuild>true</GenerateAppxPackageOnBuild>
+    <AppxBundle>Never</AppxBundle>
+    <AppxAutoIncrementPackageRevision>false</AppxAutoIncrementPackageRevision>
+    <RestoreProjectStyle>PackageReference</RestoreProjectStyle>
+  </PropertyGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml"><Generator>MSBuild:Compile</Generator></ApplicationDefinition>
+    <Compile Include="App.xaml.cs"><DependentUpon>App.xaml</DependentUpon></Compile>
+    <Compile Include="MainPage.cs" />
+    <Compile Include="BoundaryServices.cs" />
+    <Compile Include="..\..\CX RAI\Helpers\MermaidRenderer.cs"><Link>Production\MermaidRenderer.cs</Link></Compile>
+    <Compile Include="..\..\CX RAI\Helpers\MarkdownHelper.cs"><Link>Production\MarkdownHelper.cs</Link></Compile>
+    <Compile Include="..\..\CX RAI\Helpers\Mdl2ThemeResources.cs"><Link>Production\Mdl2ThemeResources.cs</Link></Compile>
+    <Compile Include="..\..\CX RAI\Helpers\MathFormulaRenderer.cs"><Link>Production\MathFormulaRenderer.cs</Link></Compile>
+    <Compile Include="..\..\CX RAI\Services\MaterialSymbols.cs"><Link>Production\MaterialSymbols.cs</Link></Compile>
+    <Compile Include="..\..\CX RAI\Services\MaterialSymbolPaths.g.cs"><Link>Production\MaterialSymbolPaths.g.cs</Link></Compile>
+    <Compile Include="..\..\CX RAI\Services\SafeWorkspacePolicy.cs"><Link>Production\SafeWorkspacePolicy.cs</Link></Compile>
+    <Compile Include="..\..\CX RAI\Services\SafeWorkspaceService.cs"><Link>Production\SafeWorkspaceService.cs</Link></Compile>
+    <Content Include="..\..\CX RAI\Assets\Mermaid\**\*"><Link>Assets\Mermaid\%(RecursiveDir)%(Filename)%(Extension)</Link></Content>
+    <Content Include="..\..\Tools\MermaidRenderer\cases.json"><Link>cases.json</Link></Content>
+    <Content Include="..\..\CX RAI\Assets\StoreLogo.scale-100.png"><Link>Assets\StoreLogo.png</Link></Content>
+    <Content Include="..\..\CX RAI\Assets\Square44x44Logo.scale-100.png"><Link>Assets\Square44x44Logo.png</Link></Content>
+    <Content Include="..\..\CX RAI\Assets\Square150x150Logo.scale-100.png"><Link>Assets\Square150x150Logo.png</Link></Content>
+    <AppxManifest Include="Package.appxmanifest" />
+    <PackageReference Include="Microsoft.NETCore.UniversalWindowsPlatform" Version="6.2.8" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+  <PropertyGroup><VisualStudioVersion>17.0</VisualStudioVersion></PropertyGroup>
+  <Import Project="$(MSBuildExtensionsPath)\Microsoft\WindowsXaml\v$(VisualStudioVersion)\Microsoft.Windows.UI.Xaml.CSharp.targets" />
+</Project>

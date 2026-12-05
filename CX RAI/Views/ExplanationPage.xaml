@@ -1,0 +1,16 @@
+<Page x:Class="CX_RAI.Views.ExplanationPage" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+        <StackPanel Padding="20">
+            <Button x:Name="InlineBackButton" Style="{StaticResource SettingsBackButtonStyle}" Click="BackButton_Click">
+                <StackPanel Orientation="Horizontal">
+                    <FontIcon Glyph="&#xE72B;" FontFamily="Segoe MDL2 Assets" FontSize="16" Margin="0,0,8,0"/>
+                    <TextBlock x:Uid="ExplanationPage_Text001" Text="返回对话" VerticalAlignment="Center"/>
+                </StackPanel>
+            </Button>
+            <TextBlock x:Uid="ExplanationPage_TitleTextBlock" x:Name="TitleTextBlock" Text="解释" FontSize="24" FontWeight="Bold" Margin="0,12,0,6"/>
+            <TextBlock x:Name="SelectedTextBlock" FontSize="15" FontWeight="SemiBold" TextWrapping="Wrap" Margin="0,0,0,12" Visibility="Collapsed"/>
+            <TextBlock x:Uid="ExplanationPage_StatusTextBlock" x:Name="StatusTextBlock" Text="正在加载解释..." FontSize="14" Foreground="Gray" TextWrapping="Wrap" Margin="0,0,0,12"/>
+            <StackPanel x:Name="ContentPanel"/>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

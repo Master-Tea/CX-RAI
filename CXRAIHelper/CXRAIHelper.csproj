@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <Import Project="..\Shared\RemoteWindowsSdk.props" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6B2C9F4E-3D1A-4C5B-9E7F-1A2B3C4D5E6F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CXRAIHelper</RootNamespace>
+    <AssemblyName>CXRAIHelper</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>CXRAIHelper.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Shared\RemoteDeviceSnapshot.cs"><Link>Shared\RemoteDeviceSnapshot.cs</Link></Compile>
+    <Compile Include="..\Shared\RemoteSnapshotStore.cs"><Link>Shared\RemoteSnapshotStore.cs</Link></Compile>
+    <Compile Include="..\Shared\RemoteCredentialPolicy.cs"><Link>Shared\RemoteCredentialPolicy.cs</Link></Compile>
+    <Compile Include="..\Shared\RemoteHeartbeatAgent.cs"><Link>Shared\RemoteHeartbeatAgent.cs</Link></Compile>
+    <Compile Include="..\Shared\DesktopRuntimeConfig.cs"><Link>Shared\DesktopRuntimeConfig.cs</Link></Compile>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Runtime" />
+    <Reference Include="System.Runtime.WindowsRuntime"><HintPath>$(SystemRoot)\Microsoft.NET\Framework\v4.0.30319\System.Runtime.WindowsRuntime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Windows"><HintPath>$(WindowsSdkMetadataPath)</HintPath><IsWinMDFile>true</IsWinMDFile><Private>false</Private></Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="UIAutomationClient" />
+    <Reference Include="UIAutomationTypes" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="NativeBackdropController.cs" />
+    <Compile Include="HelperUiText.cs" />
+    <Compile Include="..\Shared\UiLanguagePolicy.cs"><Link>Shared\UiLanguagePolicy.cs</Link></Compile>
+    <Compile Include="..\Shared\EnglishUiCatalog.cs"><Link>Shared\EnglishUiCatalog.cs</Link></Compile>
+    <Compile Include="AutomaticUpdateAgent.cs" />
+    <Compile Include="UpdatePackageVerifier.cs" />
+    <Compile Include="..\Shared\UpdatePolicy.cs"><Link>Shared\UpdatePolicy.cs</Link></Compile>
+    <Compile Include="RemoteDeviceMonitor.cs" />
+    <Compile Include="RemoteDirectoryInspector.cs" />
+    <Compile Include="..\Shared\RemoteDirectoryIdentity.cs"><Link>Shared\RemoteDirectoryIdentity.cs</Link></Compile>
+    <Compile Include="AppLifetimeMonitor.cs" />
+    <Compile Include="ResidentWorkerConnection.cs" />
+    <Compile Include="DesktopRuntime.cs" />
+    <Compile Include="ResidentShellViewController.cs" />
+    <Compile Include="HelperTaskbarIdentity.cs" />
+    <Compile Include="CommandEngine.cs" />
+    <Compile Include="SelectionFeatures.cs" />
+    <Compile Include="SelectionClipboardPolicy.cs" />
+    <Compile Include="SelectionIpcSignal.cs" />
+    <Compile Include="DesktopPet.cs" />
+    <Compile Include="QuickAskEntry.cs" />
+    <Compile Include="..\Shared\QuickAskDraftName.cs"><Link>Shared\QuickAskDraftName.cs</Link></Compile>
+    <Compile Include="..\Shared\QuickAskEntries.cs"><Link>Shared\QuickAskEntries.cs</Link></Compile>
+    <Compile Include="TeaMotion.cs" />
+    <Compile Include="..\Shared\TeaAppearance.cs"><Link>Shared\TeaAppearance.cs</Link></Compile>
+    <EmbeddedResource Include="Assets\Tea\*.png"><LogicalName>CXRAI.Tea.%(Filename).png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Dumpling\*.png"><LogicalName>CXRAI.Dumpling.%(Filename).png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Pixel\*.png"><LogicalName>CXRAI.Pixel.%(Filename).png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Summer\*.png"><LogicalName>CXRAI.Summer.%(Filename).png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Dragon\*.png"><LogicalName>CXRAI.Dragon.%(Filename).png</LogicalName></EmbeddedResource>
+    <None Include="app.manifest" />
+    <Resource Include="CXRAIHelper.ico" />
+    <EmbeddedResource Include="..\Shared\Localization\English.xml"><LogicalName>CXRAI.Localization.English.xml</LogicalName></EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

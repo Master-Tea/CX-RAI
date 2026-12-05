@@ -1,0 +1,79 @@
+Copyright Google LLC. Material Design icons and symbols.
+
+[
+  {
+    "name": "description",
+    "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/description/materialsymbolsoutlined/description_24px.svg",
+    "sha256": "65e2c1ac1ca2d0a894c8d8d89e530cb5df940d7ff0effbeb8c5f4b234a477670"
+  },
+  {
+    "name": "image",
+    "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/image/materialsymbolsoutlined/image_24px.svg",
+    "sha256": "529a1c66444e63ab1425fbf7b354a8c6e284aee654a0fc9b05df44b9cf7c7269"
+  },
+  {
+    "name": "extension",
+    "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/extension/materialsymbolsoutlined/extension_24px.svg",
+    "sha256": "f185d23e1c8c6efb3374f178acf4567f27e84326a4ae78990fab7f00580edcd1"
+  },
+  {
+    "name": "psychology",
+    "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/psychology/materialsymbolsoutlined/psychology_24px.svg",
+    "sha256": "64747d169fd8fbf7e452609d30f5a3c47bc5edf03d71d6741f66c0fc4f4b0601"
+  },
+  {
+    "name": "language",
+    "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/language/materialsymbolsoutlined/language_24px.svg",
+    "sha256": "7bef4e741ed558c37c166b8f06c7abbc7c964e100057f6c725a7be40809113b0"
+  },
+  {
+    "name": "computer",
+    "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/computer/materialsymbolsoutlined/computer_24px.svg",
+    "sha256": "e341b4ac9d81fd291cbe6cc6dce3b0b367f500837460b4962e7fdb9686edd792"
+  },
+  {
+    "name": "compress",
+    "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/compress/materialsymbolsoutlined/compress_24px.svg",
+    "sha256": "d91417ab3daa281ded6ef290b8f599fccd13d2ecb27283ddd0aa8242a356bbd7"
+  },
+  {
+    "name": "autorenew",
+    "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/autorenew/materialsymbolsoutlined/autorenew_24px.svg",
+    "sha256": "6a5cb4b60a70d126a19bdcf8deeca0be97d4a2133ac65ed54424892f0046e7f9"
+  },
+  {
+    "name": "table_chart",
+    "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/table_chart/materialsymbolsoutlined/table_chart_24px.svg",
+    "sha256": "313d38c549f6ff6952d716c83f375282bb010af61eb48a4d7740d952bee51ef9"
+  },
+  {
+    "name": "slideshow",
+    "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/slideshow/materialsymbolsoutlined/slideshow_24px.svg",
+    "sha256": "780477258bfa517cc6a77788aff8c9c3ee0226c75f60ec63df8d1381e3716283"
+  },
+  {
+    "name": "info",
+    "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/info/materialsymbolsoutlined/info_24px.svg",
+    "sha256": "33c77c7a4f193445d0136b970ad4b5a80ba8cc340603465d4cb46a1f8abec4ec"
+  },
+  {
+    "name": "desktop_windows",
+    "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/desktop_windows/materialsymbolsoutlined/desktop_windows_24px.svg",
+    "sha256": "b226ae01b3c9b9a4267560caa401ea34cb066c9dd756fa63552ac5d4b6f3175c"
+  },
+  {
+    "name": "terminal",
+    "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/terminal/materialsymbolsoutlined/terminal_24px.svg",
+    "sha256": "02d50185ce66a04950f8b7eed976005aec13442b818e693247c2d3a791febaa8"
+  },
+  {
+    "name": "arrow_back",
+    "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/arrow_back/materialsymbolsoutlined/arrow_back_24px.svg",
+    "sha256": "bf55d4c9579f814d48fc03045f1098b1eb4d2f86f479dcc82c18ef521b957e62"
+  },
+  {
+    "name": "smart_toy",
+    "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/smart_toy/materialsymbolsoutlined/smart_toy_24px.svg",
+    "sha256": "60aaad055401e813e6c849f43bfbea7a30198d2dcdc1caf23a5e2a64d7d97651"
+  }
+]

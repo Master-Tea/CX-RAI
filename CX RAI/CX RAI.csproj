@@ -1,0 +1,693 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProjectGuid>{584D6954-8482-46DE-864C-34606851438B}</ProjectGuid>
+    <OutputType>AppContainerExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CX_RAI</RootNamespace>
+    <AssemblyName>CX RAI</AssemblyName>
+    <DefaultLanguage>zh-cn</DefaultLanguage>
+    <TargetPlatformIdentifier>UAP</TargetPlatformIdentifier>
+    <TargetPlatformVersion Condition=" '$(TargetPlatformVersion)' == '' ">10.0.19041.0</TargetPlatformVersion>
+    <TargetPlatformMinVersion>10.0.14393.0</TargetPlatformMinVersion>
+    <MinimumVisualStudioVersion>14</MinimumVisualStudioVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{A5A43C5B-DE2A-4C0C-9213-0A381AF9435A};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <WindowsXamlEnableOverview>true</WindowsXamlEnableOverview>
+    <PackageCertificateKeyFile>
+    </PackageCertificateKeyFile>
+    <PackageCertificateThumbprint>398AC054219A8089BB8F98E7E0C55AA6054C3866</PackageCertificateThumbprint>
+    <AppxPackageSigningEnabled>True</AppxPackageSigningEnabled>
+    <GenerateAppInstallerFile>False</GenerateAppInstallerFile>
+    <AppxPackageSigningTimestampDigestAlgorithm>SHA256</AppxPackageSigningTimestampDigestAlgorithm>
+    <AppxAutoIncrementPackageRevision>False</AppxAutoIncrementPackageRevision>
+    <GenerateTestArtifacts>True</GenerateTestArtifacts>
+    <AppxBundle>Always</AppxBundle>
+    <AppxBundlePlatforms>x86|x64</AppxBundlePlatforms>
+    <!-- Both selectable languages must be installed even when Windows prunes optional language packs. -->
+    <AppxBundleAutoResourcePackageQualifiers>Scale|DXFeatureLevel</AppxBundleAutoResourcePackageQualifiers>
+    <HoursBetweenUpdateChecks>0</HoursBetweenUpdateChecks>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Platform)' == 'ARM'">
+    <!-- Windows 10 Mobile 不支持 fullTrustProcess/runFullTrust：ARM 包必须使用
+         Package.Mobile.appxmanifest（不含桌面扩展），且不能进入桌面 appxbundle
+         （bundle 要求所有包清单 Capabilities 完全一致），因此 ARM 构建产出单个 appx。 -->
+    <AppxBundle>Never</AppxBundle>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <Optimize>true</Optimize>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+    <UseDotNetNativeToolchain>false</UseDotNetNativeToolchain>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|ARM'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\ARM\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>ARM</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|ARM'">
+    <OutputPath>bin\ARM\Release\</OutputPath>
+    <DefineConstants>TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <Optimize>true</Optimize>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>ARM</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+    <!-- .NET Native（ilc 1.7.6）在 Mcg transform 阶段对 1.5.x 代码内部错误崩溃，
+         只能使用 CoreCLR（WP 安装时需先装 CoreRuntime.1.1 依赖）。 -->
+    <UseDotNetNativeToolchain>false</UseDotNetNativeToolchain>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|ARM64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\ARM64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>ARM64</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+    <UseDotNetNativeToolchain>false</UseDotNetNativeToolchain>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|ARM64'">
+    <OutputPath>bin\ARM64\Release\</OutputPath>
+    <DefineConstants>TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <Optimize>true</Optimize>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>ARM64</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+    <UseDotNetNativeToolchain>false</UseDotNetNativeToolchain>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <Optimize>true</Optimize>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+    <UseDotNetNativeToolchain>false</UseDotNetNativeToolchain>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RestoreProjectStyle>PackageReference</RestoreProjectStyle>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Shared\RemoteWebAuthorization.cs"><Link>Shared\RemoteWebAuthorization.cs</Link></Compile>
+    <Compile Include="..\Shared\RemoteDirectoryIdentity.cs"><Link>Shared\RemoteDirectoryIdentity.cs</Link></Compile>
+    <Compile Include="..\Shared\RemoteDeviceSnapshot.cs"><Link>Shared\RemoteDeviceSnapshot.cs</Link></Compile>
+    <Compile Include="..\Shared\RemoteSnapshotStore.cs"><Link>Shared\RemoteSnapshotStore.cs</Link></Compile>
+    <Compile Include="..\Shared\RemoteCredentialPolicy.cs"><Link>Shared\RemoteCredentialPolicy.cs</Link></Compile>
+    <Compile Include="..\Shared\RemoteHeartbeatAgent.cs"><Link>Shared\RemoteHeartbeatAgent.cs</Link></Compile>
+    <Compile Include="..\Shared\DesktopRuntimeConfig.cs"><Link>Shared\DesktopRuntimeConfig.cs</Link></Compile>
+    <Content Include="Assets\Skills\cx-rai-ui.md" />
+    <Content Include="Assets\Skills\documents.md" />
+    <Content Include="Assets\OfficeSkills\*.zip" />
+    <Content Include="Assets\OfficeSkills\sources.json" />
+    <Content Include="Assets\Skills\image_generation.md" />
+    <Content Include="Assets\Skills\local-tools.md" />
+    <Content Include="Assets\Skills\memory.md" />
+    <Content Include="Assets\Skills\humanizer.md" />
+    <Content Include="Assets\Skills\ponytail.md" />
+    <Content Include="Assets\Skills\ponytail-review.md" />
+    <Content Include="Assets\Skills\ponytail-audit.md" />
+    <Content Include="Assets\Skills\ponytail-debt.md" />
+    <Content Include="Assets\Skills\ponytail-gain.md" />
+    <Content Include="Assets\Skills\ponytail-help.md" />
+    <Content Include="Assets\Skills\THIRD-PARTY-NOTICES.txt" />
+    <Content Include="Assets\Skills\presentations.md" />
+    <Content Include="Assets\Skills\rai-product.md" />
+    <Content Include="Assets\Skills\rai-web-ui.md" />
+    <Content Include="Assets\Skills\spreadsheets.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Models\ServerConfig.cs" />
+    <Compile Include="Models\CustomApiConfig.cs" />
+    <Compile Include="Models\ChatFolder.cs" />
+    <Compile Include="Models\LoginDevice.cs" />
+    <Compile Include="Models\MembershipInfo.cs" />
+    <Compile Include="Models\SessionInfo.cs" />
+    <Compile Include="Services\UserAvatarPresenter.cs" />
+    <Compile Include="Services\DiagnosticLog.cs" />
+    <Compile Include="Services\UserActivityLog.cs" />
+    <Compile Include="Services\UserActivityUi.cs" />
+    <Compile Include="Services\DiagnosticPolicy.cs" />
+    <Compile Include="Services\DiagnosticRecord.cs" />
+    <Compile Include="Services\DiagnosticTransport.cs" />
+    <Compile Include="Services\DiagnosticTrace.cs" />
+    <Compile Include="Services\ChatTurnDiagnostics.cs" />
+    <Compile Include="Services\StreamDiagnostics.cs" />
+    <Compile Include="Services\DiagnosticStreamScope.cs" />
+    <Compile Include="Services\DeveloperRequestDiagnostics.cs" />
+    <Compile Include="Controls\ChatInputTextBox.cs" />
+    <Compile Include="Services\AccentColorService.cs" />
+    <Compile Include="Services\AppThemeService.cs" />
+    <Compile Include="Services\UiStylePolicy.cs" />
+    <Compile Include="Services\UiStyleService.cs" />
+    <Compile Include="Services\Mdl2ControlStyles.cs" />
+    <Compile Include="Services\Mdl2Presentation.cs" />
+    <Compile Include="Services\ThemeCompatibilityService.cs" />
+    <Compile Include="Services\BackgroundPersonalizationService.cs" />
+    <Compile Include="Services\FileLibraryService.cs" />
+    <Compile Include="Services\QrLoginAttempt.cs" />
+    <Compile Include="Services\QrLoginCode.cs" />
+    <Compile Include="Services\QrApprovalAttempt.cs" />
+    <Compile Include="Services\QrCameraScanner.cs" />
+    <Compile Include="Services\UiText.cs" />
+    <Compile Include="Services\WallpaperBackdropInterop.cs" />
+    <Compile Include="..\Shared\UiLanguagePolicy.cs"><Link>Shared\UiLanguagePolicy.cs</Link></Compile>
+    <Compile Include="..\Shared\EnglishUiCatalog.cs"><Link>Shared\EnglishUiCatalog.cs</Link></Compile>
+    <Compile Include="Views\FileLibraryPage.cs">
+      <DependentUpon>FileLibraryPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Services\SharedConversationService.cs" />
+    <Compile Include="Services\AuthService.cs" />
+    <Compile Include="Services\BaselinePromptService.cs" />
+    <Compile Include="Services\PromptPolicy.cs" />
+    <Compile Include="Services\ResearchOptions.cs" />
+    <Compile Include="Services\ChatPresentationPolicy.cs" />
+    <Compile Include="Services\InteractiveVisualPolicy.cs" />
+    <Compile Include="Services\ToolActivityState.cs" />
+    <Compile Include="Services\MaterialSymbols.cs" />
+    <Compile Include="Services\MaterialSymbolPaths.g.cs" />
+    <Compile Include="Services\SafeWorkspacePolicy.cs" />
+    <Compile Include="Services\SafeWorkspaceService.cs" />
+    <Compile Include="Services\ArtifactDelivery.cs" />
+    <Compile Include="Helpers\MermaidRenderer.cs" />
+    <Compile Include="Views\ChatPage.LiveTurns.cs" />
+    <Compile Include="Services\AttachmentCacheStore.cs" />
+    <Compile Include="Services\AttachmentCacheService.cs" />
+    <Compile Include="Services\InterruptedTurnArchive.cs" />
+    <Compile Include="Services\ChatService.InterruptedTurns.cs" />
+    <Compile Include="Services\ToolActivityArchive.cs" />
+    <Compile Include="Services\ChatService.ToolHistory.cs" />
+    <Compile Include="Services\ResearchProgressState.cs" />
+    <Compile Include="Views\ResearchProgressCard.cs" />
+    <Compile Include="Views\ResearchSettingsDialog.cs" />
+    <Compile Include="Services\SkillModePolicy.cs" />
+    <Compile Include="Services\OpenCodeEdit.cs" />
+    <Compile Include="Services\OfficeSkillResources.cs" />
+    <Compile Include="Services\AgentFileTools.cs" />
+    <Compile Include="Services\PromptCachePolicy.cs" />
+    <Compile Include="Services\LocalSkillService.cs" />
+    <Compile Include="Services\SkillRegistryService.cs" />
+    <Compile Include="Services\SkillPresentationPolicy.cs" />
+    <Compile Include="Services\SkillPromptPolicy.cs" />
+    <Compile Include="Services\SkillMentionPolicy.cs" />
+    <Compile Include="Services\ConversationShareService.cs" />
+    <Compile Include="Services\ConversationSharePolicy.cs" />
+    <Compile Include="Services\ChatService.cs" />
+    <Compile Include="Services\ChatService.SessionCache.cs" />
+    <Compile Include="Services\ChatService.CustomSync.cs" />
+    <Compile Include="Services\SessionMessageCache.cs" />
+    <Compile Include="Services\SessionResponsePolicy.cs" />
+    <Compile Include="Services\SessionSnapshotCache.cs" />
+    <Compile Include="Services\SidebarSwipeGesture.cs" />
+    <Compile Include="Services\StartupPreloadBudget.cs" />
+    <Compile Include="Services\CxRemoteControlService.cs" />
+    <Compile Include="Services\NativeConversationService.cs" />
+    <Compile Include="..\Shared\NativeConversationLink.cs"><Link>Shared\NativeConversationLink.cs</Link></Compile>
+    <Compile Include="Services\IsolatedStreamHandler.cs" />
+    <Compile Include="Services\SseLineReader.cs" />
+    <Compile Include="Services\ResumableChatReader.cs" />
+    <Compile Include="Services\TaskCancellation.cs" />
+    <Compile Include="Services\StreamTextReveal.cs" />
+    <Compile Include="Services\CompatibleContentDialog.cs" />
+    <Compile Include="Services\ContextCompressionService.cs" />
+    <Compile Include="Services\CrfConversationService.cs" />
+    <Compile Include="Services\CrfSignatureService.cs" />
+    <Compile Include="Services\ConversationExportService.cs" />
+    <Compile Include="Services\CustomLocalChatService.cs" />
+    <Compile Include="Services\LocalComputerService.cs" />
+    <Compile Include="Services\OfficialTools.cs" />
+    <Compile Include="Services\DocumentTextExtractor.cs" />
+    <Compile Include="Services\DocumentWriter.cs" />
+    <Compile Include="Services\CommandBridgeService.cs" />
+    <Compile Include="Services\SelectionBridgeService.cs" />
+    <Compile Include="Services\EndpointSwitchService.cs" />
+    <Compile Include="Services\ApiRequestHelper.cs" />
+    <Compile Include="Services\ChatMediaUri.cs" />
+    <Compile Include="Services\KeepAliveService.cs" />
+    <Compile Include="Services\PetBridgeService.cs" />
+    <Compile Include="Services\PetChatterService.cs" />
+    <Compile Include="Services\DesktopRuntimePublisher.cs" />
+    <Compile Include="Services\SettingsToolService.cs" />
+    <Compile Include="Services\ToolCallEngine.cs" />
+    <Compile Include="Services\ChatWindowService.cs" />
+    <Compile Include="Services\ClientIdentity.cs" />
+    <Compile Include="Services\DeviceCompatibilityService.cs" />
+    <Compile Include="Services\ChatFolderService.cs" />
+    <Compile Include="Services\DeviceService.cs" />
+    <Compile Include="Services\MembershipService.cs" />
+    <Compile Include="Services\NavigationService.cs" />
+    <Compile Include="Services\ReplyNotificationService.cs" />
+    <Compile Include="Services\ShareTargetService.cs" />
+    <Compile Include="..\Shared\QuickAskDraftName.cs"><Link>Shared\QuickAskDraftName.cs</Link></Compile>
+    <Compile Include="..\Shared\QuickAskEntries.cs"><Link>Shared\QuickAskEntries.cs</Link></Compile>
+    <Compile Include="Services\QuickAskFormats.cs" />
+    <Compile Include="Services\QuickAskRename.cs" />
+    <Compile Include="Views\QuickAskDialog.cs" />
+    <Compile Include="Views\QuickAskLocal.cs" />
+    <Compile Include="Views\QuickAskRedaction.cs" />
+    <Compile Include="Services\SettingsBackupService.cs" />
+    <Compile Include="Services\SettingsSearchService.cs" />
+    <Compile Include="Services\SuspendedChatStateService.cs" />
+    <Compile Include="Services\Windows11VisualStyleService.cs" />
+    <Compile Include="Services\MaterialEffectService.cs" />
+    <Compile Include="Services\PointerLightService.cs" />
+    <Compile Include="Services\PointerLightInteraction.cs" />
+    <Compile Include="Services\CompatibleEffectPixels.cs" />
+    <Compile Include="Services\CompatibleMaterialRenderer.cs" />
+    <Compile Include="Services\AttachmentReplyPolicy.cs" />
+    <Compile Include="Services\ForcedBackdropBrush.cs" />
+    <Compile Include="Services\LiveDesktopBackdrop.cs" />
+    <Compile Include="Services\NativeHostBackdrop.cs" />
+    <Compile Include="Services\UpdateCheckService.cs" />
+    <Compile Include="Services\AutomaticUpdateService.cs" />
+    <Compile Include="..\Shared\UpdatePolicy.cs"><Link>Shared\UpdatePolicy.cs</Link></Compile>
+    <Compile Include="..\Shared\TeaAppearance.cs"><Link>Shared\TeaAppearance.cs</Link></Compile>
+    <Compile Include="Views\LoginPage.xaml.cs">
+      <DependentUpon>LoginPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\LoginRegisterPage.xaml.cs">
+      <DependentUpon>LoginRegisterPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\StartupPage.xaml.cs">
+      <DependentUpon>StartupPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\FirstLightGuide.xaml.cs">
+      <DependentUpon>FirstLightGuide.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\MainPage.QrApproval.cs" />
+    <Compile Include="Views\MainPage.SidebarPerformance.cs" />
+    <Compile Include="Views\MainPage.Mdl2.cs" />
+    <Compile Include="Views\MainPage.CompactSidebar.cs" />
+    <Compile Include="Views\WorkspacePaneResize.cs" />
+    <Compile Include="Views\MainPage.Mdl2GroupAnimations.cs" />
+    <Compile Include="Views\MainPage.xaml.cs">
+      <DependentUpon>MainPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ChatPage.xaml.cs">
+      <DependentUpon>ChatPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ChatPage.PresentationCache.cs" />
+    <Compile Include="Views\ChatPage.Appearance.cs" />
+    <Compile Include="Views\ChatPage.StreamOwnership.cs" />
+    <Compile Include="Views\ChatPage.ClipboardSuggestion.cs" />
+    <Compile Include="Views\ChatPage.Attachments.cs" />
+    <Compile Include="Views\ChatPage.ComposerMenus.cs" />
+    <Compile Include="Views\ChatPage.ToolActivities.cs" />
+    <Compile Include="Views\SettingsFrameCache.cs" />
+    <Compile Include="Views\SettingsCachePlaceholderPage.xaml.cs">
+      <DependentUpon>SettingsCachePlaceholderPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ExplanationPage.xaml.cs">
+      <DependentUpon>ExplanationPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SettingsPage.xaml.cs">
+      <DependentUpon>SettingsPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SettingsGeneralPage.xaml.cs">
+      <DependentUpon>SettingsGeneralPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SettingsCustomApiPage.xaml.cs">
+      <DependentUpon>SettingsCustomApiPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SettingsPersonalizationPage.xaml.cs">
+      <DependentUpon>SettingsPersonalizationPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SettingsMemoryPage.xaml.cs">
+      <DependentUpon>SettingsMemoryPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SettingsAccountPage.xaml.cs">
+      <DependentUpon>SettingsAccountPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SettingsDevicesPage.xaml.cs">
+      <DependentUpon>SettingsDevicesPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SettingsNotificationsPage.xaml.cs">
+      <DependentUpon>SettingsNotificationsPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SettingsSkillPage.xaml.cs">
+      <DependentUpon>SettingsSkillPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SettingsStoragePage.xaml.cs">
+      <DependentUpon>SettingsStoragePage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SettingsDesktopPage.xaml.cs">
+      <DependentUpon>SettingsDesktopPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SettingsServerPage.xaml.cs">
+      <DependentUpon>SettingsServerPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SettingsAboutPage.xaml.cs">
+      <DependentUpon>SettingsAboutPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ManualUpdateControl.xaml.cs">
+      <DependentUpon>ManualUpdateControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SettingsPageNavigation.cs" />
+    <Compile Include="Services\RuntimeModelCatalog.cs" />
+    <Compile Include="Services\AdminRuntimeService.cs" />
+    <Compile Include="Views\ChatPage.ModelControls.cs" />
+    <Compile Include="Views\ChatPage.ChatFlow.cs" />
+    <Compile Include="Views\ChatPage.WebChatFlow.cs" />
+    <Compile Include="Views\ChatPage.DecisionControls.cs" />
+    <Compile Include="Views\ChatPage.DecisionWorkspace.cs" />
+    <Compile Include="Views\ChatPage.AttachmentCards.cs" />
+    <Compile Include="Views\SettingsAdminPage.cs"><DependentUpon>SettingsAdminPage.xaml</DependentUpon></Compile>
+    <Compile Include="Converters\BoolToVisibilityConverter.cs" />
+    <Compile Include="Helpers\MarkdownHelper.cs" />
+    <Compile Include="Helpers\Mdl2ThemeResources.cs" />
+    <Compile Include="Helpers\MathFormulaRenderer.cs" />
+    <Compile Include="Helpers\MessageSelectionHost.cs" />
+    <Compile Include="Helpers\SessionDateHelper.cs" />
+    <Compile Include="Helpers\FileIconHelper.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppxManifest Include="Package.appxmanifest" Condition="'$(Platform)' != 'ARM' and '$(Platform)' != 'ARM64'">
+      <SubType>Designer</SubType>
+    </AppxManifest>
+    <AppxManifest Include="Package.Mobile.appxmanifest" Condition="'$(Platform)' == 'ARM' or '$(Platform)' == 'ARM64'">
+      <SubType>Designer</SubType>
+    </AppxManifest>
+    <None Include="CX RAI_TemporaryKey.pfx" />
+    <None Include="CX-RAI-MasterTea.pfx" />
+    <None Include="CX-WeChatFile.pfx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Assets\LargeTile.scale-100.png" />
+    <Content Include="Assets\FirstLight\saturn.jpg" />
+    <Content Include="Assets\FirstLight\onboarding-saturn.png" />
+    <Content Include="Assets\PetStyles\*.png" />
+    <Content Include="Assets\LargeTile.scale-125.png" />
+    <Content Include="Assets\LargeTile.scale-150.png" />
+    <Content Include="Assets\LargeTile.scale-200.png" />
+    <Content Include="Assets\LargeTile.scale-400.png" />
+    <Content Include="Assets\SmallTile.scale-100.png" />
+    <Content Include="Assets\SmallTile.scale-125.png" />
+    <Content Include="Assets\SmallTile.scale-150.png" />
+    <Content Include="Assets\SmallTile.scale-200.png" />
+    <Content Include="Assets\SmallTile.scale-400.png" />
+    <Content Include="Assets\SplashScreen.scale-100.png" />
+    <Content Include="Assets\SplashScreen.scale-125.png" />
+    <Content Include="Assets\SplashScreen.scale-150.png" />
+    <Content Include="Assets\SplashScreen.scale-400.png" />
+    <Content Include="Assets\Square150x150Logo.scale-100.png" />
+    <Content Include="Assets\Square150x150Logo.scale-125.png" />
+    <Content Include="Assets\Square150x150Logo.scale-150.png" />
+    <Content Include="Assets\Square150x150Logo.scale-400.png" />
+    <Content Include="Assets\Square44x44Logo.altform-lightunplated_targetsize-16.png" />
+    <Content Include="Assets\Square44x44Logo.altform-lightunplated_targetsize-24.png" />
+    <Content Include="Assets\Square44x44Logo.altform-lightunplated_targetsize-256.png" />
+    <Content Include="Assets\Square44x44Logo.altform-lightunplated_targetsize-32.png" />
+    <Content Include="Assets\Square44x44Logo.altform-lightunplated_targetsize-48.png" />
+    <Content Include="Assets\Square44x44Logo.altform-unplated_targetsize-16.png" />
+    <Content Include="Assets\Square44x44Logo.altform-unplated_targetsize-256.png" />
+    <Content Include="Assets\Square44x44Logo.altform-unplated_targetsize-32.png" />
+    <Content Include="Assets\Square44x44Logo.altform-unplated_targetsize-48.png" />
+    <Content Include="Assets\Square44x44Logo.scale-100.png" />
+    <Content Include="Assets\Square44x44Logo.scale-125.png" />
+    <Content Include="Assets\Square44x44Logo.scale-150.png" />
+    <Content Include="Assets\Square44x44Logo.scale-400.png" />
+    <Content Include="Assets\Square44x44Logo.targetsize-16.png" />
+    <Content Include="Assets\Square44x44Logo.targetsize-24.png" />
+    <Content Include="Assets\Square44x44Logo.targetsize-256.png" />
+    <Content Include="Assets\Square44x44Logo.targetsize-32.png" />
+    <Content Include="Assets\Square44x44Logo.targetsize-48.png" />
+    <Content Include="Assets\StoreLogo.scale-100.png" />
+    <Content Include="Assets\StoreLogo.scale-125.png" />
+    <Content Include="Assets\StoreLogo.scale-150.png" />
+    <Content Include="Assets\StoreLogo.scale-200.png" />
+    <Content Include="Assets\StoreLogo.scale-400.png" />
+    <Content Include="Assets\Wide310x150Logo.scale-100.png" />
+    <Content Include="Assets\Wide310x150Logo.scale-125.png" />
+    <Content Include="Assets\Wide310x150Logo.scale-150.png" />
+    <Content Include="Assets\Wide310x150Logo.scale-400.png" />
+    <Content Include="Properties\Default.rd.xml" />
+    <Content Include="Assets\LockScreenLogo.scale-200.png" />
+    <Content Include="Assets\SplashScreen.scale-200.png" />
+    <Content Include="Assets\Square150x150Logo.scale-200.png" />
+    <Content Include="Assets\Square44x44Logo.scale-200.png" />
+    <Content Include="Assets\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="Assets\Wide310x150Logo.scale-200.png" />
+    <Content Include="Assets\CRF ICON.png" />
+    <Content Include="Assets\MaterialSymbols\*" />
+    <Content Include="Assets\Mermaid\*" />
+    <Content Include="Assets\ThirdParty\manifest.json" />
+    <Content Include="Assets\ThirdParty\texts\*.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+    <Page Include="Themes\Current.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\Mdl2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\LoginPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\LoginRegisterPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\StartupPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\FirstLightGuide.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\MainPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\ChatPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\ExplanationPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\FileLibraryPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SettingsCachePlaceholderPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SettingsPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SettingsGeneralPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SettingsCustomApiPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SettingsPersonalizationPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SettingsMemoryPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SettingsAccountPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SettingsDevicesPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SettingsNotificationsPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SettingsSkillPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SettingsStoragePage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SettingsDesktopPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SettingsAdminPage.xaml"><Generator>MSBuild:Compile</Generator><SubType>Designer</SubType></Page>
+    <Page Include="Views\SettingsServerPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SettingsAboutPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\ManualUpdateControl.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="PptxSkeleton.zip" />
+    <EmbeddedResource Include="..\Shared\Localization\English.xml"><LogicalName>CXRAI.Localization.English.xml</LogicalName></EmbeddedResource>
+    <PRIResource Include="Strings\zh-CN\Resources.resw" />
+    <PRIResource Include="Strings\en-US\Resources.resw" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Windows.ApplicationModel.FullTrustAppContract">
+      <HintPath>$(MSBuildProgramFiles32)\Windows Kits\10\References\$(TargetPlatformVersion)\Windows.ApplicationModel.FullTrustAppContract\1.0.0.0\Windows.ApplicationModel.FullTrustAppContract.winmd</HintPath>
+      <IsWinMDFile>true</IsWinMDFile>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETCore.UniversalWindowsPlatform">
+      <Version>6.2.8</Version>
+    </PackageReference>
+    <PackageReference Include="ZXing.Net">
+      <Version>0.16.11</Version>
+    </PackageReference>
+    <PackageReference Include="Newtonsoft.Json">
+      <Version>13.0.3</Version>
+    </PackageReference>
+    <PackageReference Include="System.ValueTuple">
+      <Version>4.5.0</Version>
+    </PackageReference>
+    <PackageReference Include="Win2D.uwp">
+      <Version>1.23.0</Version>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.2849.39" GeneratePathProperty="true" ExcludeAssets="all" PrivateAssets="all"
+                      Condition="'$(Platform)' == 'x86' or '$(Platform)' == 'x64'" />
+  </ItemGroup>
+  <!-- 桌面桥辅助进程只属于桌面包：ARM/ARM64（Windows 10 Mobile）包一旦带上
+       .NET Framework 桌面程序与 fullTrustProcess 依赖，就无法在移动端运行，
+       因此这里按平台排除（移动端清单 Package.Mobile.appxmanifest 同样不含桌面桥扩展）。 -->
+  <Target Name="BuildCXRAIHelper" BeforeTargets="BeforeBuild"
+          Condition="'$(Platform)' != 'ARM' and '$(Platform)' != 'ARM64'">
+    <!-- A source build must not kill the installed Helper or interrupt a live CX RAI session. -->
+    <MSBuild Projects="..\CXRAIHelper\CXRAIHelper.csproj" Targets="Build" Properties="Configuration=$(Configuration);Platform=AnyCPU" />
+    <MSBuild Projects="..\CXRAIHelperAdmin\CXRAIHelperAdmin.csproj" Targets="Build" Properties="Configuration=$(Configuration);Platform=AnyCPU" />
+    <ItemGroup>
+      <Content Include="..\CXRAIHelper\bin\$(Configuration)\CXRAIHelper.exe">
+        <Link>CXRAIHelper.exe</Link>
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </Content>
+      <Content Include="..\CXRAIHelperAdmin\bin\$(Configuration)\CXRAIHelperAdmin.exe">
+        <Link>CXRAIHelperAdmin.exe</Link>
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </Content>
+    </ItemGroup>
+    <Copy SourceFiles="..\CXRAIHelper\bin\$(Configuration)\CXRAIHelper.exe" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="..\CXRAIHelperAdmin\bin\$(Configuration)\CXRAIHelperAdmin.exe" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" />
+  </Target>
+  <Target Name="BuildCXRAIChatFlow" BeforeTargets="BeforeBuild" Condition="'$(Platform)' == 'x86' or '$(Platform)' == 'x64'">
+    <PropertyGroup><ShellPlatform Condition="'$(Platform)' == 'x86'">Win32</ShellPlatform><ShellPlatform Condition="'$(Platform)' == 'x64'">x64</ShellPlatform></PropertyGroup>
+    <MSBuild Condition="'$(QuickAskShellPrebuilt)' != 'true'" Projects="..\QuickAskShell\QuickAskShell.vcxproj" Targets="Build" Properties="Configuration=$(Configuration);Platform=$(ShellPlatform)" RemoveProperties="OutDir;IntDir;AppxBundle;AppxBundlePlatforms;AppxPackageDir;TargetPlatformIdentifier" />
+    <ItemGroup><Content Include="..\QuickAskShell\bin\$(ShellPlatform)\$(Configuration)\QuickAskShell.dll"><Link>QuickAskShell.dll</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content></ItemGroup>
+    <MSBuild Projects="..\CXRAIChatFlow\CXRAIChatFlow.csproj" Targets="Build"
+             Properties="Configuration=$(Configuration);Platform=$(Platform);ChatFlowSdk=$(PkgMicrosoft_Web_WebView2)" />
+    <ItemGroup>
+      <ChatFlowPayload Include="$(MSBuildProjectDirectory)\..\CXRAIChatFlow\bin\$(Platform)\$(Configuration)\CXRAIChatFlow.exe;
+                                  $(MSBuildProjectDirectory)\..\CXRAIChatFlow\bin\$(Platform)\$(Configuration)\Microsoft.Web.WebView2.Core.dll;
+                                  $(MSBuildProjectDirectory)\..\CXRAIChatFlow\bin\$(Platform)\$(Configuration)\Microsoft.Web.WebView2.WinForms.dll;
+                                  $(MSBuildProjectDirectory)\..\CXRAIChatFlow\bin\$(Platform)\$(Configuration)\WebView2Loader.dll" />
+      <Content Include="@(ChatFlowPayload)">
+        <Link>%(Filename)%(Extension)</Link>
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </Content>
+    </ItemGroup>
+  </Target>
+  <PropertyGroup Condition=" '$(VisualStudioVersion)' == '' or '$(VisualStudioVersion)' &lt; '14.0' ">
+    <VisualStudioVersion>14.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Project="$(MSBuildExtensionsPath)\Microsoft\WindowsXaml\v$(VisualStudioVersion)\Microsoft.Windows.UI.Xaml.CSharp.targets" />
+  <!-- CoreRuntime wraps every managed Application executable as a UWP entrypoint,
+       including the .NET Framework Helper. Restore its desktop payload afterward. -->
+  <Target Name="RestoreDesktopHelperPayload" AfterTargets="_WireUpCoreRuntime"
+          Condition="'$(Platform)' != 'ARM' and '$(Platform)' != 'ARM64'">
+    <ItemGroup>
+      <AppxPackagePayload Remove="@(AppxPackagePayload)" Condition="'%(AppxPackagePayload.Filename)%(AppxPackagePayload.Extension)' == 'CXRAIHelper.exe'" />
+      <AppxPackagePayload Include="$(MSBuildProjectDirectory)\..\CXRAIHelper\bin\$(Configuration)\CXRAIHelper.exe">
+        <TargetPath>CXRAIHelper.exe</TargetPath>
+      </AppxPackagePayload>
+    </ItemGroup>
+  </Target>
+  <Target Name="RestoreDesktopChatFlowPayload" AfterTargets="_WireUpCoreRuntime" Condition="'$(Platform)' == 'x86' or '$(Platform)' == 'x64'">
+    <ItemGroup>
+      <AppxPackagePayload Remove="@(AppxPackagePayload)" Condition="'%(AppxPackagePayload.Filename)%(AppxPackagePayload.Extension)' == 'CXRAIChatFlow.exe'" />
+      <AppxPackagePayload Include="@(ChatFlowPayload)" Condition="'%(ChatFlowPayload.Filename)%(ChatFlowPayload.Extension)' == 'CXRAIChatFlow.exe'">
+        <TargetPath>CXRAIChatFlow.exe</TargetPath>
+      </AppxPackagePayload>
+    </ItemGroup>
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

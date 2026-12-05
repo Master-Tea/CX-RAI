@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <RemoteWindowsSdkRoot Condition="'$(RemoteWindowsSdkRoot)' == ''">$([MSBuild]::GetRegistryValue('HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows Kits\Installed Roots', 'KitsRoot10', ''))</RemoteWindowsSdkRoot>
+    <RemoteWindowsSdkRoot Condition="'$(RemoteWindowsSdkRoot)' == ''">$(MSBuildProgramFiles32)\Windows Kits\10\</RemoteWindowsSdkRoot>
+    <RemoteWindowsSdkVersion Condition="'$(RemoteWindowsSdkVersion)' == ''">$([Microsoft.Build.Utilities.ToolLocationHelper]::GetLatestSDKTargetPlatformVersion('Windows', '10.0'))</RemoteWindowsSdkVersion>
+    <WindowsSdkMetadataPath Condition="'$(WindowsSdkMetadataPath)' == ''">$(RemoteWindowsSdkRoot)UnionMetadata\$(RemoteWindowsSdkVersion)\Windows.winmd</WindowsSdkMetadataPath>
+  </PropertyGroup>
+  <Target Name="ValidateRemoteWindowsSdk" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(WindowsSdkMetadataPath)')" Text="Windows SDK union metadata not found. Install a Windows 10/11 SDK or pass WindowsSdkMetadataPath; remote runtime regressions must not be skipped." />
+  </Target>
+</Project>

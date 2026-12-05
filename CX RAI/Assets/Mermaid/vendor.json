@@ -1,0 +1,7 @@
+{
+  "mermaid": "12.2.0",
+  "target": "EdgeHTML 14 with ES polyfills",
+  "source": "https://www.npmjs.com/package/mermaid/v/12.2.0",
+  "sha256": "dc15efc6f48c3fe4fafad79a551bfe3ea58e58442a838555b407d239c1de21f7",
+  "bytes": 5944722
+}

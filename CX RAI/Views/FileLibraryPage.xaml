@@ -1,0 +1,69 @@
+<Page
+    x:Class="CX_RAI.Views.FileLibraryPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+    <Grid x:Name="FileLibraryRoot">
+        <Grid Padding="20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <StackPanel>
+                <TextBlock x:Uid="FileLibraryPage_Text001" x:Name="FileLibraryTitle" Text="文件" FontSize="28" FontWeight="SemiBold" />
+                <TextBlock x:Uid="FileLibraryPage_Text002" Text="与 RAI Web 同步的账号文件库" TextWrapping="Wrap" Margin="0,4,0,8" />
+                <TextBlock x:Name="Quota" TextWrapping="Wrap" Margin="0,8,0,0" />
+                <Grid Margin="0,12,0,12">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <AutoSuggestBox x:Uid="FileLibraryPage_Search" x:Name="Search" PlaceholderText="搜索文件名"
+                                    VerticalAlignment="Center"
+                                    AutomationProperties.Name="搜索文件名">
+                        <AutoSuggestBox.QueryIcon><SymbolIcon Symbol="Find" /></AutoSuggestBox.QueryIcon>
+                    </AutoSuggestBox>
+                    <Button x:Uid="FileLibraryPage_UploadButton" x:Name="UploadButton" Grid.Column="1" Content="&#xE898;"
+                            FontFamily="Segoe MDL2 Assets" FontSize="16"
+                            Width="40" Height="32" Padding="0" Margin="8,0,0,0"
+                            Background="Transparent" BorderThickness="0"
+                            ToolTipService.ToolTip="上传文件"
+                            AutomationProperties.Name="上传文件" />
+                    <Button x:Uid="FileLibraryPage_RefreshButton" x:Name="RefreshButton" Grid.Column="2" Content="&#xE72C;"
+                            FontFamily="Segoe MDL2 Assets" FontSize="16"
+                            Width="40" Height="32" Padding="0" Margin="4,0,0,0"
+                            Background="Transparent" BorderThickness="0"
+                            ToolTipService.ToolTip="刷新"
+                            AutomationProperties.Name="刷新" />
+                </Grid>
+                <TextBlock x:Name="Status" TextWrapping="Wrap" Margin="0,8,0,8" AutomationProperties.LiveSetting="Polite" />
+                <ProgressBar x:Name="Progress" IsIndeterminate="True" Visibility="Collapsed" Margin="0,4,0,4" />
+            </StackPanel>
+            <ListView x:Uid="FileLibraryPage_Files" x:Name="Files" Grid.Row="1" SelectionMode="None" HorizontalContentAlignment="Stretch"
+                      AutomationProperties.Name="账号文件">
+                <ListView.ItemContainerStyle>
+                    <Style TargetType="ListViewItem">
+                        <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                    </Style>
+                </ListView.ItemContainerStyle>
+            </ListView>
+            <Button x:Uid="FileLibraryPage_More" x:Name="More" Grid.Row="2" Content="加载更多" Visibility="Collapsed" HorizontalAlignment="Center" />
+        </Grid>
+        <!-- The shell mounts this native command bar in its mobile title row while this page is active. -->
+        <CommandBar x:Name="Mdl2FileCommands" Visibility="Collapsed"
+                    HorizontalContentAlignment="Left" ClosedDisplayMode="Compact"
+                    DefaultLabelPosition="Bottom" IsDynamicOverflowEnabled="True">
+            <AppBarButton x:Name="Mdl2FileBackButton" Label="返回" AutomationProperties.Name="返回">
+                <AppBarButton.Icon><FontIcon Glyph="&#xE72B;" FontFamily="Segoe MDL2 Assets"/></AppBarButton.Icon>
+            </AppBarButton>
+            <AppBarButton x:Name="Mdl2UploadButton" Label="上传文件" AutomationProperties.Name="上传文件">
+                <AppBarButton.Icon><FontIcon Glyph="&#xE898;" FontFamily="Segoe MDL2 Assets"/></AppBarButton.Icon>
+            </AppBarButton>
+            <AppBarButton x:Name="Mdl2RefreshButton" Label="刷新" AutomationProperties.Name="刷新">
+                <AppBarButton.Icon><FontIcon Glyph="&#xE72C;" FontFamily="Segoe MDL2 Assets"/></AppBarButton.Icon>
+            </AppBarButton>
+        </CommandBar>
+    </Grid>
+</Page>

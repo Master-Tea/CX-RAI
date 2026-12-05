@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x64</Platform>
+    <ProjectGuid>{7CB3D9F0-27A4-4E96-9D5B-2DCF2E1B0B31}</ProjectGuid>
+    <OutputType>AppContainerExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>MicaNativeHarness</RootNamespace>
+    <AssemblyName>MicaNativeHarness</AssemblyName>
+    <DefaultLanguage>zh-CN</DefaultLanguage>
+    <TargetPlatformIdentifier>UAP</TargetPlatformIdentifier>
+    <TargetPlatformVersion>10.0.19041.0</TargetPlatformVersion>
+    <TargetPlatformMinVersion>10.0.14393.0</TargetPlatformMinVersion>
+    <MinimumVisualStudioVersion>14</MinimumVisualStudioVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{A5A43C5B-DE2A-4C0C-9213-0A381AF9435A};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <WindowsXamlEnableOverview>true</WindowsXamlEnableOverview>
+    <PackageCertificateKeyFile>$(HarnessRoot)build\MicaNativeHarness.QA.pfx</PackageCertificateKeyFile>
+    <PackageCertificatePassword>MicaHarnessQA!</PackageCertificatePassword>
+    <AppxPackageSigningEnabled>true</AppxPackageSigningEnabled>
+    <GenerateAppInstallerFile>false</GenerateAppInstallerFile>
+    <AppxAutoIncrementPackageRevision>false</AppxAutoIncrementPackageRevision>
+    <GenerateTestArtifacts>true</GenerateTestArtifacts>
+    <AppxBundle>Never</AppxBundle>
+    <AppxPackageDir>$(HarnessRoot)artifacts\AppPackages\$(HarnessSnapshotVariant)\</AppxPackageDir>
+    <HoursBetweenUpdateChecks>0</HoursBetweenUpdateChecks>
+    <RestoreProjectStyle>PackageReference</RestoreProjectStyle>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Platform)' == 'x64'">
+    <OutputPath>bin\x64\$(Configuration)\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <UseDotNetNativeToolchain>false</UseDotNetNativeToolchain>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="App.xaml.cs"><DependentUpon>App.xaml</DependentUpon></Compile>
+    <Compile Include="Generated\LinkedProductionFileInfo.g.cs" />
+    <Compile Include="Harness\DpChangeInstrumentation.cs" />
+    <Compile Include="Harness\HarnessBootstrapper.cs" />
+    <Compile Include="Harness\HarnessLocalLog.cs" />
+    <Compile Include="Harness\HarnessScreenshot.cs" />
+    <Compile Include="Harness\MaterialMetrics.cs" />
+    <Compile Include="Harness\StressRunLoop.cs" />
+    <Compile Include="Harness\StressScenario.cs" />
+    <Compile Include="Harness\NativeAcceptance.cs" />
+    <Compile Include="Harness\NativeExecutionLease.cs" />
+    <Compile Include="MainPage.xaml.cs"><DependentUpon>MainPage.xaml</DependentUpon></Compile>
+    <Compile Include="Stubs\BackgroundPersonalizationService.cs" />
+    <Compile Include="Stubs\DeviceCompatibilityService.cs" />
+    <Compile Include="Stubs\HarnessServices.cs" />
+    <Compile Include="Stubs\HarnessTypes.cs" />
+    <Compile Include="Stubs\ServerConfig.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="$(HarnessRoot)snapshot\$(HarnessSnapshotVariant)\StreamTextReveal.cs"><Link>Generated\StreamTextReveal.cs</Link></Compile>
+    <Compile Include="$(HarnessRoot)snapshot\$(HarnessSnapshotVariant)\ChatPresentationPolicy.cs"><Link>Generated\ChatPresentationPolicy.cs</Link></Compile>
+    <Compile Include="$(HarnessRoot)snapshot\$(HarnessSnapshotVariant)\Windows11VisualStyleService.cs">
+      <Link>Generated\Windows11VisualStyleService.cs</Link>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml"><Generator>MSBuild:Compile</Generator><SubType>Designer</SubType></ApplicationDefinition>
+    <Compile Include="Pages\DashboardPage.xaml.cs"><DependentUpon>Pages\DashboardPage.xaml</DependentUpon></Compile>
+    <Compile Include="Pages\SettingsPage.xaml.cs"><DependentUpon>Pages\SettingsPage.xaml</DependentUpon></Compile>
+    <Page Include="MainPage.xaml"><Generator>MSBuild:Compile</Generator><SubType>Designer</SubType></Page>
+    <Page Include="Pages\DashboardPage.xaml"><Generator>MSBuild:Compile</Generator><SubType>Designer</SubType></Page>
+    <Page Include="Pages\SettingsPage.xaml"><Generator>MSBuild:Compile</Generator><SubType>Designer</SubType></Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Assets\StoreLogo.png" />
+    <Content Include="Assets\Square44x44Logo.png" />
+    <Content Include="Assets\Square150x150Logo.png" />
+    <Content Include="Assets\Square310x310Logo.png" />
+    <Content Include="Assets\Square71x71Logo.png" />
+    <Content Include="Assets\Wide310x150Logo.png" />
+    <Content Include="Assets\SplashScreen.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppxManifest Include="Package.appxmanifest"><SubType>Designer</SubType></AppxManifest>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETCore.UniversalWindowsPlatform">
+      <Version>6.2.8</Version>
+    </PackageReference>
+  </ItemGroup>
+  <PropertyGroup Condition=" '$(VisualStudioVersion)' == '' or '$(VisualStudioVersion)' &lt; '14.0' ">
+    <VisualStudioVersion>17.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Project="$(MSBuildExtensionsPath)\Microsoft\WindowsXaml\v$(VisualStudioVersion)\Microsoft.Windows.UI.Xaml.CSharp.targets" />
+</Project>

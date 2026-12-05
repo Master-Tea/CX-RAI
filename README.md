@@ -8,12 +8,18 @@ CX RAI UWP 客户端，支持 Windows 桌面与 Windows 10 Mobile/ARM。
 
 ## 下载
 
-- [公开正式版 1.8.28：桌面安装器与 Windows Phone/ARM 包](https://github.com/Master-Tea/CX-RAI/releases/latest)
+- [最新公开安装包（Windows 桌面与 Windows Phone/ARM）](https://github.com/Master-Tea/CX-RAI/releases/latest)
 - [1.8.28 更新说明、校验值与验证证据](https://github.com/Master-Tea/CX-RAI/releases/tag/v1.8.28)
 - [官网：Web 体验与 Windows 下载](https://rick.sarl)
-- [源码仓库（维护者访问）](https://github.com/Master-Tea/CX-RAI-Core)
+- [Windows 客户端 1.8.83 源码（Visual Studio 解决方案）](CX%20RAI.sln)
 
 桌面版使用签名的 `Setup.exe`；Windows Phone/ARM 请先安装 ARM 依赖，再安装 ARM bundle。安装前请确认发行包的签名与 SHA-256 校验值。GitHub 侧载版与 Microsoft Store 版的上架版本可能不同，以各渠道页面为准。
+
+## 构建源码
+
+使用 Visual Studio 2022 打开 `CX RAI.sln`。安装 UWP 开发工具、Windows 10 SDK `10.0.19041.0` 和 .NET Framework 4.8 开发包。构建桌面快问扩展需要 MSVC v143。
+
+桌面目标选择 `x86` 或 `x64`，Windows 10 Mobile 目标选择 `ARM`。
 
 ## 最近更新（1.8.20–1.8.28）
 

@@ -1,0 +1,865 @@
+<Page
+    x:Class="CX_RAI.Views.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Page.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.ThemeDictionaries>
+                <ResourceDictionary x:Key="Light">
+                    <SolidColorBrush x:Key="SavedTemporaryChatBrush" Color="#FFF4D6"/>
+                    <SolidColorBrush x:Key="ClassicTemporaryChatBrush" Color="#FBE6ED"/>
+                    <SolidColorBrush x:Key="TemporaryChatForegroundBrush" Color="#1A1A1A"/>
+                    <SolidColorBrush x:Key="SessionItemPointerOverBrush" Color="#FFFFFFFF"/>
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="Dark">
+                    <SolidColorBrush x:Key="SavedTemporaryChatBrush" Color="#3D3316"/>
+                    <SolidColorBrush x:Key="ClassicTemporaryChatBrush" Color="#352039"/>
+                    <SolidColorBrush x:Key="TemporaryChatForegroundBrush" Color="#F2F2F2"/>
+                    <SolidColorBrush x:Key="SessionItemPointerOverBrush" Color="#26FFFFFF"/>
+                </ResourceDictionary>
+            </ResourceDictionary.ThemeDictionaries>
+            <DataTemplate x:Key="SidebarQrScannerIconTemplate">
+                    <Path Width="18" Height="18" Stretch="Uniform"
+                          Fill="{ThemeResource SystemControlForegroundBaseHighBrush}"
+                          Data="M0 200 L0 0 L200 0 L200 80 L80 80 L80 200 L0 200 Z M0 800 L0 600 L80 600 L80 720 L200 720 L200 800 L0 800 Z M600 800 L600 720 L720 720 L720 600 L800 600 L800 800 L600 800 Z M720 200 L720 80 L600 80 L600 0 L800 0 L800 200 L720 200 Z M620 620 L680 620 L680 680 L620 680 L620 620 Z M620 500 L680 500 L680 560 L620 560 L620 500 Z M560 560 L620 560 L620 620 L560 620 L560 560 Z M500 620 L560 620 L560 680 L500 680 L500 620 Z M440 560 L500 560 L500 620 L440 620 L440 560 Z M560 440 L620 440 L620 500 L560 500 L560 440 Z M500 500 L560 500 L560 560 L500 560 L500 500 Z M440 440 L500 440 L500 500 L440 500 L440 440 Z M680 120 L680 360 L440 360 L440 120 L680 120 Z M360 440 L360 680 L120 680 L120 440 L360 440 Z M360 120 L360 360 L120 360 L120 120 L360 120 Z M300 620 L300 500 L180 500 L180 620 L300 620 Z M300 300 L300 180 L180 180 L180 300 L300 300 Z M620 300 L620 180 L500 180 L500 300 L620 300 Z"/>
+            </DataTemplate>
+            <Style x:Key="SidebarSearchTextBoxStyle" TargetType="TextBox"
+                   BasedOn="{StaticResource AutoSuggestBoxTextBoxStyle}">
+                <Setter Property="FontSize" Value="13"/>
+                <Setter Property="MinHeight" Value="36"/>
+                <Setter Property="Padding" Value="10,8,10,8"/>
+                <Setter Property="BorderThickness" Value="0"/>
+            </Style>
+            <Style x:Key="SidebarToggleButtonStyle" TargetType="Button">
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="Button">
+                            <Border x:Name="Surface" Background="{TemplateBinding Background}"
+                                    BorderBrush="{TemplateBinding BorderBrush}"
+                                    BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="6">
+                                <TextBlock Text="{TemplateBinding Content}"
+                                           FontFamily="{TemplateBinding FontFamily}"
+                                           FontSize="{TemplateBinding FontSize}"
+                                           Foreground="{TemplateBinding Foreground}"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                <VisualStateManager.VisualStateGroups>
+                                    <VisualStateGroup x:Name="CommonStates">
+                                        <VisualState x:Name="Normal"><Storyboard><PointerUpThemeAnimation Storyboard.TargetName="Surface"/></Storyboard></VisualState>
+                                        <VisualState x:Name="PointerOver"><Storyboard><PointerUpThemeAnimation Storyboard.TargetName="Surface"/></Storyboard></VisualState>
+                                        <VisualState x:Name="Pressed">
+                                            <Storyboard>
+                                            <PointerDownThemeAnimation Storyboard.TargetName="Surface"/>
+                                                <ObjectAnimationUsingKeyFrames Storyboard.TargetName="Surface" Storyboard.TargetProperty="Background">
+                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SystemControlHighlightListAccentLowBrush}"/>
+                                                </ObjectAnimationUsingKeyFrames>
+                                            </Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="Disabled"/>
+                                    </VisualStateGroup>
+                                </VisualStateManager.VisualStateGroups>
+                            </Border>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+            <Style x:Key="SidebarSectionHeaderStyle" TargetType="Button">
+                <Setter Property="MinHeight" Value="38"/>
+                <Setter Property="Padding" Value="4,4"/>
+                <Setter Property="Background" Value="Transparent"/>
+                <Setter Property="BorderThickness" Value="0"/>
+                <Setter Property="HorizontalAlignment" Value="Stretch"/>
+                <Setter Property="VerticalAlignment" Value="Stretch"/>
+                <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                <Setter Property="VerticalContentAlignment" Value="Center"/>
+            </Style>
+            <Style x:Key="SessionItemStyle" TargetType="ListViewItem">
+                <Setter Property="Padding" Value="8,4"/>
+                <Setter Property="Margin" Value="0,1"/>
+                <Setter Property="MinHeight" Value="36"/>
+                <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="ListViewItem">
+                            <Border x:Name="Root"
+                                    Background="{TemplateBinding Background}">
+                                <ContentPresenter Content="{TemplateBinding Content}"
+                                                  ContentTemplate="{TemplateBinding ContentTemplate}"
+                                                  ContentTransitions="{TemplateBinding ContentTransitions}"
+                                                  HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                                  VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}"
+                                                  Padding="{TemplateBinding Padding}"/>
+                                <VisualStateManager.VisualStateGroups>
+                                    <VisualStateGroup x:Name="CommonStates">
+                                        <VisualState x:Name="Normal"/>
+                                        <VisualState x:Name="PointerOver">
+                                            <Storyboard>
+                                                <ObjectAnimationUsingKeyFrames Storyboard.TargetName="Root" Storyboard.TargetProperty="Background">
+                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SessionItemPointerOverBrush}"/>
+                                                </ObjectAnimationUsingKeyFrames>
+                                            </Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="Pressed">
+                                            <Storyboard>
+                                                <ObjectAnimationUsingKeyFrames Storyboard.TargetName="Root" Storyboard.TargetProperty="Background">
+                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SystemControlHighlightListAccentMediumBrush}"/>
+                                                </ObjectAnimationUsingKeyFrames>
+                                            </Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="Disabled"/>
+                                    </VisualStateGroup>
+                                    <VisualStateGroup x:Name="SelectionStates">
+                                        <VisualState x:Name="Unselected"/>
+                                        <VisualState x:Name="Selected">
+                                            <Storyboard>
+                                                <ObjectAnimationUsingKeyFrames Storyboard.TargetName="Root" Storyboard.TargetProperty="Background">
+                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SystemControlHighlightListAccentLowBrush}"/>
+                                                </ObjectAnimationUsingKeyFrames>
+                                            </Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="SelectedPointerOver">
+                                            <Storyboard>
+                                                <ObjectAnimationUsingKeyFrames Storyboard.TargetName="Root" Storyboard.TargetProperty="Background">
+                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SystemControlHighlightListAccentLowBrush}"/>
+                                                </ObjectAnimationUsingKeyFrames>
+                                            </Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="SelectedPressed">
+                                            <Storyboard>
+                                                <ObjectAnimationUsingKeyFrames Storyboard.TargetName="Root" Storyboard.TargetProperty="Background">
+                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SystemControlHighlightListAccentMediumBrush}"/>
+                                                </ObjectAnimationUsingKeyFrames>
+                                            </Storyboard>
+                                        </VisualState>
+                                    </VisualStateGroup>
+                                </VisualStateManager.VisualStateGroups>
+                            </Border>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+        </ResourceDictionary>
+    </Page.Resources>
+
+    <Grid x:Name="MainRoot">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition x:Name="SidebarColumn" Width="0"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- 顶栏固定跨越整个应用宽度 -->
+        <Grid x:Name="TopBar"
+              MinWidth="0"
+              Tag="PageHeaderSurface"
+              Grid.Row="0"
+              Grid.ColumnSpan="2"
+              Padding="4,4,10,4"
+              Background="{ThemeResource SystemControlBackgroundChromeMediumBrush}">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+            <!-- 窗口拖拽区只覆盖标题文字区域：覆盖整行会让右侧刷新按钮落进系统标题栏命中区，
+                 按钮点不动，且悬停时亮的其实是系统的关闭/最大化按钮。 -->
+            <Grid x:Name="TopBarNavigationControls" Grid.Column="0" VerticalAlignment="Center">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <Button x:Name="SettingsBackButton"
+                        Grid.Column="0"
+                        Content="&#xE72B;"
+                        FontFamily="Segoe MDL2 Assets"
+                        FontSize="16" MinWidth="0" Padding="0"
+                        Width="40" Height="40"
+                        Background="Transparent" BorderThickness="0"
+                        Visibility="Collapsed" IsEnabled="False"
+                        Click="SettingsBackButton_Click"
+                        ToolTipService.ToolTip="返回"
+                        AutomationProperties.Name="返回"/>
+                <Grid Grid.Column="1" Width="40" Height="40">
+                    <Button x:Name="HamburgerButton"
+                            Style="{StaticResource SidebarToggleButtonStyle}"
+                            Content="&#xE700;"
+                            FontFamily="Segoe MDL2 Assets"
+                            FontSize="18"
+                            Width="40" Height="40"
+                            Click="HamburgerButton_Click"
+                            GotFocus="HamburgerButton_GotFocus"
+                            LostFocus="HamburgerButton_LostFocus"
+                            UseSystemFocusVisuals="False"
+                            Background="Transparent" BorderThickness="0"/>
+                    <Ellipse x:Name="UnreadReplyIndicator"
+                             Width="9" Height="9"
+                             Fill="#E81123"
+                             Stroke="White"
+                             StrokeThickness="1"
+                             HorizontalAlignment="Right"
+                             VerticalAlignment="Top"
+                             Margin="0,5,5,0"
+                             IsHitTestVisible="False"
+                             Visibility="Collapsed"/>
+                </Grid>
+            </Grid>
+            <Grid x:Name="TitleBarDragRegion"
+                  MinWidth="0"
+                  Grid.Column="1"
+                  Background="Transparent"
+                  VerticalAlignment="Stretch">
+                <TextBlock x:Name="TopBarTitle"
+                            MinWidth="0" TextWrapping="NoWrap" MaxLines="1"
+                            Text="CX RAI"
+                            FontSize="16" FontWeight="SemiBold"
+                            VerticalAlignment="Center"
+                            Margin="4,0,0,0"
+                            TextTrimming="CharacterEllipsis"/>
+            </Grid>
+            <ContentControl x:Name="TopBarMobileCommandsHost" Grid.Column="2"
+                            Visibility="Collapsed" MinWidth="0"
+                            HorizontalContentAlignment="Stretch" VerticalContentAlignment="Center"/>
+            <Button x:Uid="MainPage_RefreshCurrentChatButton" x:Name="RefreshCurrentChatButton"
+                    Grid.Column="3"
+                    Content="&#xE72C;"
+                    FontFamily="Segoe MDL2 Assets"
+                    FontSize="16"
+                    Width="40" Height="40"
+                    Background="Transparent" BorderThickness="0"
+                    Visibility="Collapsed"
+                    Click="RefreshCurrentChatButton_Click"
+                    ToolTipService.ToolTip="刷新对话列表与当前对话"/>
+            <Border Grid.ColumnSpan="4"
+                    Height="1"
+                    VerticalAlignment="Bottom"
+                    Background="{ThemeResource SystemControlForegroundBaseLowBrush}"
+                    Opacity="0.35"/>
+        </Grid>
+
+        <!-- 主内容区域 -->
+        <Grid x:Name="MainContent" Grid.Row="1" Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <CommandBar x:Name="Mdl2ChatCommands"
+                        Visibility="Collapsed"
+                        VerticalAlignment="Bottom"
+                        ClosedDisplayMode="Compact"
+                        DefaultLabelPosition="Bottom"
+                        Opening="Mdl2ChatCommands_Opening"
+                        Opened="Mdl2ChatCommands_Opened"
+                        IsDynamicOverflowEnabled="True">
+                <CommandBar.Content>
+                    <ContentControl x:Name="Mdl2CompactProfileHost"
+                                    Visibility="Collapsed"
+                                    HorizontalContentAlignment="Stretch"
+                                    VerticalContentAlignment="Center"/>
+                </CommandBar.Content>
+                <AppBarButton x:Name="Mdl2FileLibraryCommand" Label="文件" Visibility="Collapsed"
+                              Click="FileLibraryButton_Click">
+                    <AppBarButton.Icon>
+                        <FontIcon Glyph="&#xE8B7;" FontFamily="Segoe MDL2 Assets"/>
+                    </AppBarButton.Icon>
+                </AppBarButton>
+                <AppBarButton x:Name="Mdl2SettingsCommand" Label="设置" Visibility="Collapsed"
+                              Click="SettingsButton_Click">
+                    <AppBarButton.Icon>
+                        <FontIcon Glyph="&#xE713;" FontFamily="Segoe MDL2 Assets"/>
+                    </AppBarButton.Icon>
+                </AppBarButton>
+                <AppBarButton x:Name="Mdl2NewChatCommand" Label="新建对话"
+                              Click="NewChatButton_Click">
+                    <AppBarButton.Icon>
+                        <FontIcon Glyph="&#xE710;" FontFamily="Segoe MDL2 Assets"/>
+                    </AppBarButton.Icon>
+                </AppBarButton>
+                <AppBarButton x:Name="Mdl2TemporaryChatCommand" Label="临时对话">
+                    <AppBarButton.Icon>
+                        <FontIcon Glyph="&#xE823;" FontFamily="Segoe MDL2 Assets"/>
+                    </AppBarButton.Icon>
+                    <AppBarButton.Flyout>
+                        <MenuFlyout>
+                            <MenuFlyoutItem x:Name="Mdl2SavedTemporaryChatMenuItem" Text="保存型临时对话"
+                                            Tag="saved" Click="TemporaryChatMenuItem_Click"/>
+                            <MenuFlyoutItem x:Name="Mdl2ClassicTemporaryChatMenuItem" Text="传统临时对话"
+                                            Tag="classic" Click="TemporaryChatMenuItem_Click"/>
+                        </MenuFlyout>
+                    </AppBarButton.Flyout>
+                </AppBarButton>
+                <AppBarButton x:Name="Mdl2RefreshChatCommand" Label="刷新"
+                              IsEnabled="{Binding IsEnabled, ElementName=RefreshCurrentChatButton, Mode=OneWay}"
+                              Click="RefreshCurrentChatButton_Click">
+                    <AppBarButton.Icon>
+                        <FontIcon Glyph="&#xE72C;" FontFamily="Segoe MDL2 Assets"/>
+                    </AppBarButton.Icon>
+                </AppBarButton>
+                <CommandBar.SecondaryCommands>
+                    <AppBarButton x:Name="Mdl2MemoryCommand" Label="RAI 记忆" Tag="memory" Click="Mdl2ShortcutCommand_Click">
+                        <AppBarButton.Icon><FontIcon Glyph="&#xE8F1;" FontFamily="Segoe MDL2 Assets"/></AppBarButton.Icon>
+                    </AppBarButton>
+                    <AppBarButton x:Name="Mdl2AppearanceCommand" Label="个性化" Tag="personalization" Click="Mdl2ShortcutCommand_Click">
+                        <AppBarButton.Icon><FontIcon Glyph="&#xE790;" FontFamily="Segoe MDL2 Assets"/></AppBarButton.Icon>
+                    </AppBarButton>
+                    <AppBarButton x:Name="Mdl2AccountCommand" Label="账户设置" Click="UserProfileButton_Click">
+                        <AppBarButton.Icon><FontIcon Glyph="&#xE77B;" FontFamily="Segoe MDL2 Assets"/></AppBarButton.Icon>
+                    </AppBarButton>
+                    <AppBarButton x:Name="Mdl2ExportChatCommand" Label="导出当前对话" IsEnabled="False" Tag="export" Click="Mdl2ShortcutCommand_Click">
+                        <AppBarButton.Icon><FontIcon Glyph="&#xEDE1;" FontFamily="Segoe MDL2 Assets"/></AppBarButton.Icon>
+                    </AppBarButton>
+                    <AppBarButton x:Name="Mdl2ScanLoginCommand" Label="扫码登录" Visibility="Collapsed"
+                                  Click="ScanLoginButton_Click">
+                        <AppBarButton.Icon>
+                            <FontIcon Glyph="&#xE8A7;" FontFamily="Segoe MDL2 Assets"/>
+                        </AppBarButton.Icon>
+                    </AppBarButton>
+                </CommandBar.SecondaryCommands>
+            </CommandBar>
+            <!-- 聊天区域 -->
+            <Frame x:Name="ContentFrame"
+                   Grid.Row="0"
+                   Visibility="Collapsed">
+                <!-- 页面切换原生转场：UWP 的 Frame 默认不播放 NavigationThemeTransition，
+                     不显式挂上则页面之间是硬切（没有任何过渡动画）。 -->
+                <Frame.ContentTransitions>
+                    <TransitionCollection>
+                        <NavigationThemeTransition/>
+                    </TransitionCollection>
+                </Frame.ContentTransitions>
+            </Frame>
+            <Grid x:Name="SettingsFrameHost" Grid.Row="0" Visibility="Collapsed"/>
+        </Grid>
+
+        <!-- 第二层：侧边栏遮罩层 -->
+        <Border x:Name="SidebarOverlay"
+                Grid.Row="1"
+                Grid.ColumnSpan="2"
+                Background="Black"
+                Opacity="0"
+                Visibility="Collapsed"
+                PointerPressed="SidebarOverlay_Click"/>
+
+        <!-- 第三层：侧边栏面板 -->
+        <Grid x:Name="SidebarPanel"
+              Grid.Row="1"
+              Grid.Column="0"
+              Grid.ColumnSpan="2"
+              Tag="PageHeaderSurface"
+              Width="280"
+              HorizontalAlignment="Left"
+              VerticalAlignment="Stretch"
+              Background="{ThemeResource SystemControlBackgroundChromeMediumBrush}"
+              Visibility="Collapsed"
+              RenderTransformOrigin="0,0.5">
+            <Grid.RenderTransform>
+                <CompositeTransform x:Name="SidebarTransform" TranslateX="-280"/>
+            </Grid.RenderTransform>
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <Border x:Name="SidebarOverlayBackdrop"
+                    Grid.RowSpan="5"
+                    Tag="SidebarOverlaySurface"
+                    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}"
+                    Visibility="Collapsed"
+                    IsHitTestVisible="False">
+                <Border Tag="SidebarOverlayImageSurface"/>
+            </Border>
+
+            <!-- 搜索框（CX RAI 标题已合并到窗口标题栏，不再重复显示） -->
+            <AutoSuggestBox x:Uid="MainPage_SearchBox" x:Name="SearchBox"
+                            Grid.Row="0"
+                            PlaceholderText="搜索对话"
+                            QueryIcon="Find"
+                             TextBoxStyle="{StaticResource SidebarSearchTextBoxStyle}"
+                             MinHeight="36"
+                            Margin="10,10,10,8"
+                            FontSize="13"/>
+
+            <!-- 新建与临时对话（扫码入口固定在底栏） -->
+            <Grid x:Name="SidebarCreationCommands" Grid.Row="1" Margin="10,0,10,8">
+                 <Grid.ColumnDefinitions>
+                     <ColumnDefinition Width="*"/>
+                     <ColumnDefinition Width="*"/>
+                 </Grid.ColumnDefinitions>
+                <Button x:Name="NewChatButton"
+                        Grid.Column="0"
+                        HorizontalAlignment="Stretch"
+                        HorizontalContentAlignment="Left"
+                        Height="40"
+                        Padding="8,6"
+                        Click="NewChatButton_Click">
+                    <StackPanel Orientation="Horizontal">
+                        <FontIcon Glyph="&#xE710;" FontSize="14" Margin="0,0,8,0"
+                                  FontFamily="Segoe MDL2 Assets" VerticalAlignment="Center"/>
+                        <TextBlock x:Name="NewChatLabel" x:Uid="MainPage_Text005" Text="新建对话" FontSize="13" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Button>
+                 <Button x:Uid="MainPage_TemporaryChatButton" x:Name="TemporaryChatButton"
+                         Grid.Column="1"
+                         HorizontalAlignment="Stretch"
+                         HorizontalContentAlignment="Left"
+                         Height="40"
+                         Padding="8,6"
+                        Margin="4,0,0,0"
+                        ToolTipService.ToolTip="临时对话">
+                    <Button.Flyout>
+                        <MenuFlyout>
+                            <MenuFlyoutItem x:Name="SavedTemporaryChatMenuItem" x:Uid="MainPage_Text007" Text="保存型临时对话"
+                                            Tag="saved"
+                                            Background="{ThemeResource SavedTemporaryChatBrush}"
+                                            Foreground="{ThemeResource TemporaryChatForegroundBrush}"
+                                            Click="TemporaryChatMenuItem_Click"/>
+                            <MenuFlyoutItem x:Name="ClassicTemporaryChatMenuItem" x:Uid="MainPage_Text008" Text="传统临时对话"
+                                            Tag="classic"
+                                            Background="{ThemeResource ClassicTemporaryChatBrush}"
+                                            Foreground="{ThemeResource TemporaryChatForegroundBrush}"
+                                            Click="TemporaryChatMenuItem_Click"/>
+                        </MenuFlyout>
+                    </Button.Flyout>
+                    <StackPanel Orientation="Horizontal">
+                        <FontIcon Glyph="&#xE823;" FontSize="14" Margin="0,0,8,0"
+                                  FontFamily="Segoe MDL2 Assets" VerticalAlignment="Center"/>
+                        <TextBlock x:Name="TemporaryChatLabel" x:Uid="MainPage_Text009" Text="临时对话" FontSize="13" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Button>
+            </Grid>
+
+            <!-- 文件夹与会话列表 -->
+            <Grid x:Name="SidebarContentArea" Grid.Row="2" Margin="4,0">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <Grid x:Name="Mdl2FolderEditor" Visibility="Collapsed" Margin="12,4">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+                    <TextBox x:Name="Mdl2FolderNameBox" PlaceholderText="文件夹名称" MaxLength="80"
+                             AutomationProperties.Name="文件夹名称" KeyDown="Mdl2FolderNameBox_KeyDown"/>
+                    <Button x:Name="Mdl2FolderSaveButton" Grid.Column="1" Content="&#xE73E;"
+                            FontFamily="Segoe MDL2 Assets" Width="40" Height="40" Padding="0"
+                            AutomationProperties.Name="保存文件夹名称" Click="Mdl2FolderSave_Click"/>
+                    <Button Grid.Column="2" Content="&#xE711;" FontFamily="Segoe MDL2 Assets"
+                            Width="40" Height="40" Padding="0" AutomationProperties.Name="取消"
+                            Click="Mdl2FolderCancel_Click"/>
+                    <TextBlock x:Name="Mdl2FolderEditorStatus" Grid.Row="1" Grid.ColumnSpan="3"
+                               Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap"/>
+                </Grid>
+                <ListView x:Name="Mdl2SessionList" Grid.Row="1" Visibility="Collapsed"
+                          Margin="0" Padding="0" HorizontalAlignment="Stretch"
+                          HorizontalContentAlignment="Stretch"
+                          IsItemClickEnabled="True" SelectionMode="Single"
+                          ItemClick="Mdl2SessionList_ItemClick"
+                          ContainerContentChanging="Mdl2SessionList_ContainerContentChanging"
+                          ScrollViewer.HorizontalScrollMode="Disabled"
+                          ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                          AutomationProperties.Name="对话导航">
+                    <ListView.ItemsPanel>
+                        <ItemsPanelTemplate><ItemsStackPanel/></ItemsPanelTemplate>
+                    </ListView.ItemsPanel>
+                    <ListView.ItemContainerStyle>
+                        <Style TargetType="ListViewItem">
+                            <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                            <Setter Property="MinHeight" Value="48"/>
+                            <Setter Property="Padding" Value="12,4"/>
+                        </Style>
+                    </ListView.ItemContainerStyle>
+                    <ListView.GroupStyle>
+                        <GroupStyle HidesIfEmpty="False">
+                            <GroupStyle.HeaderContainerStyle>
+                                <Style TargetType="ListViewHeaderItem">
+                                    <Setter Property="HorizontalAlignment" Value="Stretch"/>
+                                    <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                                    <Setter Property="Padding" Value="0"/>
+                                </Style>
+                            </GroupStyle.HeaderContainerStyle>
+                            <GroupStyle.HeaderTemplate>
+                                <DataTemplate>
+                                    <Grid Margin="0,8,0,0" HorizontalAlignment="Stretch">
+                                        <Button Tag="{Binding}" Click="Mdl2Group_Click" Loaded="Mdl2NavigationButton_Loaded"
+                                                Padding="12,8" HorizontalAlignment="Stretch"
+                                                HorizontalContentAlignment="Stretch"
+                                                Background="Transparent" BorderThickness="0"
+                                                AutomationProperties.Name="{Binding Title}">
+                                            <Grid VerticalAlignment="Center">
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="24"/>
+                                                    <ColumnDefinition Width="*"/>
+                                                    <ColumnDefinition Width="Auto"/>
+                                                    <ColumnDefinition Width="Auto"/>
+                                                    <ColumnDefinition Width="Auto"/>
+                                                    <ColumnDefinition Width="20"/>
+                                                </Grid.ColumnDefinitions>
+                                                <FontIcon Glyph="{Binding Glyph}" FontFamily="Segoe MDL2 Assets" FontSize="16" VerticalAlignment="Center"/>
+                                                <TextBlock Grid.Column="1" Text="{Binding Title}" Style="{StaticResource BodyTextBlockStyle}" FontSize="{Binding TitleFontSize}" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/>
+                                                <Border Grid.Column="2" Width="40" Visibility="{Binding AddVisibility}"/>
+                                                <Border Grid.Column="3" Width="40" Visibility="{Binding MoreVisibility}"/>
+                                                <TextBlock Grid.Column="4" Text="{Binding Count}" Style="{StaticResource CaptionTextBlockStyle}" FontSize="{Binding CountFontSize}" Margin="8,0" VerticalAlignment="Center"/>
+                                                <FontIcon Grid.Column="5" Glyph="{Binding Chevron}" FontFamily="Segoe MDL2 Assets" FontSize="12" VerticalAlignment="Center"/>
+                                            </Grid>
+                                        </Button>
+                                        <Grid Margin="14,0" VerticalAlignment="Center">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="24"/>
+                                                <ColumnDefinition Width="*"/>
+                                                <ColumnDefinition Width="Auto"/>
+                                                <ColumnDefinition Width="Auto"/>
+                                                <ColumnDefinition Width="Auto"/>
+                                                <ColumnDefinition Width="20"/>
+                                            </Grid.ColumnDefinitions>
+                                            <Button Grid.Column="2" Visibility="{Binding AddVisibility}"
+                                                Click="Mdl2NewFolder_Click" Loaded="Mdl2NavigationButton_Loaded" Content="&#xE710;"
+                                                FontFamily="Segoe MDL2 Assets" Width="40" Height="40" Padding="0"
+                                                Background="Transparent" BorderThickness="0" VerticalAlignment="Center"
+                                                AutomationProperties.Name="新建文件夹"/>
+                                            <Button Grid.Column="3" Visibility="{Binding MoreVisibility}"
+                                                Tag="{Binding Folder}" Click="Mdl2FolderMore_Click" Loaded="Mdl2NavigationButton_Loaded" Content="&#xE712;"
+                                                FontFamily="Segoe MDL2 Assets" Width="40" Height="40" Padding="0"
+                                                Background="Transparent" BorderThickness="0" VerticalAlignment="Center"
+                                                AutomationProperties.Name="文件夹选项"/>
+                                            <!-- Match the native count width so the independent actions precede it. -->
+                                            <TextBlock Grid.Column="4" Text="{Binding Count}" Style="{StaticResource CaptionTextBlockStyle}" FontSize="{Binding CountFontSize}" Margin="8,0" VerticalAlignment="Center" Opacity="0" IsHitTestVisible="False" AutomationProperties.AccessibilityView="Raw"/>
+                                        </Grid>
+                                    </Grid>
+                                </DataTemplate>
+                            </GroupStyle.HeaderTemplate>
+                        </GroupStyle>
+                    </ListView.GroupStyle>
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <Grid Tag="{Binding Session}" RightTapped="Mdl2Session_RightTapped"
+                                  PointerEntered="Mdl2SessionRow_PointerIntent"
+                                  PointerPressed="Mdl2SessionRow_PointerIntent" HorizontalAlignment="Stretch">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+                                <FontIcon Glyph="{Binding Glyph}" Visibility="{Binding GlyphVisibility}"
+                                          FontFamily="Segoe MDL2 Assets" FontSize="16" Margin="0,0,8,0" VerticalAlignment="Center"/>
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                    <TextBlock Text="{Binding Title}" FontSize="{Binding TitleFontSize}" TextTrimming="CharacterEllipsis"/>
+                                    <TextBlock Text="{Binding Detail}" Style="{StaticResource CaptionTextBlockStyle}" FontSize="{Binding DetailFontSize}"
+                                               Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}"
+                                               TextTrimming="CharacterEllipsis"/>
+                                </StackPanel>
+                                <Button Grid.Column="2" Tag="{Binding Session}" Click="Mdl2SessionMore_Click" Loaded="Mdl2NavigationButton_Loaded"
+                                        Content="&#xE712;" FontFamily="Segoe MDL2 Assets" Width="40" Height="40"
+                                        Padding="0" Background="Transparent" BorderThickness="0" VerticalAlignment="Center"
+                                        AutomationProperties.Name="对话选项"/>
+                            </Grid>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+                <ScrollViewer x:Name="SidebarScrollViewer" Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" HorizontalScrollMode="Disabled">
+                    <StackPanel>
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                <Grid Grid.Row="0" Height="38">
+                    <Button x:Uid="MainPage_FolderSectionHeaderButton" x:Name="FolderSectionHeaderButton"
+                        Style="{StaticResource SidebarSectionHeaderStyle}"
+                        AutomationProperties.Name="文件夹"
+                        Click="FolderSectionHeaderButton_Click"/>
+                    <Grid x:Name="FolderSectionHeaderContent" Margin="4,3">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="16"/>
+                        </Grid.ColumnDefinitions>
+                        <FontIcon Glyph="&#xE8B7;" Width="16" FontSize="16" Margin="0,0,8,0" VerticalAlignment="Center" IsHitTestVisible="False"/>
+                        <TextBlock x:Uid="MainPage_Text011" Grid.Column="1" Text="文件夹" FontSize="14" FontWeight="SemiBold" VerticalAlignment="Center" IsHitTestVisible="False"/>
+                        <Button x:Uid="MainPage_NewFolderButton" x:Name="NewFolderButton"
+                                Grid.Column="2"
+                                Content="&#xE710;"
+                                FontFamily="Segoe MDL2 Assets"
+                                FontSize="15"
+                                Width="32" Height="32"
+                                Padding="0"
+                                Background="Transparent"
+                                BorderThickness="0"
+                                ToolTipService.ToolTip="新建文件夹"
+                                AutomationProperties.Name="新建文件夹"
+                                Click="NewFolderButton_Click"/>
+                        <TextBlock x:Name="FolderSectionCountText"
+                                   Grid.Column="3"
+                                   FontSize="12"
+                                   Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}"
+                                   Margin="0,0,8,0"
+                                   VerticalAlignment="Center"
+                                   IsHitTestVisible="False"/>
+                        <FontIcon x:Name="FolderSectionChevron" Grid.Column="4" Width="16" Glyph="&#xE70D;" FontSize="12" VerticalAlignment="Center" IsHitTestVisible="False"/>
+                    </Grid>
+                </Grid>
+                <StackPanel x:Name="FolderListPanel"
+                             Grid.Row="1"
+                             Margin="0,0,0,4"/>
+                <Button x:Name="PinnedSectionHeader"
+                        Style="{StaticResource SidebarSectionHeaderStyle}"
+                        Grid.Row="2"
+                        Margin="0,8,0,2"
+                        Click="PinnedSectionHeaderButton_Click"
+                        Visibility="Collapsed">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="16"/>
+                        </Grid.ColumnDefinitions>
+                        <FontIcon Glyph="&#xE718;"
+                                  Width="16"
+                                  FontSize="16"
+                                  Margin="0,0,8,0"
+                                  VerticalAlignment="Center"/>
+                        <TextBlock x:Uid="MainPage_Text013" Grid.Column="1"
+                                   Text="置顶对话"
+                                   FontSize="14"
+                                   FontWeight="SemiBold"
+                                   VerticalAlignment="Center"/>
+                        <TextBlock x:Name="PinnedSessionCountText"
+                                   Grid.Column="2"
+                                   FontSize="12"
+                                   Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}"
+                                   Margin="0,0,8,0"
+                                   VerticalAlignment="Center"/>
+                        <FontIcon x:Name="PinnedSectionChevron"
+                                  Grid.Column="3"
+                                   Width="16"
+                                  Glyph="&#xE70D;"
+                                  FontSize="12"
+                                  VerticalAlignment="Center"/>
+                    </Grid>
+                </Button>
+                <ListView x:Name="PinnedSessionListView"
+                          ScrollViewer.VerticalScrollMode="Disabled"
+                          ScrollViewer.VerticalScrollBarVisibility="Disabled"
+                          ScrollViewer.HorizontalScrollMode="Disabled"
+                          ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                           Grid.Row="3"
+                           SelectionMode="Single"
+                           SelectionChanged="SessionListView_SelectionChanged"
+                           ItemContainerStyle="{StaticResource SessionItemStyle}"
+                           Visibility="Collapsed">
+                    <ListView.ItemsPanel><ItemsPanelTemplate><StackPanel/></ItemsPanelTemplate></ListView.ItemsPanel>
+                    <ListView.ItemContainerTransitions>
+                        <TransitionCollection/>
+                    </ListView.ItemContainerTransitions>
+                </ListView>
+                <Button x:Name="UncategorizedSectionHeaderButton"
+                         Style="{StaticResource SidebarSectionHeaderStyle}"
+                         Grid.Row="4"
+                        Margin="0,8,0,4"
+                        Click="UncategorizedSectionHeaderButton_Click">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="16"/>
+                        </Grid.ColumnDefinitions>
+                        <FontIcon Glyph="&#xE8C8;" Width="16" FontSize="15" Margin="0,0,8,0" VerticalAlignment="Center"/>
+                        <TextBlock x:Uid="MainPage_Text014" Grid.Column="1" Text="对话" FontSize="14" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                        <TextBlock x:Name="UncategorizedSessionCountText"
+                                   Grid.Column="2"
+                                   FontSize="12"
+                                   Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}"
+                                   Margin="0,0,8,0"
+                                   VerticalAlignment="Center"/>
+                        <FontIcon x:Name="UncategorizedSectionChevron" Grid.Column="3" Width="16" Glyph="&#xE70D;" FontSize="12" VerticalAlignment="Center"/>
+                    </Grid>
+                </Button>
+                <Button x:Name="CustomLocalSectionHeaderButton"
+                          Style="{StaticResource SidebarSectionHeaderStyle}"
+                           Grid.Row="6"
+                         Margin="0,8,0,4"
+                         Click="CustomLocalSectionHeaderButton_Click"
+                         Visibility="Collapsed">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="16"/>
+                        </Grid.ColumnDefinitions>
+                        <FontIcon Glyph="&#xE8F1;" Width="16" FontSize="15" Margin="0,0,8,0" VerticalAlignment="Center"/>
+                        <TextBlock x:Uid="MainPage_Text015" Grid.Column="1" Text="第三方模型对话" FontSize="14" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                        <TextBlock x:Name="CustomLocalSessionCountText"
+                                   Grid.Column="2"
+                                   FontSize="12"
+                                   Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}"
+                                   Margin="0,0,8,0"
+                                   VerticalAlignment="Center"/>
+                        <FontIcon x:Name="CustomLocalSectionChevron" Grid.Column="3" Width="16" Glyph="&#xE70D;" FontSize="12" VerticalAlignment="Center"/>
+                    </Grid>
+                </Button>
+                <ListView x:Name="SessionListView"
+                          ScrollViewer.VerticalScrollMode="Disabled"
+                          ScrollViewer.VerticalScrollBarVisibility="Disabled"
+                          ScrollViewer.HorizontalScrollMode="Disabled"
+                          ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                           Grid.Row="5"
+                           SelectionMode="Single"
+                          SelectionChanged="SessionListView_SelectionChanged"
+                          ItemContainerStyle="{StaticResource SessionItemStyle}">
+                    <ListView.ItemsPanel><ItemsPanelTemplate><StackPanel/></ItemsPanelTemplate></ListView.ItemsPanel>
+                    <ListView.ItemContainerTransitions>
+                        <TransitionCollection/>
+                    </ListView.ItemContainerTransitions>
+                </ListView>
+                <ListView x:Name="CustomLocalSessionListView"
+                          ScrollViewer.VerticalScrollMode="Disabled"
+                          ScrollViewer.VerticalScrollBarVisibility="Disabled"
+                          ScrollViewer.HorizontalScrollMode="Disabled"
+                          ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                            Grid.Row="7"
+                           SelectionMode="Single"
+                           SelectionChanged="SessionListView_SelectionChanged"
+                           ItemContainerStyle="{StaticResource SessionItemStyle}"
+                          Visibility="Collapsed">
+                    <ListView.ItemsPanel><ItemsPanelTemplate><StackPanel/></ItemsPanelTemplate></ListView.ItemsPanel>
+                    <ListView.ItemContainerTransitions>
+                        <TransitionCollection/>
+                    </ListView.ItemContainerTransitions>
+                </ListView>
+                    </Grid>
+                    </StackPanel>
+                </ScrollViewer>
+                <StackPanel x:Name="LoadingPanel" Grid.Row="1"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Visibility="Collapsed">
+                    <ProgressRing x:Name="LoadingRing"
+                                  IsActive="False"
+                                  Width="30" Height="30"
+                                  HorizontalAlignment="Center"/>
+                    <TextBlock x:Uid="MainPage_Text016" Text="加载中..."
+                               FontSize="12" Foreground="{ThemeResource RaiSecondaryTextBrush}"
+                               HorizontalAlignment="Center"
+                               Margin="0,8,0,0"/>
+                </StackPanel>
+            </Grid>
+
+            <!-- 分隔线 -->
+            <Border x:Name="BottomSeparator"
+                    Grid.Row="3" Height="1" Margin="12,0,12,0"
+                    Background="{ThemeResource SystemControlForegroundBaseLowBrush}" Opacity="0.3"/>
+
+            <!-- 底部：用户头像 + 文件 + 设置 -->
+            <Grid x:Name="SidebarFooter"
+                  Grid.Row="4" Height="56" Padding="10,8"
+                  Tag="PageHeaderSurface"
+                  Background="{ThemeResource SystemControlBackgroundChromeMediumBrush}">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- 头像与用户名：点击进入账户设置页 -->
+                <Button x:Uid="MainPage_UserProfileButton" x:Name="UserProfileButton"
+                        Grid.Column="0" Grid.ColumnSpan="2"
+                        HorizontalAlignment="Stretch"
+                        HorizontalContentAlignment="Left"
+                        VerticalContentAlignment="Center"
+                        VerticalAlignment="Stretch"
+                        Background="Transparent" BorderThickness="0"
+                        Padding="4"
+                        Click="UserProfileButton_Click"
+                        ToolTipService.ToolTip="账户设置">
+                    <Grid x:Name="UserProfileContent">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <Border x:Name="UserAvatarBorder"
+                                Grid.Column="0"
+                                Width="32" Height="32"
+                                Tag="UserAvatarSurface"
+                                CornerRadius="16"
+                                Background="{ThemeResource SystemControlHighlightAccentBrush}"
+                                HorizontalAlignment="Center" VerticalAlignment="Center">
+                            <Grid>
+                                <Border x:Name="UserAvatarImageBorder" Width="32" Height="32" CornerRadius="16" Tag="UserAvatarSurface"/>
+                                <TextBlock x:Name="AvatarTextBlock"
+                                           Text="U"
+                                           FontSize="14" FontWeight="Bold"
+                                           Foreground="White"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Grid>
+                        </Border>
+
+                        <TextBlock x:Uid="MainPage_UsernameTextBlock" Grid.Column="1"
+                                   x:Name="UsernameTextBlock"
+                                   Text="用户"
+                                   Margin="10,0,0,0"
+                                   VerticalAlignment="Center"
+                                   FontSize="13"/>
+                    </Grid>
+                </Button>
+
+                <Button x:Uid="MainPage_ScanLoginButton" x:Name="ScanLoginButton" Grid.Column="2" Width="40" Height="40"
+                        Padding="0" Background="Transparent" BorderThickness="0"
+                        ToolTipService.ToolTip="扫码授权另一台设备登录"
+                        AutomationProperties.Name="扫码授权另一台设备登录"
+                        Click="ScanLoginButton_Click">
+                    <!-- SVG viewBox has negative Y; normalize to a zero-origin path before native scaling. -->
+
+                </Button>
+
+                <Button x:Uid="MainPage_FileLibraryButton" x:Name="FileLibraryButton"
+                        Grid.Column="3"
+                        Content="&#xE8B7;"
+                        FontFamily="Segoe MDL2 Assets"
+                        FontSize="16"
+                        Width="40" Height="40"
+                        Background="Transparent" BorderThickness="0"
+                        Click="FileLibraryButton_Click"
+                        ToolTipService.ToolTip="文件"
+                        AutomationProperties.Name="文件"/>
+
+                <Button Grid.Column="4"
+                         x:Name="SettingsButton"
+                        Content="&#xE713;"
+                         FontFamily="Segoe MDL2 Assets"
+                         FontSize="16"
+                         Width="40" Height="40"
+                         Background="Transparent" BorderThickness="0"
+                        Click="SettingsButton_Click"/>
+            </Grid>
+            <Grid x:Name="Mdl2SidebarCommandsHost" Grid.Row="4" Visibility="Collapsed"/>
+        </Grid>
+        <SplitView x:Name="Mdl2NavigationView" Grid.Row="1" Grid.ColumnSpan="2"
+                   Visibility="Collapsed" OpenPaneLength="280"
+                   DisplayMode="Overlay" PaneClosed="Mdl2NavigationView_PaneClosed"/>
+    </Grid>
+</Page>

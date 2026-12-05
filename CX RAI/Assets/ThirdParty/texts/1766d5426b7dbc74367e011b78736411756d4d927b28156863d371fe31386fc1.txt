@@ -1,0 +1,6 @@
+{
+  "authors": "Microsoft",
+  "licenseUrl": "https://github.com/Microsoft/dotnet/blob/master/releases/UWP/LICENSE.TXT",
+  "projectUrl": "http://github.com/dotnet",
+  "copyright": "© Microsoft Corporation. All rights reserved."
+}

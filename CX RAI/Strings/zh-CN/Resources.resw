@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="ChatPage_AttachButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>更多功能</value></data>
+  <data name="ChatPage_ClearAttachmentButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>移除附件</value></data>
+  <data name="ChatPage_ClearQuotedMessageButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>取消引用</value></data>
+  <data name="ChatPage_ClearSelectedSkillButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>取消全部已选技能</value></data>
+  <data name="ChatPage_ClearWorkingDirectoryButton.Text" xml:space="preserve"><value>移除工作目录</value></data>
+  <data name="ChatPage_ClipboardImageSuggestion.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>添加剪贴板图片为附件</value></data>
+  <data name="ChatPage_InputTextBox.PlaceholderText" xml:space="preserve"><value>输入消息，输入 @ 调用技能；可粘贴文件或图片</value></data>
+  <data name="ChatPage_ModelSelectorFlyout.Text" xml:space="preserve"><value>模型 · 智能模型</value></data>
+  <data name="ChatPage_OcrAttachmentButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>识别图片文字</value></data>
+  <data name="ChatPage_OpenWorkingDirectoryButton.Text" xml:space="preserve"><value>在资源管理器中打开</value></data>
+  <data name="ChatPage_ReselectWorkingDirectoryButton.Text" xml:space="preserve"><value>重新选择工作目录</value></data>
+  <data name="ChatPage_SendButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>发送</value></data>
+  <data name="ChatPage_SendButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>发送</value></data>
+  <data name="ChatPage_SkillsMenuItem.Text" xml:space="preserve"><value>技能</value></data>
+  <data name="ChatPage_Text001.Text" xml:space="preserve"><value>询问任何问题 :D</value></data>
+  <data name="ChatPage_Text002.Text" xml:space="preserve"><value>输入消息开始对话</value></data>
+  <data name="ChatPage_Text003.Text" xml:space="preserve"><value>加载中...</value></data>
+  <data name="ChatPage_Text005.Text" xml:space="preserve"><value>添加附件</value></data>
+  <data name="ChatPage_Text006.Text" xml:space="preserve"><value>剪贴板中的图片</value></data>
+  <data name="ChatPage_Text009.Text" xml:space="preserve"><value>Agent 工作目录</value></data>
+  <data name="ChatPage_Text020.Text" xml:space="preserve"><value>指定技能（持续使用，直到取消）</value></data>
+  <data name="ChatPage_Text027.Text" xml:space="preserve"><value>智能模型</value></data>
+  <data name="ChatPage_Text028.Text" xml:space="preserve"><value>快速</value></data>
+  <data name="ChatPage_Text029.Text" xml:space="preserve"><value>思考</value></data>
+  <data name="ChatPage_Text030.Text" xml:space="preserve"><value>深度研究 · 多模型</value></data>
+  <data name="ChatPage_Text034.Text" xml:space="preserve"><value>选择复制消息</value></data>
+  <data name="ChatPage_Text035.Content" xml:space="preserve"><value>返回对话</value></data>
+  <data name="ChatPage_Text036.Text" xml:space="preserve"><value>当前消息快照：长按或拖动文字精确选择，可跨消息和表格复制。</value></data>
+  <data name="ChatPage_ToolPermissionAllowButton.Content" xml:space="preserve"><value>允许本次</value></data>
+  <data name="ChatPage_ToolPermissionAlwaysButton.Content" xml:space="preserve"><value>始终允许</value></data>
+  <data name="ChatPage_ToolPermissionAlwaysButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>当前对话内该类型操作不再询问，自动处理</value></data>
+  <data name="ChatPage_ToolPermissionDenyButton.Content" xml:space="preserve"><value>拒绝</value></data>
+  <data name="ChatPage_ToolPermissionFullCommandButton.Content" xml:space="preserve"><value>查看完整命令</value></data>
+  <data name="ChatPage_ToolPermissionFullCommandButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>查看完整的命令/脚本内容</value></data>
+  <data name="ChatPage_ToolPermissionIgnoreButton.Content" xml:space="preserve"><value>忽略</value></data>
+  <data name="ChatPage_ToolPermissionTitle.Text" xml:space="preserve"><value>AI 请求执行敏感操作</value></data>
+  <data name="ChatPage_UploadFileMenuItem.Text" xml:space="preserve"><value>上传文件</value></data>
+  <data name="ChatPage_UploadImageMenuItem.Text" xml:space="preserve"><value>上传图片</value></data>
+  <data name="ChatPage_VoiceInputButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>语音输入</value></data>
+  <data name="ChatPage_VoiceInputButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>语音输入</value></data>
+  <data name="CrfFileDisplayName" xml:space="preserve"><value>CX RAI 对话文件</value></data>
+  <data name="ExplanationPage_StatusTextBlock.Text" xml:space="preserve"><value>正在加载解释...</value></data>
+  <data name="ExplanationPage_Text001.Text" xml:space="preserve"><value>返回对话</value></data>
+  <data name="ExplanationPage_TitleTextBlock.Text" xml:space="preserve"><value>解释</value></data>
+  <data name="FileLibraryPage_Files.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>账号文件</value></data>
+  <data name="FileLibraryPage_More.Content" xml:space="preserve"><value>加载更多</value></data>
+  <data name="FileLibraryPage_RefreshButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>刷新</value></data>
+  <data name="FileLibraryPage_RefreshButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>刷新</value></data>
+  <data name="FileLibraryPage_Search.PlaceholderText" xml:space="preserve"><value>搜索文件名</value></data>
+  <data name="FileLibraryPage_Search.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>搜索文件名</value></data>
+  <data name="FileLibraryPage_Text001.Text" xml:space="preserve"><value>文件</value></data>
+  <data name="FileLibraryPage_Text002.Text" xml:space="preserve"><value>与 RAI Web 同步的账号文件库</value></data>
+  <data name="FileLibraryPage_UploadButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>上传文件</value></data>
+  <data name="FileLibraryPage_UploadButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>上传文件</value></data>
+  <data name="LoginPage_CancelTwoFactorButton.Content" xml:space="preserve"><value>取 消</value></data>
+  <data name="LoginPage_EmailTextBox.PlaceholderText" xml:space="preserve"><value>请输入邮箱</value></data>
+  <data name="LoginPage_LoginButton.Content" xml:space="preserve"><value>登 录</value></data>
+  <data name="LoginPage_PasswordBox.PlaceholderText" xml:space="preserve"><value>请输入密码</value></data>
+  <data name="LoginPage_RememberPasswordCheckBox.Content" xml:space="preserve"><value>安全记住密码</value></data>
+  <data name="LoginPage_Text001.Text" xml:space="preserve"><value>服务器地址</value></data>
+  <data name="LoginPage_Text002.Text" xml:space="preserve"><value>邮箱</value></data>
+  <data name="LoginPage_Text004.Text" xml:space="preserve"><value>密码</value></data>
+  <data name="LoginPage_Text007.Text" xml:space="preserve"><value>双因素认证</value></data>
+  <data name="LoginPage_Text008.Text" xml:space="preserve"><value>输入身份验证器验证码或恢复码</value></data>
+  <data name="LoginPage_Text013.Content" xml:space="preserve"><value>立即注册</value></data>
+  <data name="LoginPage_Text014.Content" xml:space="preserve"><value>扫码登录</value></data>
+  <data name="LoginPage_Text015.Text" xml:space="preserve"><value>问：为什么使用自己的 API Key，仍然需要登录 RAI 账号？</value></data>
+  <data name="LoginPage_Text016.Text" xml:space="preserve"><value>答：RAI 的账号系统主要用于同步用户信息、统计应用使用情况以及支持 RAI 项目的持续开发。</value></data>
+  <data name="LoginPage_Text017.Text" xml:space="preserve"><value>API Key 仅用于连接用户自行选择的第三方 AI 服务，不代表 RAI 会代替用户管理或使用该 Key。</value></data>
+  <data name="LoginPage_Text018.Text" xml:space="preserve"><value>CX RAI 不会上传用户的 API Key，用户的 Key 只在本地 Windows 凭据库保存，所有相关请求均按照用户配置执行。</value></data>
+  <data name="LoginPage_Text019.Text" xml:space="preserve"><value>自定义 API Key 功能旨在为高级用户提供更多选择，同时保持普通用户开箱即用的体验。</value></data>
+  <data name="LoginPage_Text020.Text" xml:space="preserve"><value>检查更新</value></data>
+  <data name="LoginPage_TwoFactorCodeTextBox.PlaceholderText" xml:space="preserve"><value>6 位验证码或恢复码</value></data>
+  <data name="LoginPage_VerifyTwoFactorButton.Content" xml:space="preserve"><value>验 证</value></data>
+  <data name="LoginRegisterPage_Text001.Text" xml:space="preserve"><value>返回登录</value></data>
+  <data name="ManualUpdate_Check.Content" xml:space="preserve"><value>检查更新</value></data>
+  <data name="ManualUpdate_Source.Text" xml:space="preserve"><value>更新源</value></data>
+  <data name="ManualUpdate_Automatic.Content" xml:space="preserve"><value>自动（选最新）</value></data>
+  <data name="ManualUpdate_Server.Content" xml:space="preserve"><value>RAI 服务器</value></data>
+  <data name="MainPage_FileLibraryButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>文件</value></data>
+  <data name="MainPage_FileLibraryButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>文件</value></data>
+  <data name="MainPage_FolderSectionHeaderButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>文件夹</value></data>
+  <data name="MainPage_NewFolderButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>新建文件夹</value></data>
+  <data name="MainPage_NewFolderButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>新建文件夹</value></data>
+  <data name="MainPage_RefreshCurrentChatButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>刷新对话列表与当前对话</value></data>
+  <data name="MainPage_ScanLoginButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>扫码授权另一台设备登录</value></data>
+  <data name="MainPage_ScanLoginButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>扫码授权另一台设备登录</value></data>
+  <data name="MainPage_SearchBox.PlaceholderText" xml:space="preserve"><value>搜索对话</value></data>
+  <data name="MainPage_TemporaryChatButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>临时对话</value></data>
+  <data name="MainPage_Text002.Text" xml:space="preserve"><value>询问任何问题 :D</value></data>
+  <data name="MainPage_Text003.Text" xml:space="preserve"><value>选择左侧的对话开始聊天</value></data>
+  <data name="MainPage_Text005.Text" xml:space="preserve"><value>新建对话</value></data>
+  <data name="MainPage_Text007.Text" xml:space="preserve"><value>保存型临时对话</value></data>
+  <data name="MainPage_Text008.Text" xml:space="preserve"><value>传统临时对话</value></data>
+  <data name="MainPage_Text009.Text" xml:space="preserve"><value>临时对话</value></data>
+  <data name="MainPage_Text011.Text" xml:space="preserve"><value>文件夹</value></data>
+  <data name="MainPage_Text013.Text" xml:space="preserve"><value>置顶对话</value></data>
+  <data name="MainPage_Text014.Text" xml:space="preserve"><value>对话</value></data>
+  <data name="MainPage_Text015.Text" xml:space="preserve"><value>第三方模型对话</value></data>
+  <data name="MainPage_Text016.Text" xml:space="preserve"><value>加载中...</value></data>
+  <data name="MainPage_UserProfileButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>账户设置</value></data>
+  <data name="MainPage_UsernameTextBlock.Text" xml:space="preserve"><value>用户</value></data>
+  <data name="SettingsAboutPage_AutomaticUpdatesToggle.Header" xml:space="preserve"><value>自动检查并更新</value></data>
+  <data name="SettingsAboutPage_AutomaticUpdatesToggle.OffContent" xml:space="preserve"><value>关闭</value></data>
+  <data name="SettingsAboutPage_AutomaticUpdatesToggle.OnContent" xml:space="preserve"><value>开启（默认）</value></data>
+  <data name="SettingsAboutPage_CheckForUpdatesButton.Content" xml:space="preserve"><value>检查更新</value></data>
+  <data name="SettingsAboutPage_ExportDiagnosticsButton.Content" xml:space="preserve"><value>导出诊断日志</value></data>
+  <data name="SettingsAboutPage_Text001.Text" xml:space="preserve"><value>返回设置</value></data>
+  <data name="SettingsAboutPage_Text002.Text" xml:space="preserve"><value>关于</value></data>
+  <data name="SettingsAboutPage_Text004.Text" xml:space="preserve"><value>同时检查 RAI 更新服务器、GitHub 和 OneDrive，按版本号选择最新包。桌面端后台下载并验证签名，在关闭窗口或托盘退出时安装；生成中、独立窗口或远程服务仍在使用时延后。退出触发的更新不会重新打开窗口。手机由系统确认安装。</value></data>
+  <data name="SettingsAboutPage_Text005.Text" xml:space="preserve"><value>更新源</value></data>
+  <data name="SettingsAboutPage_Text006.Content" xml:space="preserve"><value>自动（选最新）</value></data>
+  <data name="SettingsAboutPage_UpdateServer.Content" xml:space="preserve"><value>RAI 服务器</value></data>
+  <data name="SettingsAboutPage_Text008.Text" xml:space="preserve"><value>诊断日志</value></data>
+  <data name="SettingsAboutPage_Text009.Text" xml:space="preserve"><value>导出最近的脱敏事件、请求编号、耗时和流式统计。不含密钥、聊天正文、文件名或账号信息；只保存到你选择的位置，不会自动上传。</value></data>
+  <data name="SettingsAboutPage_ServerLogs.Text" xml:space="preserve"><value>登录后，操作标识、账户、毫秒时间、对话与请求编号、IP、系统环境、模型与技能状态及错误元数据会记录到服务器，供管理员排障，保留 30 天。不记录密码、API Key 或聊天正文。</value></data>
+  <data name="SettingsAboutPage_Text011.Text" xml:space="preserve"><value>设置备份</value></data>
+  <data name="SettingsAboutPage_Text012.Text" xml:space="preserve"><value>导出或导入自定义 API 和本地应用设置。备份文件包含 API Key，请务必妥善保存，谨防 API Key 泄露。</value></data>
+  <data name="SettingsAboutPage_Text013.Text" xml:space="preserve"><value>导出设置</value></data>
+  <data name="SettingsAboutPage_Text014.Text" xml:space="preserve"><value>导入设置</value></data>
+  <data name="SettingsAboutPage_Text015.Text" xml:space="preserve"><value>打包构建: Master Tea</value></data>
+  <data name="SettingsAboutPage_Text016.Text" xml:space="preserve"><value>RAI Web：Rick 全权构建；CX RAI：老茶最初开发，Rick 中后期维护</value></data>
+  <data name="SettingsAboutPage_Text017.Text" xml:space="preserve"><value>GitHub 仓库</value></data>
+  <data name="SettingsAboutPage_Text018.Text" xml:space="preserve"><value>联系我们</value></data>
+  <data name="SettingsAboutPage_Text019.Text" xml:space="preserve"><value>AI功能，点数会员，新功能提议，合作共创，请联系：</value></data>
+  <data name="SettingsAboutPage_Text020.Text" xml:space="preserve"><value>CX RAI软件BUG，功能缺失，建议意见，请联系：</value></data>
+  <data name="SettingsAboutPage_Text021.Text" xml:space="preserve"><value>或</value></data>
+  <data name="SettingsAccountPage_AutoLoginCheckBox.Content" xml:space="preserve"><value>启用自动登录（下次启动时自动登录已保存的账号）</value></data>
+  <data name="SettingsAccountPage_CancelUsernameButton.Content" xml:space="preserve"><value>取消</value></data>
+  <data name="SettingsAccountPage_ChangeAvatarButton.Content" xml:space="preserve"><value>更换头像</value></data>
+  <data name="SettingsAccountPage_CheckinButton.Content" xml:space="preserve"><value>每日签到 +20</value></data>
+  <data name="SettingsAccountPage_DevicesButton.Content" xml:space="preserve"><value>登录设备管理</value></data>
+  <data name="SettingsAccountPage_EditUsernameButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>修改用户名</value></data>
+  <data name="SettingsAccountPage_LogoutButton.Content" xml:space="preserve"><value>退出登录</value></data>
+  <data name="SettingsAccountPage_MembershipStatusTextBlock.Text" xml:space="preserve"><value>正在同步会员状态...</value></data>
+  <data name="SettingsAccountPage_RedeemMaxButton.Content" xml:space="preserve"><value>6,000 点兑换</value></data>
+  <data name="SettingsAccountPage_RedeemProButton.Content" xml:space="preserve"><value>560 点兑换</value></data>
+  <data name="SettingsAccountPage_SaveUsernameButton.Content" xml:space="preserve"><value>保存</value></data>
+  <data name="SettingsAccountPage_Text001.Text" xml:space="preserve"><value>返回设置</value></data>
+  <data name="SettingsAccountPage_Text002.Text" xml:space="preserve"><value>账户</value></data>
+  <data name="SettingsAccountPage_Text009.Text" xml:space="preserve"><value>头像将居中裁剪为方形</value></data>
+  <data name="SettingsAccountPage_Text011.Text" xml:space="preserve"><value>会员与点数</value></data>
+  <data name="SettingsAccountPage_Text013.Text" xml:space="preserve"><value>当前点数</value></data>
+  <data name="SettingsAccountPage_Text014.Text" xml:space="preserve"><value>滚动 24 小时对话额度</value></data>
+  <data name="SettingsAccountPage_Text015.Text" xml:space="preserve"><value>模型                 Free / Pro / MAX
+GPT 6.2 Astra           3 / 50 / 80 次
+GPT 6.2 Sol          50 / 100 / 200 次</value></data>
+  <data name="SettingsAccountPage_Text016.Text" xml:space="preserve"><value>用户提问且 AI 成功答完计 1 次；失败、取消、供应商重试及内部工具调用不重复扣次。各模型独立按滚动 24 小时计算，同账号 Web 与 CX RAI 共用额度，达到上限后等待恢复，不自动扣积分。DeepSeek V4.1 Flash 未设置本表次数上限。研究使用的每个 GPT 模型每轮问答最多计 1 次。</value></data>
+  <data name="SettingsAccountPage_Text017.Text" xml:space="preserve"><value>点数兑换会员</value></data>
+  <data name="SettingsAccountPage_Text018.Text" xml:space="preserve"><value>560 点数 / 30 天</value></data>
+  <data name="SettingsAccountPage_Text019.Text" xml:space="preserve"><value>约 28 天签到可兑换</value></data>
+  <data name="SettingsAccountPage_Text021.Text" xml:space="preserve"><value>6,000 点数 / 30 天</value></data>
+  <data name="SettingsAccountPage_Text022.Text" xml:space="preserve"><value>适合重度使用场景</value></data>
+  <data name="SettingsAccountPage_Text024.Text" xml:space="preserve"><value>安全</value></data>
+  <data name="SettingsAccountPage_Text026.Text" xml:space="preserve"><value>识别本机并同步设备名称、系统版本和浏览器内核。</value></data>
+  <data name="SettingsAccountPage_Text027.Text" xml:space="preserve"><value>自动登录</value></data>
+  <data name="SettingsAccountPage_UsernameEditorTextBox.PlaceholderText" xml:space="preserve"><value>输入用户名</value></data>
+  <data name="SettingsAccountPage_UsernameTextBlock.Text" xml:space="preserve"><value>未登录</value></data>
+  <data name="SettingsCustomApiPage_ApiKeyPasswordBox.PlaceholderText" xml:space="preserve"><value>输入 API Key</value></data>
+  <data name="SettingsCustomApiPage_DisplayNameTextBox.PlaceholderText" xml:space="preserve"><value>例如：UWP RAI GPT</value></data>
+  <data name="SettingsCustomApiPage_EditorTitleTextBlock.Text" xml:space="preserve"><value>新增 API</value></data>
+  <data name="SettingsCustomApiPage_ImportCrfButton.Content" xml:space="preserve"><value>导入 CRF 文件</value></data>
+  <data name="SettingsCustomApiPage_ModelNameTextBox.PlaceholderText" xml:space="preserve"><value>例如：gpt-5.5</value></data>
+  <data name="SettingsCustomApiPage_RemoveButton.Content" xml:space="preserve"><value>删除</value></data>
+  <data name="SettingsCustomApiPage_SaveButton.Content" xml:space="preserve"><value>保存 API</value></data>
+  <data name="SettingsCustomApiPage_SaveLocalConversationsToggleSwitch.Header" xml:space="preserve"><value>对话内容保存本地</value></data>
+  <data name="SettingsCustomApiPage_SaveLocalConversationsToggleSwitch.OffContent" xml:space="preserve"><value>关</value></data>
+  <data name="SettingsCustomApiPage_SaveLocalConversationsToggleSwitch.OnContent" xml:space="preserve"><value>开</value></data>
+  <data name="SettingsCustomApiPage_Text001.Text" xml:space="preserve"><value>返回设置</value></data>
+  <data name="SettingsCustomApiPage_Text002.Text" xml:space="preserve"><value>自定义 API 管理</value></data>
+  <data name="SettingsCustomApiPage_Text003.Text" xml:space="preserve"><value>使用 OpenAI 兼容的 Chat Completions API。显示名称仅用于应用界面；API 模型 ID 必须与服务商文档一致。API Key 使用系统凭据保险箱保存。</value></data>
+  <data name="SettingsCustomApiPage_Text004.Text" xml:space="preserve"><value>导入 CRF 对话</value></data>
+  <data name="SettingsCustomApiPage_Text005.Text" xml:space="preserve"><value>导入 CX RAI 的 CRF 文件，系统会自动检测对话类型，并恢复其中的用户问题和 AI 回复。</value></data>
+  <data name="SettingsCustomApiPage_Text008.Text" xml:space="preserve"><value>已导入的 API</value></data>
+  <data name="SettingsCustomApiPage_Text009.Content" xml:space="preserve"><value>新增 API</value></data>
+  <data name="SettingsCustomApiPage_Text011.Text" xml:space="preserve"><value>显示名称</value></data>
+  <data name="SettingsCustomApiPage_Text013.Text" xml:space="preserve"><value>API 模型 ID</value></data>
+  <data name="SettingsCustomApiPage_Text018.Text" xml:space="preserve"><value>可靠的提供商：</value></data>
+  <data name="SettingsCustomApiPage_Text019.Text" xml:space="preserve"><value>没有找到可靠的API？</value></data>
+  <data name="SettingsCustomApiPage_Text020.Content" xml:space="preserve"><value>去Fast申请一个</value></data>
+  <data name="SettingsCustomApiPage_Text021.Text" xml:space="preserve"><value>问：为什么使用自己的 API Key，仍然需要登录 RAI 账号？</value></data>
+  <data name="SettingsCustomApiPage_Text022.Text" xml:space="preserve"><value>答：CX RAI 的账号系统主要用于同步用户信息、统计应用使用情况以及支持 RAI 项目的持续开发。</value></data>
+  <data name="SettingsCustomApiPage_Text023.Text" xml:space="preserve"><value>API Key 仅用于连接用户自行选择的 AI 服务，不代表 RAI 会代替用户管理或使用该 Key。</value></data>
+  <data name="SettingsCustomApiPage_Text024.Text" xml:space="preserve"><value>CX RAI 不会上传用户的 API Key，你的 Key 只在本地 Windows 凭据库保存，所有相关请求均按照用户配置执行。</value></data>
+  <data name="SettingsCustomApiPage_Text025.Text" xml:space="preserve"><value>自定义 API Key 功能旨在为高级用户提供更多选择，同时保持普通用户开箱即用的体验。</value></data>
+  <data name="SettingsDesktopPage_AutoStartDescriptionTextBlock.Text" xml:space="preserve"><value>开启后，登录 Windows 时自动在后台运行 CX RAI 并常驻系统托盘；点击托盘图标即可打开窗口。不会弹窗，仅在需要管理员权限的操作时才会请求授权。</value></data>
+  <data name="SettingsDesktopPage_AutoStartToggleSwitch.Header" xml:space="preserve"><value>开机自启</value></data>
+  <data name="SettingsDesktopPage_HelperAdminModeToggleSwitch.Header" xml:space="preserve"><value>始终以管理员模式运行辅助程序</value></data>
+  <data name="SettingsDesktopPage_MainWindowCloseBehaviorComboBox.Header" xml:space="preserve"><value>关闭主窗口后</value></data>
+  <data name="SettingsDesktopPage_PetAlwaysOnTopToggleSwitch.Header" xml:space="preserve"><value>始终置顶</value></data>
+  <data name="SettingsDesktopPage_PetAnimEnabledToggleSwitch.Header" xml:space="preserve"><value>动态效果</value></data>
+  <data name="SettingsDesktopPage_PetEnabledToggleSwitch.Header" xml:space="preserve"><value>启用桌面宠物</value></data>
+  <data name="SettingsDesktopPage_SelectionExplainToggleSwitch.Header" xml:space="preserve"><value>划词解释</value></data>
+  <data name="SettingsDesktopPage_SelectionTranslateToggleSwitch.Header" xml:space="preserve"><value>划词翻译</value></data>
+  <data name="SettingsDesktopPage_Text001.Text" xml:space="preserve"><value>返回设置</value></data>
+  <data name="SettingsDesktopPage_Text002.Text" xml:space="preserve"><value>桌面程序</value></data>
+  <data name="SettingsDesktopPage_Text003.Text" xml:space="preserve"><value>仅适用于 Windows 桌面端的行为与外观。</value></data>
+  <data name="SettingsDesktopPage_Text005.Content" xml:space="preserve"><value>保留划词、翻译和系统托盘（默认）</value></data>
+  <data name="SettingsDesktopPage_Text006.Content" xml:space="preserve"><value>退出应用和辅助程序</value></data>
+  <data name="SettingsDesktopPage_Text007.Text" xml:space="preserve"><value>常驻模式会保留后台处理服务；点击系统托盘图标可重新打开主窗口。托盘中的“退出”始终结束应用和辅助程序。</value></data>
+  <data name="SettingsDesktopPage_Text011.Text" xml:space="preserve"><value>开启后，辅助程序以管理员权限运行：需要管理员权限的命令直接执行、不再逐个弹授权窗口。开启时会弹一次系统授权窗口，且开机自启将按最高权限启动（登录时同样只弹一次）。</value></data>
+  <data name="SettingsDesktopPage_Text012.Text" xml:space="preserve"><value>系统划词</value></data>
+  <data name="SettingsDesktopPage_Text013.Text" xml:space="preserve"><value>在任何可以选择文本的地方选中文字，即可弹出浮动操作条，一键解释或翻译。使用时请保持 CX RAI 在后台运行。</value></data>
+  <data name="SettingsDesktopPage_Text015.Text" xml:space="preserve"><value>在划词操作条中显示『解释』按钮，解释选中的内容。</value></data>
+  <data name="SettingsDesktopPage_Text017.Text" xml:space="preserve"><value>在划词操作条中显示『翻译』按钮，将选中的内容翻译为简体中文（原文已是中文时翻译为英文）。</value></data>
+  <data name="SettingsDesktopPage_Text018.Text" xml:space="preserve"><value>桌面宠物</value></data>
+  <data name="SettingsDesktopPage_Text019.Text" xml:space="preserve"><value>点一下和桌宠打招呼，拖动换位置，右键可隐藏。</value></data>
+  <data name="SettingsDesktopPage_PetAppearance.Header" xml:space="preserve"><value>桌宠外观</value></data>
+  <data name="SettingsDesktopPage_PetField.Text" xml:space="preserve"><value>摄影师茶</value></data>
+  <data name="SettingsDesktopPage_PetDumpling.Text" xml:space="preserve"><value>团子茶</value></data>
+  <data name="SettingsDesktopPage_PetPixel.Text" xml:space="preserve"><value>传统像素茶</value></data>
+  <data name="SettingsDesktopPage_PetSummer.Text" xml:space="preserve"><value>夏日茶</value></data>
+  <data name="SettingsDesktopPage_PetDragon.Text" xml:space="preserve"><value>龙龙</value></data>
+  <data name="SettingsDesktopPage_PetOnly.Content" xml:space="preserve"><value>只和桌宠互动（不打开应用）</value></data>
+  <data name="SettingsDesktopPage_Text021.Text" xml:space="preserve"><value>关闭后宠物完全隐藏；重新开启后立即恢复显示。</value></data>
+  <data name="SettingsDesktopPage_Text022.Text" xml:space="preserve"><value>宠物大小</value></data>
+  <data name="SettingsDesktopPage_Text023.Content" xml:space="preserve"><value>小</value></data>
+  <data name="SettingsDesktopPage_Text024.Content" xml:space="preserve"><value>中</value></data>
+  <data name="SettingsDesktopPage_Text025.Content" xml:space="preserve"><value>大</value></data>
+  <data name="SettingsDesktopPage_Text027.Text" xml:space="preserve"><value>开启后，宠物窗口始终悬浮在其他窗口之上。</value></data>
+  <data name="SettingsDesktopPage_Text029.Text" xml:space="preserve"><value>遵循 Windows 动画设置。关闭动效时，桌宠保留当前工作姿态。</value></data>
+  <data name="SettingsDesktopPage_Text030.Text" xml:space="preserve"><value>点击宠物</value></data>
+  <data name="SettingsDesktopPage_Text031.Content" xml:space="preserve"><value>显示主界面</value></data>
+  <data name="SettingsDesktopPage_Text032.Content" xml:space="preserve"><value>新建新对话</value></data>
+  <data name="SettingsDesktopPage_Text033.Content" xml:space="preserve"><value>新建保存临时对话</value></data>
+  <data name="SettingsDesktopPage_Text034.Content" xml:space="preserve"><value>新建普通临时对话</value></data>
+  <data name="SettingsDesktopPage_Text035.Content" xml:space="preserve"><value>新建小窗口对话</value></data>
+  <data name="SettingsDesktopPage_Text036.Text" xml:space="preserve"><value>闲话频率</value></data>
+  <data name="SettingsDesktopPage_Text037.Content" xml:space="preserve"><value>关</value></data>
+  <data name="SettingsDesktopPage_Text038.Content" xml:space="preserve"><value>本地（每 3-5 分钟一句）</value></data>
+  <data name="SettingsDesktopPage_Text039.Content" xml:space="preserve"><value>AI（每 15-30 分钟一句）</value></data>
+  <data name="SettingsDesktopPage_Text040.Content" xml:space="preserve"><value>AI + 本地</value></data>
+  <data name="SettingsDesktopPage_Text041.Text" xml:space="preserve"><value>空闲时宠物偶尔在旁边冒个泡。AI 闲话频率由服务端节制，网络异常时静默跳过。</value></data>
+  <data name="SettingsDesktopPage_Text042.Text" xml:space="preserve"><value>气泡样式</value></data>
+  <data name="SettingsDesktopPage_Text043.Content" xml:space="preserve"><value>圆角</value></data>
+  <data name="SettingsDesktopPage_Text044.Content" xml:space="preserve"><value>方角</value></data>
+  <data name="SettingsDesktopPage_Text045.Text" xml:space="preserve"><value>Windows 11 默认圆角气泡，Windows 10 默认方角气泡。</value></data>
+  <data name="SettingsDevicesPage_LogoutAllDevicesButton.Content" xml:space="preserve"><value>登出所有设备</value></data>
+  <data name="SettingsDevicesPage_NoActiveDevicesTextBlock.Text" xml:space="preserve"><value>正在加载登录设备...</value></data>
+  <data name="SettingsDevicesPage_NoHistoryDevicesTextBlock.Text" xml:space="preserve"><value>没有历史登录会话。</value></data>
+  <data name="SettingsDevicesPage_RefreshButton.Content" xml:space="preserve"><value>刷新登录设备</value></data>
+  <data name="SettingsDevicesPage_Text001.Text" xml:space="preserve"><value>返回账户</value></data>
+  <data name="SettingsDevicesPage_Text002.Text" xml:space="preserve"><value>登录设备管理</value></data>
+  <data name="SettingsDevicesPage_Text003.Text" xml:space="preserve"><value>本机信息用于登录会话识别，云端会话由服务器统一审计。</value></data>
+  <data name="SettingsDevicesPage_Text004.Text" xml:space="preserve"><value>本机</value></data>
+  <data name="SettingsDevicesPage_Text007.Text" xml:space="preserve"><value>活动会话</value></data>
+  <data name="SettingsDevicesPage_Text009.Text" xml:space="preserve"><value>历史会话</value></data>
+  <data name="SettingsGeneralPage_CompatibilityModeDescriptionTextBlock.Text" xml:space="preserve"><value>开启后，双因素验证使用兼容输入界面，Markdown 删除线按普通文本显示。</value></data>
+  <data name="SettingsGeneralPage_CompatibilityModeToggleSwitch.Header" xml:space="preserve"><value>14393 兼容模式</value></data>
+  <data name="SettingsGeneralPage_CrfAutoImportToggleSwitch.Header" xml:space="preserve"><value>自动导入 CRF 文件</value></data>
+  <data name="SettingsGeneralPage_CxRemoteAuthorizationStatus.Text" xml:space="preserve"><value>远程执行已关闭</value></data>
+  <data name="SettingsGeneralPage_CxRemoteControlStatus.Text" xml:space="preserve"><value>未启用</value></data>
+  <data name="SettingsGeneralPage_CxRemoteControlToggle.Header" xml:space="preserve"><value>允许同账号 Web 授权远程执行</value></data>
+  <data name="SettingsGeneralPage_DialogFolderNamingRadioButton.Content" xml:space="preserve"><value>弹窗式重命名，适合长名称文件夹</value></data>
+  <data name="SettingsGeneralPage_EnterToSendCheckBox.Content" xml:space="preserve"><value>按 Enter 发送消息</value></data>
+  <data name="SettingsGeneralPage_FullChatHistoryLimitItem.Content" xml:space="preserve"><value>完整历史</value></data>
+  <data name="SettingsGeneralPage_InlineFolderNamingRadioButton.Content" xml:space="preserve"><value>内联式重命名，适合短名称文件夹</value></data>
+  <data name="SettingsGeneralPage_Text001.Text" xml:space="preserve"><value>返回设置</value></data>
+  <data name="SettingsGeneralPage_Text002.Text" xml:space="preserve"><value>通用</value></data>
+  <data name="SettingsGeneralPage_Text003.Text" xml:space="preserve"><value>调整侧边栏、聊天和默认模型。</value></data>
+  <data name="SettingsGeneralPage_Text004.Text" xml:space="preserve"><value>启动时打开</value></data>
+  <data name="SettingsGeneralPage_Text005.Text" xml:space="preserve"><value>选择 CX RAI 完成登录恢复后显示的内容；新对话会在首次发送内容时创建。</value></data>
+  <data name="SettingsGeneralPage_Text006.Content" xml:space="preserve"><value>新对话</value></data>
+  <data name="SettingsGeneralPage_Text007.Content" xml:space="preserve"><value>上一次离开的对话</value></data>
+  <data name="SettingsGeneralPage_Text008.Content" xml:space="preserve"><value>CX RAI 主页</value></data>
+  <data name="SettingsGeneralPage_Text010.Text" xml:space="preserve"><value>开启后，在资源管理器中打开 .crf 文件会直接导入为第三方模型本地对话。</value></data>
+  <data name="SettingsGeneralPage_Text011.Text" xml:space="preserve"><value>默认模型</value></data>
+  <data name="SettingsGeneralPage_Text012.Text" xml:space="preserve"><value>新打开的对话会默认使用此模型，仍可在输入框旁临时切换。</value></data>
+  <data name="SettingsGeneralPage_Text013.Content" xml:space="preserve"><value>智能模型</value></data>
+  <data name="SettingsGeneralPage_Text014.Content" xml:space="preserve"><value>快速</value></data>
+  <data name="SettingsGeneralPage_Text015.Content" xml:space="preserve"><value>思考</value></data>
+  <data name="SettingsGeneralPage_Text016.Content" xml:space="preserve"><value>研究</value></data>
+  <data name="SettingsGeneralPage_Text017.Text" xml:space="preserve"><value>GPT 模型压缩软阈值 258,000、上下文硬上限 272,000；DeepSeek 软阈值 400,000、硬上限 1,000,000；Luna 软阈值 258,000、硬上限 272,000。服务端压缩保留原始历史，软阈值不是上下文硬上限。</value></data>
+  <data name="SettingsGeneralPage_Text018.Text" xml:space="preserve"><value>思考档位</value></data>
+  <data name="SettingsGeneralPage_Text019.Text" xml:space="preserve"><value>首次使用智能模型和 low 思考，之后记住上次选择的模型与思考等级。手动开启思考时使用自适应。GPT 6.2 Sol 不支持关闭思考，返回的思考内容会显示。智能模型由服务端配置。</value></data>
+  <data name="SettingsGeneralPage_Text020.Text" xml:space="preserve"><value>自适应</value></data>
+  <data name="SettingsGeneralPage_Text021.Text" xml:space="preserve"><value>低</value></data>
+  <data name="SettingsGeneralPage_Text022.Text" xml:space="preserve"><value>中</value></data>
+  <data name="SettingsGeneralPage_Text023.Text" xml:space="preserve"><value>高</value></data>
+  <data name="SettingsGeneralPage_Text024.Text" xml:space="preserve"><value>聊天显示与输入</value></data>
+  <data name="SettingsGeneralPage_Text025.Text" xml:space="preserve"><value>聊天内容文字大小</value></data>
+  <data name="SettingsGeneralPage_Text026.Content" xml:space="preserve"><value>小</value></data>
+  <data name="SettingsGeneralPage_Text027.Content" xml:space="preserve"><value>标准</value></data>
+  <data name="SettingsGeneralPage_Text028.Content" xml:space="preserve"><value>大</value></data>
+  <data name="SettingsGeneralPage_Text029.Content" xml:space="preserve"><value>特大</value></data>
+  <data name="SettingsGeneralPage_Text031.Text" xml:space="preserve"><value>Shift+Enter 和 Ctrl+Enter 始终换行。关闭后，Enter 也会换行。</value></data>
+  <data name="SettingsGeneralPage_Text032.Text" xml:space="preserve"><value>历史消息数量</value></data>
+  <data name="SettingsGeneralPage_Text033.Text" xml:space="preserve"><value>控制打开对话时显示的最近消息数量，以及每次发送给模型的上下文数量。完整历史仍会保存在本机和服务器。</value></data>
+  <data name="SettingsGeneralPage_Text034.Content" xml:space="preserve"><value>30 条</value></data>
+  <data name="SettingsGeneralPage_Text035.Content" xml:space="preserve"><value>60 条</value></data>
+  <data name="SettingsGeneralPage_Text036.Content" xml:space="preserve"><value>100 条</value></data>
+  <data name="SettingsGeneralPage_Text037.Content" xml:space="preserve"><value>200 条</value></data>
+  <data name="SettingsGeneralPage_Text041.Text" xml:space="preserve"><value>侧边栏菜单字体</value></data>
+  <data name="SettingsGeneralPage_Text042.Text" xml:space="preserve"><value>调整汉堡菜单中对话、文件夹与操作项的文字大小。</value></data>
+  <data name="SettingsGeneralPage_Text043.Content" xml:space="preserve"><value>小</value></data>
+  <data name="SettingsGeneralPage_Text044.Content" xml:space="preserve"><value>中</value></data>
+  <data name="SettingsGeneralPage_Text045.Content" xml:space="preserve"><value>大</value></data>
+  <data name="SettingsGeneralPage_Text046.Text" xml:space="preserve"><value>侧边栏整体滚动</value></data>
+  <data name="SettingsGeneralPage_Text047.Text" xml:space="preserve"><value>文件夹、置顶和对话共用一个滚动列表。点击各分类标题即可展开或折叠。</value></data>
+  <data name="SettingsGeneralPage_Text048.Text" xml:space="preserve"><value>对话分类</value></data>
+  <data name="SettingsGeneralPage_Text049.Text" xml:space="preserve"><value>选择对话分类默认展开还是折叠。</value></data>
+  <data name="SettingsGeneralPage_Text050.Content" xml:space="preserve"><value>展开</value></data>
+  <data name="SettingsGeneralPage_Text051.Content" xml:space="preserve"><value>折叠此类目</value></data>
+  <data name="SettingsGeneralPage_Text052.Text" xml:space="preserve"><value>置顶分类</value></data>
+  <data name="SettingsGeneralPage_Text053.Text" xml:space="preserve"><value>选择置顶分类默认展开还是折叠。</value></data>
+  <data name="SettingsGeneralPage_Text054.Content" xml:space="preserve"><value>展开</value></data>
+  <data name="SettingsGeneralPage_Text055.Content" xml:space="preserve"><value>折叠此类目</value></data>
+  <data name="SettingsGeneralPage_Text056.Text" xml:space="preserve"><value>文件夹命名方式</value></data>
+  <data name="SettingsGeneralPage_Text060.Text" xml:space="preserve"><value>手机/其他设备上的 RAI Web → 更多 → 连接 CX RAI。新启用须明确允许 Web 逐次或持续授权文件及全信任命令，不再逐次回电脑确认；脚本可操作整台电脑，并非目录沙箱。目录仅由本机解析，变化/不可用则拒绝。helper 只保活和必要时唤醒 CX。绿点在线、黄点验证/执行中、红点离线或需重启用。PC 关闭开关/退出 helper/注销可停止；Web 可撤销持续授权。旧许可仍本机逐次确认，关闭后重新明确启用才升级。默认关闭，不随账号同步。</value></data>
+  <data name="SettingsMemoryPage_AddMemoryButton.Content" xml:space="preserve"><value>添加记忆</value></data>
+  <data name="SettingsMemoryPage_ClearMemoriesButton.Content" xml:space="preserve"><value>清空记忆</value></data>
+  <data name="SettingsMemoryPage_LongMemoryToggleSwitch.Header" xml:space="preserve"><value>启用长期记忆</value></data>
+  <data name="SettingsMemoryPage_NewMemoryTextBox.PlaceholderText" xml:space="preserve"><value>添加一条希望 RAI 长期记住的信息</value></data>
+  <data name="SettingsMemoryPage_NoMemoriesTextBlock.Text" xml:space="preserve"><value>尚未保存长期记忆。</value></data>
+  <data name="SettingsMemoryPage_Text001.Text" xml:space="preserve"><value>返回设置</value></data>
+  <data name="SettingsMemoryPage_Text002.Text" xml:space="preserve"><value>RAI 记忆</value></data>
+  <data name="SettingsMemoryPage_Text003.Text" xml:space="preserve"><value>管理 RAI 保存的长期记忆。临时对话不会读取长期记忆。</value></data>
+  <data name="SettingsMemoryPage_Text004.Text" xml:space="preserve"><value>长期记忆</value></data>
+  <data name="SettingsMemoryPage_Text005.Text" xml:space="preserve"><value>开启后，RAI 会自动记住稳定的个人信息和偏好。</value></data>
+  <data name="SettingsMemoryPage_Text009.Text" xml:space="preserve"><value>开启记忆后，RAI 会读取最近 10 条对话标题作为滚动短期记忆。</value></data>
+  <data name="SettingsNotificationsPage_HelperErrorNotificationCheckBox.Content" xml:space="preserve"><value>辅助程序报错时显示 Windows 通知</value></data>
+  <data name="SettingsNotificationsPage_ImageDownloadNotificationCheckBox.Content" xml:space="preserve"><value>Image 2 图片下载完成后显示 Windows 通知</value></data>
+  <data name="SettingsNotificationsPage_ReplyUnreadBadgeCheckBox.Content" xml:space="preserve"><value>RAI 回复未查看时在菜单显示红点</value></data>
+  <data name="SettingsNotificationsPage_ReplyWindowsNotificationCheckBox.Content" xml:space="preserve"><value>应用运行期间收到回复时显示 Windows 通知</value></data>
+  <data name="SettingsNotificationsPage_Text001.Text" xml:space="preserve"><value>返回设置</value></data>
+  <data name="SettingsNotificationsPage_Text002.Text" xml:space="preserve"><value>通知</value></data>
+  <data name="SettingsNotificationsPage_Text009.Text" xml:space="preserve"><value>默认关闭；开启后，辅助程序启动失败、操作超时或返回错误时会通知。</value></data>
+  <data name="SettingsNotificationsPage_ToolFileNotificationCheckBox.Content" xml:space="preserve"><value>文件生成或修改完成时显示 Windows 通知</value></data>
+  <data name="SettingsNotificationsPage_ToolPermissionNotificationCheckBox.Content" xml:space="preserve"><value>AI 请求工具授权时显示 Windows 通知</value></data>
+  <data name="SettingsPage_SettingsSearchBox.PlaceholderText" xml:space="preserve"><value>搜索设置</value></data>
+  <data name="SettingsPage_SettingsSearchEmptyTextBlock.Text" xml:space="preserve"><value>没有找到匹配的设置。</value></data>
+  <data name="SettingsPage_Text001.Text" xml:space="preserve"><value>设置</value></data>
+  <data name="SettingsPage_Text002.Text" xml:space="preserve"><value>选择一个分类以管理 RAI。</value></data>
+  <data name="SettingsPage_Text004.Text" xml:space="preserve"><value>通用</value></data>
+  <data name="SettingsPage_Text005.Text" xml:space="preserve"><value>侧边栏、聊天和默认模型</value></data>
+  <data name="SettingsPage_Text006.Text" xml:space="preserve"><value>导入自定义 API</value></data>
+  <data name="SettingsPage_Text007.Text" xml:space="preserve"><value>模型名称、API URL 和 API Key</value></data>
+  <data name="SettingsPage_Text008.Text" xml:space="preserve"><value>账户</value></data>
+  <data name="SettingsPage_Text009.Text" xml:space="preserve"><value>头像、登录和自动登录</value></data>
+  <data name="SettingsPage_Text010.Text" xml:space="preserve"><value>个性化</value></data>
+  <data name="SettingsPage_Text011.Text" xml:space="preserve"><value>主题、背景和桌面视觉效果</value></data>
+  <data name="SettingsPage_Text012.Text" xml:space="preserve"><value>RAI 记忆</value></data>
+  <data name="SettingsPage_Text013.Text" xml:space="preserve"><value>长期记忆和个人偏好管理</value></data>
+  <data name="SettingsPage_Text014.Text" xml:space="preserve"><value>技能管理</value></data>
+  <data name="SettingsPage_Text015.Text" xml:space="preserve"><value>安装、导入与管理 Skill 扩展</value></data>
+  <data name="SettingsPage_Text016.Text" xml:space="preserve"><value>通知</value></data>
+  <data name="SettingsPage_Text017.Text" xml:space="preserve"><value>回复、未读提醒和下载通知</value></data>
+  <data name="SettingsPage_Text018.Text" xml:space="preserve"><value>桌面程序</value></data>
+  <data name="SettingsPage_Text019.Text" xml:space="preserve"><value>开机自启、系统划词和桌面宠物</value></data>
+  <data name="SettingsPage_Text020.Text" xml:space="preserve"><value>缓存与存储</value></data>
+  <data name="SettingsPage_Text021.Text" xml:space="preserve"><value>文字消息与生成图片缓存</value></data>
+  <data name="SettingsPage_Text022.Text" xml:space="preserve"><value>开发者选项</value></data>
+  <data name="SettingsPage_Text023.Text" xml:space="preserve"><value>请求诊断、token 用量、缓存率和服务器</value></data>
+  <data name="SettingsPage_Text024.Text" xml:space="preserve"><value>关于</value></data>
+  <data name="SettingsPage_Text025.Text" xml:space="preserve"><value>版本、系统信息和项目链接</value></data>
+  <data name="SettingsPersonalizationPage_AccentDescription.Text" xml:space="preserve"><value>自定义 CX RAI 内按钮、选中项等强调主题色，不再跟随系统。</value></data>
+  <data name="SettingsPersonalizationPage_AccentHeading.Text" xml:space="preserve"><value>强调色</value></data>
+  <data name="SettingsPersonalizationPage_AcrylicTransparencyDescription.Text" xml:space="preserve"><value>仅适用于 Windows 10 1809 及以上桌面端；需开启本节的侧边栏透明效果且侧边栏不显示图片背景。数值越高越透明。</value></data>
+  <data name="SettingsPersonalizationPage_AcrylicTransparencyHeading.Text" xml:space="preserve"><value>亚克力透明度调节</value></data>
+  <data name="SettingsPersonalizationPage_AppThemeModeComboBox.Header" xml:space="preserve"><value>界面颜色</value></data>
+  <data name="SettingsPersonalizationPage_BackgroundAreasHeading.Text" xml:space="preserve"><value>在以下区域显示背景图片</value></data>
+  <data name="SettingsPersonalizationPage_BackgroundBlurDescription.Text" xml:space="preserve"><value>0 为原图；数值越大，背景图片越模糊。</value></data>
+  <data name="SettingsPersonalizationPage_BackgroundBlurHeading.Text" xml:space="preserve"><value>背景图片模糊度</value></data>
+  <data name="SettingsPersonalizationPage_BackgroundDescription.Text" xml:space="preserve"><value>为所有页面设置统一的图片背景，设置仅保存在本机。</value></data>
+  <data name="SettingsPersonalizationPage_BackgroundHeading.Text" xml:space="preserve"><value>界面背景</value></data>
+  <data name="SettingsPersonalizationPage_BackgroundImageToggleSwitch.Header" xml:space="preserve"><value>使用图片背景</value></data>
+  <data name="SettingsPersonalizationPage_BrightnessDescription.Text" xml:space="preserve"><value>调节图片背景亮度；100% 为原图，数值越低越暗。</value></data>
+  <data name="SettingsPersonalizationPage_BrightnessHeading.Text" xml:space="preserve"><value>亮度调节</value></data>
+  <data name="SettingsPersonalizationPage_ChooseBackgroundImageButton.Content" xml:space="preserve"><value>选择图片</value></data>
+  <data name="SettingsPersonalizationPage_ChooseCustomAccentButton.Content" xml:space="preserve"><value>自定义颜色…</value></data>
+  <data name="SettingsPersonalizationPage_ChooseMobileStatusBarColorButton.Content" xml:space="preserve"><value>自定义状态栏颜色…</value></data>
+  <data name="SettingsPersonalizationPage_DesktopVisualEffectsDescription.Text" xml:space="preserve"><value>管理 Windows 11 云母效果和 Windows 10 侧边栏亚克力效果。</value></data>
+  <data name="SettingsPersonalizationPage_DesktopVisualEffectsHeading.Text" xml:space="preserve"><value>桌面视觉效果</value></data>
+  <data name="SettingsPersonalizationPage_MaterialEffectDescription.Text" xml:space="preserve"><value>菜单和侧边栏默认跟随系统透明效果；手动开启后忽略系统透明效果开关。高对比度、旧系统或不支持的显卡仍使用清晰的不透明背景。</value></data>
+  <data name="SettingsPersonalizationPage_MaterialEffectModeComboBox.Header" xml:space="preserve"><value>模糊材质</value></data>
+  <data name="SettingsPersonalizationPage_MobileStatusBarColorDescription.Text" xml:space="preserve"><value>仅 Windows Phone 显示；未设置时跟随应用顶栏颜色。</value></data>
+  <data name="SettingsPersonalizationPage_MobileStatusBarColorHeading.Text" xml:space="preserve"><value>状态栏颜色</value></data>
+  <data name="SettingsPersonalizationPage_MobileStatusBarColorValueText.Text" xml:space="preserve"><value>跟随顶栏</value></data>
+  <data name="SettingsPersonalizationPage_RemoveBackgroundImageButton.Content" xml:space="preserve"><value>移除图片</value></data>
+  <data name="SettingsPersonalizationPage_ResetAccentButton.Content" xml:space="preserve"><value>恢复系统强调色</value></data>
+  <data name="SettingsPersonalizationPage_ResetMobileStatusBarColorButton.Content" xml:space="preserve"><value>跟随顶栏</value></data>
+  <data name="SettingsPersonalizationPage_ShowBackgroundInSidebarCheckBox.Content" xml:space="preserve"><value>侧边栏</value></data>
+  <data name="SettingsPersonalizationPage_ShowBackgroundInTitleBarCheckBox.Content" xml:space="preserve"><value>标题栏</value></data>
+  <data name="SettingsPersonalizationPage_SidebarAcrylicDescriptionText.Text" xml:space="preserve"><value>开启后侧边栏使用 Windows 10 亚克力透明效果。</value></data>
+  <data name="SettingsPersonalizationPage_SidebarAcrylicToggleSwitch.Header" xml:space="preserve"><value>侧边栏透明效果</value></data>
+  <data name="SettingsPersonalizationPage_Text001.Text" xml:space="preserve"><value>返回设置</value></data>
+  <data name="SettingsPersonalizationPage_Text002.Text" xml:space="preserve"><value>个性化</value></data>
+  <data name="SettingsPersonalizationPage_Text003.Text" xml:space="preserve"><value>自定义强调主题色、界面背景和桌面视觉效果。RAI 的基础行为规则由应用内置，不能修改。</value></data>
+  <data name="SettingsPersonalizationPage_Text007.Content" xml:space="preserve"><value>跟随系统</value></data>
+  <data name="SettingsPersonalizationPage_Text008.Content" xml:space="preserve"><value>浅色</value></data>
+  <data name="SettingsPersonalizationPage_Text009.Content" xml:space="preserve"><value>深色</value></data>
+  <data name="SettingsPersonalizationPage_Text017.Content" xml:space="preserve"><value>跟随系统（默认）</value></data>
+  <data name="SettingsPersonalizationPage_Text018.Content" xml:space="preserve"><value>开启（优先于系统）</value></data>
+  <data name="SettingsPersonalizationPage_Text019.Content" xml:space="preserve"><value>关闭</value></data>
+  <data name="SettingsPersonalizationPage_Text026.Content" xml:space="preserve"><value>低（更透明）</value></data>
+  <data name="SettingsPersonalizationPage_Text027.Content" xml:space="preserve"><value>标准</value></data>
+  <data name="SettingsPersonalizationPage_Text028.Content" xml:space="preserve"><value>高（更不透明）</value></data>
+  <data name="SettingsPersonalizationPage_ThemeModeDescription.Text" xml:space="preserve"><value>默认跟随系统；也可以强制 CX RAI 使用浅色或深色显示。</value></data>
+  <data name="SettingsPersonalizationPage_ThemeModeHeading.Text" xml:space="preserve"><value>显示模式</value></data>
+  <data name="SettingsPersonalizationPage_Windows11MicaEffectDescriptionTextBlock.Text" xml:space="preserve"><value>在页面背景上显示 Windows 11 云母效果。</value></data>
+  <data name="SettingsPersonalizationPage_Windows11MicaEffectToggleSwitch.Header" xml:space="preserve"><value>启用 Windows 11 云母效果</value></data>
+  <data name="SettingsPersonalizationPage_Windows11MicaOpacityHeading.Text" xml:space="preserve"><value>云母透明度</value></data>
+  <data name="SettingsPersonalizationPage_Windows11VisualEffectsDescriptionTextBlock.Text" xml:space="preserve"><value>使用圆角控件、Fluent 图标和圆角悬停反馈。</value></data>
+  <data name="SettingsPersonalizationPage_Windows11VisualEffectsToggleSwitch.Header" xml:space="preserve"><value>启用 Windows 11 视觉效果</value></data>
+  <data name="SettingsServerPage_CrfTemporarySignatureServerToggleSwitch.Header" xml:space="preserve"><value>使用临时签名服务器（仅供开发调试）</value></data>
+  <data name="SettingsServerPage_CrfTemporarySignatureServerUrlTextBox.Header" xml:space="preserve"><value>临时签名服务器地址</value></data>
+  <data name="SettingsServerPage_ExportRequestDiagnosticsButton.Content" xml:space="preserve"><value>导出 JSON</value></data>
+  <data name="SettingsServerPage_ManualEndpointButton.Content" xml:space="preserve"><value>手动选择线路</value></data>
+  <data name="SettingsServerPage_PetBubbleAiButton.Content" xml:space="preserve"><value>现在让宠物冒泡（AI）</value></data>
+  <data name="SettingsServerPage_PetBubbleLocalButton.Content" xml:space="preserve"><value>现在让宠物冒泡（本地）</value></data>
+  <data name="SettingsServerPage_RequestDiagnosticsComboBox.Header" xml:space="preserve"><value>最近模型请求（工具循环每轮单独显示）</value></data>
+  <data name="SettingsServerPage_RequestDiagnosticsDetailTextBox.Header" xml:space="preserve"><value>请求详情</value></data>
+  <data name="SettingsServerPage_RequestDiagnosticsToggleSwitch.Header" xml:space="preserve"><value>查看 token 用量、缓存率和流式性能</value></data>
+  <data name="SettingsServerPage_RequestUsageToggleSwitch.Header" xml:space="preserve"><value>向自定义 API 请求流式 usage（include_usage）</value></data>
+  <data name="SettingsServerPage_ResumeAutomaticButton.Content" xml:space="preserve"><value>恢复自动</value></data>
+  <data name="SettingsServerPage_SaveCrfTemporarySignatureServerButton.Content" xml:space="preserve"><value>保存临时签名服务器</value></data>
+  <data name="SettingsServerPage_SaveServerButton.Content" xml:space="preserve"><value>保存服务器地址</value></data>
+  <data name="SettingsServerPage_Text001.Text" xml:space="preserve"><value>返回设置</value></data>
+  <data name="SettingsServerPage_Text002.Text" xml:space="preserve"><value>开发者选项</value></data>
+  <data name="SettingsServerPage_Text003.Text" xml:space="preserve"><value>模型请求诊断</value></data>
+  <data name="SettingsServerPage_Text005.Text" xml:space="preserve"><value>开启后仅在本次运行内保留最近 40 条模型请求的诊断元数据，关闭即清空。不会保存消息正文、密钥、完整 URL 或自动上传。输入/输出及缓存用量只显示接口实际上报的数据；未提供不等于 0。</value></data>
+  <data name="SettingsServerPage_Text007.Text" xml:space="preserve"><value>默认关闭。启用后仅为后续自定义 API 请求添加 stream_options.include_usage；部分服务不支持此参数，遇到 400 请关闭。不自动重发请求，也不改变正式服务端的协议。</value></data>
+  <data name="SettingsServerPage_Text008.Content" xml:space="preserve"><value>刷新</value></data>
+  <data name="SettingsServerPage_Text009.Content" xml:space="preserve"><value>清空记录</value></data>
+  <data name="SettingsServerPage_Text013.Text" xml:space="preserve"><value>缓存命中率 = 缓存读取 token / 总输入 token。Anthropic 的未缓存输入、缓存读取与缓存写入合并为总输入；不同请求不会把最终累计用量重复相加。模型名称按本机内置表显示，未知名称标为 other。</value></data>
+  <data name="SettingsServerPage_Text014.Text" xml:space="preserve"><value>服务器地址</value></data>
+  <data name="SettingsServerPage_Text015.Text" xml:space="preserve"><value>更换服务器会退出当前账户并清除本机聊天列表。</value></data>
+  <data name="SettingsServerPage_Text017.Text" xml:space="preserve"><value>线路自动择优</value></data>
+  <data name="SettingsServerPage_Text018.Text" xml:space="preserve"><value>应用会从可用线路中选择延迟最优的一条自动切换（空闲时执行，5 分钟内最多一次，切换失败自动回退）。也可以在这里手动指定线路。</value></data>
+  <data name="SettingsServerPage_Text021.Text" xml:space="preserve"><value>临时 CRF 签名服务器（仅供开发调试）</value></data>
+  <data name="SettingsServerPage_Text022.Text" xml:space="preserve"><value>默认关闭并使用正式 CRF 服务。开启后仅替换签名和公钥接口，不影响验证页、登录及普通对话请求。</value></data>
+  <data name="SettingsServerPage_Text026.Text" xml:space="preserve"><value>桌宠调试</value></data>
+  <data name="SettingsServerPage_Text027.Text" xml:space="preserve"><value>立即让桌面宠物冒泡一句闲话（不改变自动调度计划；AI 闲话受服务端节流限制；请求完成后会在此处显示结果）。</value></data>
+  <data name="SettingsSkillPage_ChooseRootButton.Content" xml:space="preserve"><value>选择外部技能目录</value></data>
+  <data name="SettingsSkillPage_ClearRootButton.Content" xml:space="preserve"><value>解除外部目录</value></data>
+  <data name="SettingsSkillPage_ImportSkillButton.Content" xml:space="preserve"><value>从文件导入</value></data>
+  <data name="SettingsSkillPage_InstallSkillButton.Content" xml:space="preserve"><value>安装</value></data>
+  <data name="SettingsSkillPage_NoSkillsTextBlock.Text" xml:space="preserve"><value>尚未安装第三方技能。可用上方的方式安装或导入。</value></data>
+  <data name="SettingsSkillPage_OfficialSectionTitle.Text" xml:space="preserve"><value>内置技能</value></data>
+  <data name="SettingsSkillPage_Text001.Text" xml:space="preserve"><value>返回设置</value></data>
+  <data name="SettingsSkillPage_Text002.Text" xml:space="preserve"><value>技能管理</value></data>
+  <data name="SettingsSkillPage_Text003.Text" xml:space="preserve"><value>Chat 与 Agent 分别设置技能。Chat 可按任务切换到 Agent 及其已启用技能。自然写作默认关闭；极简编码在 Agent 模式默认启用。输入 @ 可明确指定。</value></data>
+  <data name="SettingsSkillPage_Text004.Text" xml:space="preserve"><value>安装或导入技能</value></data>
+  <data name="SettingsSkillPage_Text005.Text" xml:space="preserve"><value>支持 http(s) 直链（SKILL.md 或 .zip）、GitHub 仓库/文件地址，以及从本机导入 zip 或 md 文件。</value></data>
+  <data name="SettingsSkillPage_Text008.Text" xml:space="preserve"><value>技能位置</value></data>
+  <data name="SettingsSkillPage_Text009.Text" xml:space="preserve"><value>默认安装在应用沙箱内（LocalState\skills）。若要用外部目录（如 ~/.vibe/skills），先把它选为技能目录。</value></data>
+  <data name="SettingsSkillPage_Text012.Text" xml:space="preserve"><value>已安装技能</value></data>
+  <data name="SettingsStoragePage_ClearCustomLocalChatCacheButton.Content" xml:space="preserve"><value>清除第三方模型对话缓存</value></data>
+  <data name="SettingsStoragePage_ClearImageCacheButton.Content" xml:space="preserve"><value>清除图片缓存</value></data>
+  <data name="SettingsStoragePage_ClearTextCacheButton.Content" xml:space="preserve"><value>清除文字消息缓存</value></data>
+  <data name="SettingsStoragePage_Text001.Text" xml:space="preserve"><value>返回设置</value></data>
+  <data name="SettingsStoragePage_Text002.Text" xml:space="preserve"><value>缓存与存储</value></data>
+  <data name="SettingsStoragePage_Text003.Text" xml:space="preserve"><value>文字消息缓存</value></data>
+  <data name="SettingsStoragePage_Text004.Text" xml:space="preserve"><value>已查看的历史对话消息会保存在本机，以便再次打开时无需重复加载。</value></data>
+  <data name="SettingsStoragePage_Text006.Text" xml:space="preserve"><value>第三方模型对话缓存</value></data>
+  <data name="SettingsStoragePage_Text007.Text" xml:space="preserve"><value>第三方 API 对话同步到 RAI 账号；此处只清理本机副本，不删除云端对话。API Key 保留在本机。</value></data>
+  <data name="SettingsStoragePage_Text009.Text" xml:space="preserve"><value>图片缓存</value></data>
+  <data name="SettingsStoragePage_Text010.Text" xml:space="preserve"><value>联网搜索图片、生成图片和 Mermaid 图表缓存在本机，再次查看时无需重新下载或绘制。</value></data>
+  <data name="ShareTargetDescription" xml:space="preserve"><value>将文件添加到 CX RAI 新对话</value></data>
+  <data name="StartupPage_Text001.Text" xml:space="preserve"><value>正在恢复会话</value></data>
+  <data name="UiLanguageHint.Text" xml:space="preserve"><value>语言更改将在下次启动 CX RAI 时生效，不会中断当前对话或清除草稿。</value></data>
+  <data name="UiLanguagePicker.Header" xml:space="preserve"><value>界面语言</value></data>
+  <data name="UiLanguageSystem.Content" xml:space="preserve"><value>跟随系统</value></data>
+  <data name="AttachmentCacheHeading.Text" xml:space="preserve"><value>附件缓存</value></data>
+  <data name="AttachmentCacheDescription.Text" xml:space="preserve"><value>发送的截图和文件会保留一份本机副本，并向 RAI 提供可用路径。默认自动清理 7 天未使用的副本，不删除原始文件；正在使用的文件不会被清除。</value></data>
+  <data name="AttachmentCacheAutoClean.Header" xml:space="preserve"><value>自动清理 7 天未使用的附件</value></data>
+  <data name="ClearAttachmentCacheButton.Content" xml:space="preserve"><value>清除附件缓存</value></data>
+  <data name="SettingsServerPage_AdminPanelButton.Content" xml:space="preserve"><value>管理员面板</value></data>
+</root>

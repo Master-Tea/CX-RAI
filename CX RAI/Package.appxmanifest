@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10" xmlns:mp="http://schemas.microsoft.com/appx/2014/phone/manifest" xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10" xmlns:uap5="http://schemas.microsoft.com/appx/manifest/uap/windows10/5" xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10" xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities" xmlns:com="http://schemas.microsoft.com/appx/manifest/com/windows10" xmlns:desktop4="http://schemas.microsoft.com/appx/manifest/desktop/windows10/4" xmlns:desktop5="http://schemas.microsoft.com/appx/manifest/desktop/windows10/5" IgnorableNamespaces="uap uap5 mp desktop rescap com desktop4 desktop5">
+  <Identity Name="CX-Work-CX-RAI-RICK" Publisher="CN=CX-RAI-MasterTea" Version="1.8.83.0" />
+  <mp:PhoneIdentity PhoneProductId="ba706694-3d78-468b-acc5-8f3875f8dc1c" PhonePublisherId="00000000-0000-0000-0000-000000000000" />
+  <Properties>
+    <DisplayName>CX RAI</DisplayName>
+    <PublisherDisplayName>MasterTea</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Universal" MinVersion="10.0.14393.0" MaxVersionTested="10.0.19041.0" />
+  </Dependencies>
+  <Resources>
+    <Resource Language="x-generate" />
+  </Resources>
+  <Applications>
+    <Application Id="App" Executable="$targetnametoken$.exe" EntryPoint="CX_RAI.App">
+      <uap:VisualElements DisplayName="CX RAI" Square150x150Logo="Assets\Square150x150Logo.png" Square44x44Logo="Assets\Square44x44Logo.png" Description="CX RAI" BackgroundColor="#202020" AppListEntry="default">
+        <uap:DefaultTile Wide310x150Logo="Assets\Wide310x150Logo.png" Square71x71Logo="Assets\SmallTile.png" Square310x310Logo="Assets\LargeTile.png">
+          <uap:ShowNameOnTiles>
+            <uap:ShowOn Tile="square150x150Logo"/>
+            <uap:ShowOn Tile="wide310x150Logo"/>
+            <uap:ShowOn Tile="square310x310Logo"/>
+          </uap:ShowNameOnTiles>
+        </uap:DefaultTile>
+        <uap:SplashScreen Image="Assets\SplashScreen.png" uap5:Optional="true" />
+      </uap:VisualElements>
+      <Extensions>
+        <uap:Extension Category="windows.appService">
+          <uap:AppService Name="CXRAIResidentWorker" />
+        </uap:Extension>
+        <uap:Extension Category="windows.appService">
+          <uap:AppService Name="CXRemoteCredentialRefresh" />
+        </uap:Extension>
+        <uap:Extension Category="windows.shareTarget">
+          <uap:ShareTarget Description="ms-resource:ShareTargetDescription">
+            <uap:SupportedFileTypes>
+              <uap:SupportsAnyFileType />
+            </uap:SupportedFileTypes>
+            <uap:DataFormat>Text</uap:DataFormat>
+            <uap:DataFormat>WebLink</uap:DataFormat>
+          </uap:ShareTarget>
+        </uap:Extension>
+        <uap:Extension Category="windows.protocol">
+          <uap:Protocol Name="cxrai" />
+        </uap:Extension>
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="crf">
+            <uap:DisplayName>ms-resource:CrfFileDisplayName</uap:DisplayName>
+            <uap:Logo>Assets\CRF ICON.png</uap:Logo>
+            <uap:SupportedFileTypes>
+              <uap:FileType ContentType="text/markdown">.crf</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+      </Extensions>
+    </Application>
+    <!-- A full-trust process inherits its launch entry's package AUMID;
+         resident windows must not keep the main application's group alive. -->
+    <Application Id="Helper" Executable="CXRAIHelper.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements DisplayName="CX RAI Helper" Square150x150Logo="Assets\Square150x150Logo.png" Square44x44Logo="Assets\Square44x44Logo.png" Description="CX RAI background services" BackgroundColor="#202020" AppListEntry="none" />
+      <Extensions>
+        <com:Extension Category="windows.comServer"><com:ComServer><com:SurrogateServer DisplayName="CX RAI"><com:Class Id="D4537B5C-4DF8-4B3F-96E6-3B450B013A82" Path="QuickAskShell.dll" ThreadingModel="STA" /></com:SurrogateServer></com:ComServer></com:Extension>
+        <desktop4:Extension Category="windows.fileExplorerContextMenus"><desktop4:FileExplorerContextMenus>
+          <desktop4:ItemType Type="*"><desktop4:Verb Id="raiask" Clsid="D4537B5C-4DF8-4B3F-96E6-3B450B013A82" /></desktop4:ItemType>
+          <desktop5:ItemType Type="Directory"><desktop5:Verb Id="raiaskfolder" Clsid="D4537B5C-4DF8-4B3F-96E6-3B450B013A82" /></desktop5:ItemType>
+          <desktop5:ItemType Type="Directory\Background"><desktop5:Verb Id="raiaskhere" Clsid="D4537B5C-4DF8-4B3F-96E6-3B450B013A82" /></desktop5:ItemType>
+        </desktop4:FileExplorerContextMenus></desktop4:Extension>
+        <desktop:Extension Category="windows.fullTrustProcess" Executable="CXRAIHelper.exe" />
+      </Extensions>
+    </Application>
+    <Application Id="ChatFlow" Executable="CXRAIChatFlow.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements DisplayName="CX RAI ChatFlow" Square150x150Logo="Assets\Square150x150Logo.png" Square44x44Logo="Assets\Square44x44Logo.png" Description="ChatFlow" BackgroundColor="#202020" AppListEntry="none" />
+      <Extensions>
+        <desktop:Extension Category="windows.fullTrustProcess" Executable="CXRAIChatFlow.exe" />
+      </Extensions>
+    </Application>
+  </Applications>
+  <Capabilities>
+    <Capability Name="internetClient" />
+    <Capability Name="privateNetworkClientServer" />
+    <rescap:Capability Name="runFullTrust" />
+    <rescap:Capability Name="confirmAppClose" />
+    <DeviceCapability Name="microphone" />
+    <DeviceCapability Name="webcam" />
+  </Capabilities>
+</Package>

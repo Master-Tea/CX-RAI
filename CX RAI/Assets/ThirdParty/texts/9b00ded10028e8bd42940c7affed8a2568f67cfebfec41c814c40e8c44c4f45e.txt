@@ -1,0 +1,6 @@
+{
+  "authors": "Michael Jahn",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+  "projectUrl": "https://github.com/micjahn/ZXing.Net/"
+}

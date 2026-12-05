@@ -1,0 +1,4 @@
+LIBRARY QuickAskShell
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow PRIVATE

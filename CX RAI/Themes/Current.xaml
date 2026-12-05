@@ -1,0 +1,54 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Thickness x:Key="ButtonBorderThemeThickness">0</Thickness>
+    <Thickness x:Key="TextControlBorderThemeThickness">0</Thickness>
+    <Thickness x:Key="TextControlBorderThemeThicknessFocused">0</Thickness>
+    <Style TargetType="Button">
+        <Setter Property="BorderThickness" Value="0"/>
+    </Style>
+    <Style TargetType="ToggleButton">
+        <Setter Property="BorderThickness" Value="0"/>
+    </Style>
+    <Style TargetType="TextBox">
+        <Setter Property="BorderThickness" Value="0"/>
+    </Style>
+    <Style TargetType="PasswordBox">
+        <Setter Property="BorderThickness" Value="0"/>
+    </Style>
+    <Style TargetType="ComboBox">
+        <Setter Property="BorderThickness" Value="0"/>
+    </Style>
+    <Style TargetType="AutoSuggestBox">
+        <Setter Property="BorderThickness" Value="0"/>
+    </Style>
+    <Style x:Key="SettingsBackButtonStyle" TargetType="Button">
+        <Setter Property="HorizontalAlignment" Value="Left"/>
+        <Setter Property="Background" Value="{ThemeResource SystemControlBackgroundBaseLowBrush}"/>
+        <Setter Property="BorderBrush" Value="{ThemeResource SystemControlForegroundBaseMediumBrush}"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="Foreground" Value="{ThemeResource SystemControlForegroundBaseHighBrush}"/>
+        <Setter Property="FontWeight" Value="SemiBold"/>
+        <Setter Property="MinHeight" Value="36"/>
+        <Setter Property="Padding" Value="12,6"/>
+    </Style>
+    <SolidColorBrush x:Key="RaiSecondaryTextBrush" Color="Gray"/>
+    <Style x:Key="RaiPageTitleStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="24"/>
+        <Setter Property="FontWeight" Value="Bold"/>
+    </Style>
+    <Style x:Key="RaiSectionTitleStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="18"/>
+        <Setter Property="FontWeight" Value="SemiBold"/>
+    </Style>
+    <Style x:Key="RaiBodyTextStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="14"/>
+    </Style>
+    <Style x:Key="RaiSettingsSectionTitleStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="16"/>
+        <Setter Property="FontWeight" Value="SemiBold"/>
+    </Style>
+    <Style x:Key="RaiCaptionTextStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="13"/>
+    </Style>
+</ResourceDictionary>

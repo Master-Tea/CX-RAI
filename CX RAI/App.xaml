@@ -1,0 +1,10 @@
+﻿<Application
+    x:Class="CX_RAI.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Application.Resources>
+        <!-- The selected dictionary is attached at activation before any page is constructed. -->
+        <ResourceDictionary/>
+    </Application.Resources>
+</Application>

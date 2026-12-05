@@ -1,0 +1,183 @@
+<Page
+    x:Class="CX_RAI.Views.LoginPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:views="using:CX_RAI.Views"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <ScrollViewer x:Name="LoginScrollViewer"
+                  VerticalScrollBarVisibility="Auto"
+                   VerticalScrollMode="Auto">
+    <Border x:Name="LoginContainer" Width="400"
+            Margin="24"
+            Padding="24"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Center"
+            Background="{ThemeResource SystemControlBackgroundChromeMediumBrush}"
+            BorderBrush="{ThemeResource SystemControlForegroundBaseLowBrush}"
+            BorderThickness="1">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="20"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="20"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="20"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="20"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- RAI application icon -->
+        <StackPanel Grid.Row="0" HorizontalAlignment="Center">
+            <Image x:Name="AppLogoImage"
+                   Source="ms-appx:///Assets/Square150x150Logo.scale-200.png"
+                   Width="60"
+                   Height="60"
+                   Stretch="Uniform"
+                   Tapped="AppLogoImage_Tapped"/>
+            <TextBlock x:Name="LoginTitle" Text="CX RAI" FontSize="28" FontWeight="Bold"
+                       HorizontalAlignment="Center" Margin="0,10,0,0"/>
+            <TextBlock Text="by Rick" FontSize="12" Foreground="{ThemeResource RaiSecondaryTextBrush}"
+                       HorizontalAlignment="Center"/>
+        </StackPanel>
+
+        <!-- 服务器地址 -->
+        <StackPanel x:Name="ServerAddressPanel" Grid.Row="2" Visibility="Collapsed">
+            <TextBlock x:Uid="LoginPage_Text001" Text="服务器地址" FontSize="14" Margin="0,0,0,5"/>
+            <TextBox x:Name="ServerUrlTextBox"
+                      PlaceholderText="https://rai.rick.sarl"
+                      FontSize="14"
+                      KeyDown="LoginInput_KeyDown">
+                <TextBox.InputScope>
+                    <InputScope>
+                        <InputScope.Names>
+                            <InputScopeName NameValue="Url"/>
+                        </InputScope.Names>
+                    </InputScope>
+                </TextBox.InputScope>
+            </TextBox>
+        </StackPanel>
+
+        <!-- 邮箱 -->
+        <StackPanel Grid.Row="4">
+            <TextBlock x:Uid="LoginPage_Text002" Text="邮箱" FontSize="14" Margin="0,0,0,5"/>
+            <TextBox x:Uid="LoginPage_EmailTextBox" x:Name="EmailTextBox"
+                      PlaceholderText="请输入邮箱"
+                      FontSize="14"
+                      KeyDown="LoginInput_KeyDown">
+                <TextBox.InputScope>
+                    <InputScope>
+                        <InputScope.Names>
+                            <InputScopeName NameValue="EmailSmtpAddress"/>
+                        </InputScope.Names>
+                    </InputScope>
+                </TextBox.InputScope>
+            </TextBox>
+        </StackPanel>
+
+        <!-- 密码 -->
+        <StackPanel Grid.Row="6">
+            <TextBlock x:Uid="LoginPage_Text004" Text="密码" FontSize="14" Margin="0,0,0,5"/>
+            <PasswordBox x:Uid="LoginPage_PasswordBox" x:Name="PasswordBox"
+                          PlaceholderText="请输入密码"
+                          FontSize="14"
+                          KeyDown="LoginInput_KeyDown"/>
+        </StackPanel>
+
+        <!-- 安全保存到 Windows 凭据库，不写入普通应用设置 -->
+        <CheckBox x:Uid="LoginPage_RememberPasswordCheckBox" x:Name="RememberPasswordCheckBox" Grid.Row="8"
+                  Content="安全记住密码" FontSize="14" Click="RememberPasswordCheckBox_Click"
+                  HorizontalAlignment="Left"/>
+
+        <Border x:Name="TwoFactorPanel" Grid.Row="9" Visibility="Collapsed" Margin="0,14,0,0"
+                BorderBrush="Gray" BorderThickness="1" Padding="12">
+            <StackPanel>
+                <TextBlock x:Uid="LoginPage_Text007" Text="双因素认证" FontSize="16" FontWeight="SemiBold"/>
+                <TextBlock x:Uid="LoginPage_Text008" Text="输入身份验证器验证码或恢复码" FontSize="13" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,4,0,10"/>
+                <TextBox x:Uid="LoginPage_TwoFactorCodeTextBox" x:Name="TwoFactorCodeTextBox"
+                          PlaceholderText="6 位验证码或恢复码"
+                          MaxLength="16"
+                          FontSize="18"
+                          Foreground="{ThemeResource SystemControlForegroundBaseHighBrush}"
+                          Height="44"
+                         KeyDown="TwoFactorCodeTextBox_KeyDown">
+                    <TextBox.InputScope>
+                        <InputScope>
+                            <InputScope.Names>
+                                <InputScopeName NameValue="AlphanumericHalfWidth"/>
+                            </InputScope.Names>
+                        </InputScope>
+                    </TextBox.InputScope>
+                </TextBox>
+                <Grid Margin="0,12,0,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Button x:Uid="LoginPage_VerifyTwoFactorButton" x:Name="VerifyTwoFactorButton" Grid.Column="0" Content="验 证" Height="40"
+                            Background="{ThemeResource SystemControlHighlightAccentBrush}" Foreground="White"
+                            Click="VerifyTwoFactorButton_Click"/>
+                    <Button x:Uid="LoginPage_CancelTwoFactorButton" x:Name="CancelTwoFactorButton" Grid.Column="1" Content="取 消" Height="40"
+                            Margin="8,0,0,0" Click="CancelTwoFactorButton_Click"/>
+                </Grid>
+            </StackPanel>
+        </Border>
+
+        <!-- 登录按钮 -->
+        <Button x:Uid="LoginPage_LoginButton" x:Name="LoginButton" Grid.Row="10"
+                Content="登 录"
+                HorizontalAlignment="Stretch"
+                Height="40"
+                Click="LoginButton_Click"/>
+
+        <TextBlock x:Name="LoginMessageTextBlock"
+                   Grid.Row="11"
+                   Visibility="Collapsed"
+                   Foreground="Red"
+                   FontSize="13"
+                   TextWrapping="Wrap"
+                   Margin="0,8,0,0"/>
+
+        <Button x:Uid="LoginPage_Text013" Grid.Row="12"
+                Content="立即注册"
+                HorizontalAlignment="Stretch"
+                Height="40"
+                Margin="0,8,0,0"
+                Click="RegisterButton_Click"/>
+
+        <StackPanel Grid.Row="13" Margin="0,16,0,0">
+            <Button x:Uid="LoginPage_Text014" Content="扫码登录" HorizontalAlignment="Stretch" Click="QrLoginButton_Click" Margin="0,0,0,12"/>
+            <Button x:Name="FaqToggleButton"
+                    HorizontalAlignment="Left"
+                    Background="Transparent"
+                    BorderThickness="0"
+                    Padding="0"
+                    Click="FaqToggleButton_Click">
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="FAQ" FontSize="12" FontWeight="SemiBold" Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}" VerticalAlignment="Center"/>
+                    <FontIcon x:Name="FaqToggleIcon" Glyph="&#xE70D;" FontFamily="Segoe MDL2 Assets" FontSize="12" Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}" Margin="6,0,0,0"/>
+                </StackPanel>
+            </Button>
+            <StackPanel x:Name="FaqContentPanel" Visibility="Collapsed">
+            <TextBlock x:Uid="LoginPage_Text015" Text="问：为什么使用自己的 API Key，仍然需要登录 RAI 账号？" FontSize="12" TextWrapping="Wrap" Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}" Margin="0,4,0,0"/>
+            <TextBlock x:Uid="LoginPage_Text016" Text="答：RAI 的账号系统主要用于同步用户信息、统计应用使用情况以及支持 RAI 项目的持续开发。" FontSize="12" TextWrapping="Wrap" Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}" Margin="0,2,0,0"/>
+            <TextBlock x:Uid="LoginPage_Text017" Text="API Key 仅用于连接用户自行选择的第三方 AI 服务，不代表 RAI 会代替用户管理或使用该 Key。" FontSize="12" TextWrapping="Wrap" Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}" Margin="0,2,0,0"/>
+            <TextBlock x:Uid="LoginPage_Text018" Text="CX RAI 不会上传用户的 API Key，用户的 Key 只在本地 Windows 凭据库保存，所有相关请求均按照用户配置执行。" FontSize="12" TextWrapping="Wrap" Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}" Margin="0,2,0,0"/>
+            <TextBlock x:Uid="LoginPage_Text019" Text="自定义 API Key 功能旨在为高级用户提供更多选择，同时保持普通用户开箱即用的体验。" FontSize="12" TextWrapping="Wrap" Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}" Margin="0,2,0,0"/>
+            </StackPanel>
+            <views:ManualUpdateControl Margin="0,12,0,0"/>
+        </StackPanel>
+    </Grid>
+    </Border>
+    </ScrollViewer>
+</Page>

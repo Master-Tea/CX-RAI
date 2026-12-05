@@ -1,0 +1,12 @@
+# Isolated QA build/evidence outputs. Never commit signing material or runtime data.
+build/
+artifacts/
+src/*/bin/
+src/*/obj/
+src/*/AppPackages/
+src/*/Generated/
+reports/*.json
+reports/*.log
+reports/buildlogs/
+*.pfx
+*.cer

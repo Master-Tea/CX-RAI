@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <PlatformTarget>x86</PlatformTarget>
+    <RuntimeIdentifier>win-x86</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <ApplicationIcon>..\CXRAIHelper\CXRAIHelper.ico</ApplicationIcon>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>CXRAIInstaller</RootNamespace>
+    <AssemblyName>CXRAIInstaller</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version Condition="'$(InstallerVersion)' != ''">$(InstallerVersion)</Version>
+    <AssemblyVersion Condition="'$(InstallerVersion)' != ''">$(InstallerVersion)</AssemblyVersion>
+    <FileVersion Condition="'$(InstallerVersion)' != ''">$(InstallerVersion)</FileVersion>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <PublishReadyToRun>false</PublishReadyToRun>
+    <InstallerPayloadDir Condition="'$(InstallerPayloadDir)' == ''">$(MSBuildProjectDirectory)\Payload</InstallerPayloadDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\CX RAI\Assets\FirstLight\saturn.jpg" Link="Assets\FirstLight\saturn.jpg" LogicalName="CXRAIInstaller.FirstLight.saturn.jpg" />
+  </ItemGroup>
+
+  <ItemGroup Condition="Exists('$(InstallerPayloadDir)')">
+    <Content Include="$(InstallerPayloadDir)\**\*">
+      <Link>payload\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <CopyToPublishDirectory>Always</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+</Project>

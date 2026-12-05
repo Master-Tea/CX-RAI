@@ -1,0 +1,388 @@
+name: Native regression
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  native-contracts:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the reviewed Web research contract
+        uses: actions/checkout@v4
+        with:
+          repository: Rick-953/RAI
+          ref: 714156a2e71f3232b179bb2dfa2c4f347fc5f64b
+          path: RAI-Web-Source
+          persist-credentials: false
+      - name: Restore the production JSON parser for executable regressions
+        shell: powershell
+        run: |
+          $dependencyProject = Join-Path $env:RUNNER_TEMP 'CxRaiRegressionDependencies.csproj'
+          [IO.File]::WriteAllText($dependencyProject, '<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>netstandard2.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup><ItemGroup><PackageReference Include="Newtonsoft.Json" Version="13.0.3" /></ItemGroup></Project>')
+          dotnet restore $dependencyProject --packages (Join-Path $env:USERPROFILE '.nuget/packages') --verbosity quiet
+          if ($LASTEXITCODE -ne 0) { throw 'Production JSON parser dependency restore failed' }
+      - name: Reject invalid release evidence and exercise real localization
+        shell: powershell
+        run: |
+          foreach ($script in @('CiCoverageRegression', 'ReleaseEvidenceRegression', 'LocalizationRegression')) {
+            powershell -NoProfile -ExecutionPolicy Bypass -File "Tests/$script.ps1"
+            if ($LASTEXITCODE -ne 0) { throw "Failed regression: $script" }
+          }
+      - name: Verify complete bundled third-party notices offline
+        shell: powershell
+        run: |
+          python Tools/VerifyThirdPartyNotices.py
+          if ($LASTEXITCODE -ne 0) { throw 'Bundled license inventory failed' }
+      - name: Execute interrupted turn, attachment cache and native feedback regressions
+        shell: powershell
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/StreamAttachmentPersistenceRegression.ps1 -VerifyMutations
+          if ($LASTEXITCODE -ne 0) { throw 'Interrupted turn and attachment cache regression failed' }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/DefaultAccentAndFeedbackRegression.ps1
+          if ($LASTEXITCODE -ne 0) { throw 'Default accent and native feedback regression failed' }
+      - name: Verify bounded model retries and packaged Office resources
+        shell: powershell
+        run: |
+          foreach ($script in @('StreamRetryRegression', 'ToolStreamFailureRegression', 'OfficeResourcesRegression', 'OfficeImageRegression', 'CustomApiSyncRegression', 'CommandApprovalRegression', 'ComposerAgentMenuRegression')) {
+            powershell -NoProfile -ExecutionPolicy Bypass -File "Tests/$script.ps1"
+            if ($LASTEXITCODE -ne 0) { throw "Failed regression: $script" }
+          }
+          $vs = & "${env:ProgramFiles(x86)}/Microsoft Visual Studio/Installer/vswhere.exe" -latest -products '*' -requires Microsoft.Component.MSBuild -property installationPath | Select-Object -First 1
+          & "$vs/MSBuild/Current/Bin/MSBuild.exe" CXRAIHelper/CXRAIHelper.csproj /t:Build /p:Configuration=Debug /v:minimal /nologo
+          if ($LASTEXITCODE -ne 0) { throw 'Helper build failed' }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/PetHiddenRegression.ps1
+          if ($LASTEXITCODE -ne 0) { throw 'Hidden pet input regression failed' }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/TeaMotionRegression.ps1
+          if ($LASTEXITCODE -ne 0) { throw 'Tea motion and appearance regression failed' }
+      - name: Verify local Quick ask, artifact delivery, native activation and desktop settings
+        shell: powershell
+        run: |
+          foreach ($script in @('QuickAskActivationRegression', 'ArtifactDeliveryNativeRegression', 'FirstLightGuideRegression', 'ManualUpdateRegression')) {
+            powershell -NoProfile -ExecutionPolicy Bypass -File "Tests/$script.ps1"
+            if ($LASTEXITCODE -ne 0) { throw "Failed regression: $script" }
+          }
+      - name: Verify live turn restoration and safe workspace boundaries
+        shell: powershell
+        run: |
+          foreach ($script in @('LiveTurnRestoreRegression', 'SafeWorkspaceRegression')) {
+            powershell -NoProfile -ExecutionPolicy Bypass -File "Tests/$script.ps1"
+            if ($LASTEXITCODE -ne 0) { throw "Failed regression: $script" }
+          }
+      - name: Compile the isolated native diagram renderer QA
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/RunNativeDiagramQa.ps1 -Build
+      - name: Compile the isolated native backdrop QA
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/RunNativeBackdropQa.ps1 -Build
+      - name: Compile production composer menus in the isolated MDL2 QA
+        shell: powershell
+        run: |
+          $qa = Join-Path $env:RUNNER_TEMP 'CxRaiComposerQa'
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/NewChatRichNativeHarness.ps1 -OutputDirectory $qa -UiStyle mdl2 -ComposerAndTableOnly -QaIdentity CXRAI.AgentMenus.QA1848 -QaVersion 0.0.1.0
+          if ($LASTEXITCODE -ne 0) { throw 'Native menu QA generation failed' }
+          $vs = & "${env:ProgramFiles(x86)}/Microsoft Visual Studio/Installer/vswhere.exe" -latest -products '*' -requires Microsoft.Component.MSBuild -property installationPath | Select-Object -First 1
+          & "$vs/MSBuild/Current/Bin/MSBuild.exe" (Join-Path $qa 'ChatRichQA.csproj') /restore /t:Build /nr:false /v:minimal /nologo
+          if ($LASTEXITCODE -ne 0) { throw 'Native menu QA compilation failed' }
+      - name: Verify touch and hover light ownership and compatible pixels
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/PointerLightRegression.ps1
+      - name: Verify nine-image clipboard batches and single image answers
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/MultiImageAttachmentRegression.ps1
+      - name: Verify automatic web image loading and local cache publication
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/SearchImageAutoLoadRegression.ps1 -VerifyMutations
+      - name: Execute account, navigation, diagnostic and research regressions
+        shell: powershell
+        run: |
+          foreach ($script in @('DiagnosticLoggingRegression', 'FileLibraryNavigationRegression', 'QrLoginLifetimeRegression', 'RememberPasswordRegression', 'ResearchConfigurationRegression', 'ResearchHistoryRegression', 'SessionDatesRegression')) {
+            powershell -NoProfile -ExecutionPolicy Bypass -File "Tests/$script.ps1"
+            if ($LASTEXITCODE -ne 0) { throw "Failed regression: $script" }
+          }
+      - name: Verify model migration and package manifests
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/ModelMigrationRegression.ps1
+      - name: Verify dual-source automatic updates and installer launch defaults
+        shell: powershell
+        run: |
+          foreach ($script in @('AutomaticUpdateRegression', 'InstallerLaunchRegression')) {
+            powershell -NoProfile -ExecutionPolicy Bypass -File "Tests/$script.ps1" -VerifyMutations
+            if ($LASTEXITCODE -ne 0) { throw "Failed regression: $script" }
+          }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/InstallerDesktopShortcutRegression.ps1
+          if ($LASTEXITCODE -ne 0) { throw 'Desktop shortcut regression failed' }
+      - name: Verify cache-first sidebar structure
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/SidebarComposerRegression.ps1
+      - name: Verify Agent activation, mode skills and exact edits
+        shell: powershell
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/AgentModeRegression.ps1
+          if ($LASTEXITCODE -ne 0) { throw 'Agent mode regression failed' }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/CustomApiAccountRegression.ps1
+          if ($LASTEXITCODE -ne 0) { throw 'Custom API account regression failed' }
+      - name: Verify @ skill menu and relocated work modes
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/SkillMenuRegression.ps1
+      - name: Verify single-row composer, compact menus and aligned sidebar targets
+        shell: powershell
+        run: |
+          foreach ($script in @('ComposerLayoutRegression', 'ComposerMenuPlacementRegression', 'SidebarOverlayRegression', 'SidebarHeaderAlignmentRegression')) {
+            powershell -NoProfile -ExecutionPolicy Bypass -File "Tests/$script.ps1" -VerifyMutations
+            if ($LASTEXITCODE -ne 0) { throw "Failed regression: $script" }
+          }
+      - name: Verify skill install, import and management contracts
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/SkillManagementRegression.ps1
+      - name: Verify input-owned suggestions, skill-page targets and resident taskbar routing
+        shell: powershell
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/ComposerFocusRegression.ps1 -VerifyMutations
+          if ($LASTEXITCODE -ne 0) { throw 'Input-owned suggestion regression failed' }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/SkillSettingsLayoutRegression.ps1
+          if ($LASTEXITCODE -ne 0) { throw 'Skill settings layout regression failed' }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/ResidentWindowShellRegression.ps1 -VerifyMutations
+          if ($LASTEXITCODE -ne 0) { throw 'Resident taskbar routing regression failed' }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/ResidentShellViewRegression.ps1 -VerifyMutations
+          if ($LASTEXITCODE -ne 0) { throw 'Resident immersive Shell view regression failed' }
+      - name: Verify immediate lifetime notifications against the compiled helper
+        shell: powershell
+        run: |
+          $vs = & "${env:ProgramFiles(x86)}/Microsoft Visual Studio/Installer/vswhere.exe" -latest -products '*' -requires Microsoft.Component.MSBuild -property installationPath | Select-Object -First 1
+          & "$vs/MSBuild/Current/Bin/MSBuild.exe" CXRAIHelper/CXRAIHelper.csproj /t:Build /p:Configuration=Release /nr:false /v:minimal /nologo
+          if ($LASTEXITCODE -ne 0) { throw 'Helper build failed' }
+          foreach ($script in @('MainWindowLifecycleRegression','MainCloseUpdateRegression','NativeResidentWorkerRegression','HelperLifetimeRegression','HelperTaskbarIdentityRegression','ResidentWindowNativeEventRegression','DesktopRuntimeRegression')) {
+            powershell -NoProfile -ExecutionPolicy Bypass -File "Tests/$script.ps1"
+            if ($LASTEXITCODE -ne 0) { throw "Failed regression: $script" }
+          }
+      - name: Verify GitHub skill URL resolution
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/SkillUrlResolutionRegression.ps1
+      - name: Execute skill install flow regression
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/SkillInstallFlowRegression.ps1
+      - name: Verify SKILL.md metadata parsing
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/SkillManifestParsingRegression.ps1
+      - name: Verify responsive skill presentation and selection refresh
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/SkillPresentationRegression.ps1 -VerifyMutations
+      - name: Verify bounded on-demand skill requests and typed mentions
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/SkillPromptRegression.ps1 -VerifyMutations
+      - name: Verify personalization background contracts
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/BackgroundPersonalizationRegression.ps1
+      - name: Verify dedicated RAI memory settings
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/SettingsMemoryRegression.ps1
+      - name: Verify production background blur algorithm
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/BackgroundBlurRuntimeRegression.ps1
+      - name: Verify helper error notification preference
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/HelperErrorNotificationRegression.ps1
+
+      - name: Verify color integration does not regress latest features
+        shell: powershell
+        run: |
+          foreach ($script in @('ColorPortRegression', 'AccentColorRuntimeRegression', 'AttachmentAndRequestRegression', 'ConversationSwitchRegression', 'QrNativeApprovalRegression', 'PromptSharingRegression')) {
+            powershell -NoProfile -ExecutionPolicy Bypass -File "Tests/$script.ps1"
+            if ($LASTEXITCODE -ne 0) { throw "Failed regression: $script" }
+          }
+
+      - name: Verify mobile session recovery and desktop pet debug
+        shell: powershell
+        run: |
+          foreach ($script in @('MobileSessionRegression', 'PetChatterRegression')) {
+            powershell -NoProfile -ExecutionPolicy Bypass -File "Tests/$script.ps1"
+            if ($LASTEXITCODE -ne 0) { throw "Failed regression: $script" }
+          }
+
+      - name: Execute cancellable background auth wait and response ownership regressions
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/ApiRequestCancellationRegression.ps1 -VerifyMutations
+
+      - name: Verify CRF import permissions and private media export
+        shell: powershell
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/CrfMediaReviewRegression.ps1
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/WorkingDirectoryIsolationRegression.ps1
+
+      - name: Verify consecutive mobile requests and incremental streaming
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/ChatStreamingRegression.ps1
+
+      - name: Verify dynamic model abilities, administrator policy, quotas, max reasoning and context limits
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/ChatModelPolicyRegression.ps1
+
+      - name: Verify runtime model catalog and independent administrator contracts
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/RuntimeModelCatalogRegression.ps1
+
+      - name: Verify opt-in online CX remote control safety
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/CxRemoteControlRegression.ps1
+
+      - name: Execute Web consent gates, protected helper, credential refresh and lifetime regressions
+        id: remote-helper
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/CxRemoteHelperRegression.ps1
+
+      - name: Upload helper executable regression diagnostics
+        if: always() && steps.remote-helper.outcome != 'skipped'
+        uses: actions/upload-artifact@v4
+        with:
+          name: remote-helper-regression
+          path: artifacts/remote-regression/*.log
+          if-no-files-found: error
+
+      - name: Verify interactive question cards and incomplete provider fences
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/QuestionCardRegression.ps1
+
+      - name: Execute material ownership and UI responsiveness regressions
+        shell: powershell
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/NativeMaterialRegression.ps1
+          if ($LASTEXITCODE -ne 0) { throw "Native material contracts failed" }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/MicaSurfaceRuntimeRegression.ps1 -VerifySensitivity
+          if ($LASTEXITCODE -ne 0) { throw "Material runtime regression failed" }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/UiResponsivenessRegression.ps1 -VerifyMutations
+          if ($LASTEXITCODE -ne 0) { throw "UI responsiveness regression failed" }
+
+      - name: Verify UI style migration and MDL2 native-state isolation
+        shell: powershell
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/UiStylePolicyRegression.ps1
+          if ($LASTEXITCODE -ne 0) { throw "UI style preference regression failed" }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/Mdl2NavigationRegression.ps1 -VerifyMutations
+          if ($LASTEXITCODE -ne 0) { throw "MDL2 grouped navigation regression failed" }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/RunMdl2SidebarAnimationHarness.ps1 -VerifyMutations
+          if ($LASTEXITCODE -ne 0) { throw "MDL2 grouped animation regression failed" }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/Mdl2NativeStateRegression.ps1 -VerifySensitivity
+          if ($LASTEXITCODE -ne 0) { throw "MDL2 native-state regression failed" }
+
+      - name: Execute per-view background cache regression
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/BackgroundViewCacheRegression.ps1 -VerifyMutation
+      - name: Execute session response and durable cache regressions
+        shell: powershell
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/SessionResponseRegression.ps1
+          if ($LASTEXITCODE -ne 0) { throw 'Session response regression failed' }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/SessionCacheRegression.ps1
+          if ($LASTEXITCODE -ne 0) { throw 'Durable session cache regression failed' }
+
+      - name: Verify durable local and Web tool execution cards
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/ToolActivityRegression.ps1 -VerifyMutations
+
+      - name: Verify native model reasoning submenus and supported tiers
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/ModelReasoningMenuRegression.ps1 -VerifyMutations
+
+      - name: Verify administrator stays inside unlocked developer options
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/SettingsAdminVisibilityRegression.ps1
+
+      - name: Verify selection clipboard isolation and event-driven IPC
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/SelectionClipboardRegression.ps1 -VerifyMutations
+
+      - name: Verify continuous Markdown selection and retained rich content
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/MarkdownSelectionRegression.ps1 -VerifyMutations
+
+      - name: Verify developer token usage, cache rates and metadata privacy
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/DeveloperDiagnosticsRegression.ps1 -VerifyMutations
+
+      - name: Verify cross-table selection, keyboard copy and cleanup
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/MessageSelectionRegression.ps1 -VerifyMutations
+
+      - name: Verify camera release during startup and scanner dismissal
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/QrCameraLifetimeRegression.ps1 -VerifyMutations
+      - name: Verify bounded session caches, preset responses and stream ownership
+        shell: powershell
+        run: |
+          foreach ($script in @('SessionMessageCacheRegression', 'SessionCreationAndPresetRegression', 'StreamOwnershipRegression', 'ComposerPresentationCacheRegression', 'ChatFlowPresentationRegression', 'ChatReplyAutoScrollRegression')) {
+            powershell -NoProfile -ExecutionPolicy Bypass -File "Tests/$script.ps1"
+            if ($LASTEXITCODE -ne 0) { throw "Failed regression: $script" }
+          }
+      - name: Verify startup preload, sidebar gestures and material override
+        shell: powershell
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/StartupPreloadBudgetRegression.ps1 -VerifyMutations
+          if ($LASTEXITCODE -ne 0) { throw 'Startup preload resource budget regression failed' }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/StartupPreloadAndSwipeRegression.ps1 -VerifyMutations
+          if ($LASTEXITCODE -ne 0) { throw 'Startup preload/swipe regression failed' }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/MaterialOverrideRuntimeRegression.ps1
+          if ($LASTEXITCODE -ne 0) { throw 'Material override regression failed' }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/MaterialSettingsUiRegression.ps1 -VerifyMutations
+          if ($LASTEXITCODE -ne 0) { throw 'Material settings UI regression failed' }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/NativeBackdropHelperRegression.ps1
+          if ($LASTEXITCODE -ne 0) { throw 'Native backdrop Helper regression failed' }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/ThemeCompatibilityRegression.ps1
+          if ($LASTEXITCODE -ne 0) { throw 'Minimum-version theme compatibility regression failed' }
+      - name: Verify avatar URL resolution and asynchronous fallback
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/UserAvatarRegression.ps1 -VerifyMutations
+
+      - name: Validate native stress harness offline contracts
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File Tests/NativeMicaStressRegression.ps1
+
+      - name: Verify strict native timing and environment rejection controls
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File artifacts/mica-native-harness/scripts/verify-timing-controls.ps1
+
+  uwp-build:
+    name: UWP ${{ matrix.configuration }} ${{ matrix.platform }}
+    runs-on: windows-2022
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - configuration: Debug
+            platform: x64
+          - configuration: Release
+            platform: ARM
+          - configuration: Release
+            platform: x86
+          - configuration: Release
+            platform: x64
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile the complete UWP app without signing keys
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $vs = & "${env:ProgramFiles(x86)}/Microsoft Visual Studio/Installer/vswhere.exe" -latest -products '*' -requires Microsoft.Component.MSBuild -property installationPath | Select-Object -First 1
+          & "$vs/MSBuild/Current/Bin/MSBuild.exe" 'CX RAI/CX RAI.csproj' /restore /t:Build /p:Configuration=${{ matrix.configuration }} /p:Platform=${{ matrix.platform }} /p:AppxBundle=Never /p:AppxPackageSigningEnabled=false /p:GenerateAppxPackageOnBuild=false /nr:false /v:minimal /nologo /fl "/flp:logfile=uwp-build.log;verbosity=normal"
+          if ($LASTEXITCODE -ne 0) { throw 'Complete UWP build failed' }
+      - name: Verify generated XAML navigation activators
+        if: matrix.configuration == 'Release'
+        shell: powershell
+        run: |
+          $metadata = @(Get-ChildItem -LiteralPath 'CX RAI/obj' -Filter XamlTypeInfo.g.cs -Recurse)
+          if ($metadata.Count -ne 1) { throw "Expected one generated XAML type table, found $($metadata.Count)" }
+          powershell -NoProfile -ExecutionPolicy Bypass -File Tests/FileLibraryNavigationRegression.ps1 -MetadataPath $metadata[0].FullName
+          if ($LASTEXITCODE -ne 0) { throw 'Generated file-library navigation activator is missing' }
+      - name: Upload build diagnostics, not unsigned distribution packages
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: uwp-build-${{ matrix.configuration }}-${{ matrix.platform }}
+          path: uwp-build.log
+          if-no-files-found: error

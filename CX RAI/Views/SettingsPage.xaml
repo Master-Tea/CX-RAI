@@ -1,0 +1,187 @@
+<Page
+    x:Class="CX_RAI.Views.SettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Page.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.ThemeDictionaries>
+                <ResourceDictionary x:Key="Light">
+                    <SolidColorBrush x:Key="SettingsMenuPointerOverBrush" Color="#0F000000"/>
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="Dark">
+                    <SolidColorBrush x:Key="SettingsMenuPointerOverBrush" Color="#14FFFFFF"/>
+                </ResourceDictionary>
+            </ResourceDictionary.ThemeDictionaries>
+            <Style x:Key="SettingsMenuItemStyle" TargetType="Button">
+                <Setter Property="Background" Value="Transparent"/>
+                <Setter Property="BorderThickness" Value="0"/>
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="Button">
+                            <Border x:Name="Root"
+                                    Background="{TemplateBinding Background}">
+                                <ContentPresenter Content="{TemplateBinding Content}"
+                                                  ContentTemplate="{TemplateBinding ContentTemplate}"
+                                                  ContentTransitions="{TemplateBinding ContentTransitions}"
+                                                  ContentTemplateSelector="{TemplateBinding ContentTemplateSelector}"
+                                                  HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                                  VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}"
+                                                  Padding="{TemplateBinding Padding}"/>
+                                <VisualStateManager.VisualStateGroups>
+                                    <VisualStateGroup x:Name="CommonStates">
+                                        <VisualState x:Name="Normal"><Storyboard><PointerUpThemeAnimation Storyboard.TargetName="Root"/></Storyboard></VisualState>
+                                        <VisualState x:Name="PointerOver">
+                                            <Storyboard>
+                                            <PointerUpThemeAnimation Storyboard.TargetName="Root"/>
+                                                <ObjectAnimationUsingKeyFrames Storyboard.TargetName="Root" Storyboard.TargetProperty="Background">
+                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SettingsMenuPointerOverBrush}"/>
+                                                </ObjectAnimationUsingKeyFrames>
+                                            </Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="Pressed">
+                                            <Storyboard>
+                                            <PointerDownThemeAnimation Storyboard.TargetName="Root"/>
+                                                <ObjectAnimationUsingKeyFrames Storyboard.TargetName="Root" Storyboard.TargetProperty="Background">
+                                                    <DiscreteObjectKeyFrame KeyTime="0" Value="{ThemeResource SettingsMenuPointerOverBrush}"/>
+                                                </ObjectAnimationUsingKeyFrames>
+                                            </Storyboard>
+                                        </VisualState>
+                                        <VisualState x:Name="Disabled"/>
+                                    </VisualStateGroup>
+                                </VisualStateManager.VisualStateGroups>
+                            </Border>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+        </ResourceDictionary>
+    </Page.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <!-- 标题与搜索框固定在顶部，不随分类列表滚动 -->
+        <StackPanel Grid.Row="0" Tag="PageHeaderSurface" HorizontalAlignment="Stretch" Padding="20,20,20,12" Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+            <TextBlock x:Uid="SettingsPage_Text001" Text="设置" Style="{StaticResource RaiPageTitleStyle}" TextWrapping="Wrap" Margin="0,0,0,12"/>
+
+            <AutoSuggestBox x:Uid="SettingsPage_SettingsSearchBox" x:Name="SettingsSearchBox"
+                            PlaceholderText="搜索设置"
+                            QueryIcon="Find"
+                            TextChanged="SettingsSearchBox_TextChanged"
+                            QuerySubmitted="SettingsSearchBox_QuerySubmitted"
+                            Margin="0,0,0,0"/>
+        </StackPanel>
+        <ListView x:Name="Mdl2SettingsList" Grid.Row="1" Visibility="Collapsed"
+                  Margin="8,0,8,0" SelectionMode="None" IsItemClickEnabled="True"
+                  ItemClick="Mdl2SettingsList_ItemClick"
+                  ContainerContentChanging="Mdl2SettingsList_ContainerContentChanging" AutomationProperties.Name="设置分类">
+            <ListView.ItemContainerStyle>
+                <Style TargetType="ListViewItem">
+                    <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                    <Setter Property="Padding" Value="12,12"/>
+                </Style>
+            </ListView.ItemContainerStyle>
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="36"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <FontIcon Glyph="{Binding Glyph}" FontFamily="Segoe MDL2 Assets" FontSize="20" VerticalAlignment="Top" Margin="0,4,12,0"/>
+                        <StackPanel Grid.Column="1">
+                            <TextBlock Text="{Binding Name}" Style="{StaticResource SubtitleTextBlockStyle}" TextWrapping="Wrap"/>
+                            <TextBlock Text="{Binding Description}" Style="{StaticResource BodyTextBlockStyle}"
+                                       Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}"
+                                       Margin="0,4,0,0" TextWrapping="Wrap"/>
+                        </StackPanel>
+                    </Grid>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+        <TextBlock x:Name="Mdl2SettingsEmpty" Grid.Row="1" Visibility="Collapsed"
+                   Text="没有找到匹配的设置。" Margin="20,12" TextWrapping="Wrap"
+                   Style="{StaticResource BodyTextBlockStyle}"/>
+        <ScrollViewer x:Name="CurrentSettingsScrollViewer" Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+        <StackPanel HorizontalAlignment="Stretch" Padding="20,4,20,0">
+            <StackPanel x:Name="SettingsCategoriesPanel">
+                <Button Tag="general" Style="{StaticResource SettingsMenuItemStyle}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Padding="12,12" Click="SettingsCategoryButton_Click"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><FontIcon Tag="general" Glyph="&#xE713;" FontFamily="Segoe MDL2 Assets" Foreground="{ThemeResource SystemControlHighlightAccentBrush}" FontSize="20" VerticalAlignment="Center" Margin="0,0,12,0"/><StackPanel Grid.Column="1"><TextBlock Style="{StaticResource RaiSettingsSectionTitleStyle}" x:Uid="SettingsPage_Text004" Text="通用"/><TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsPage_Text005" Text="侧边栏、聊天和默认模型" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,4,0,0"/></StackPanel><FontIcon Grid.Column="2" Tag="settings-arrow" Glyph="&#xE76C;" FontFamily="Segoe MDL2 Assets" FontSize="16" VerticalAlignment="Center"/></Grid></Button>
+                <Border Height="1" Background="{ThemeResource SystemControlForegroundBaseLowBrush}" Opacity="0.35"/>
+                <Button Tag="custom-api" Style="{StaticResource SettingsMenuItemStyle}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Padding="12,12" Click="SettingsCategoryButton_Click"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><FontIcon Glyph="&#xE8F2;" FontFamily="Segoe MDL2 Assets" Foreground="{ThemeResource SystemControlHighlightAccentBrush}" FontSize="20" VerticalAlignment="Center" Margin="0,0,12,0"/><StackPanel Grid.Column="1"><TextBlock Style="{StaticResource RaiSettingsSectionTitleStyle}" x:Uid="SettingsPage_Text006" Text="导入自定义 API"/><TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsPage_Text007" Text="模型名称、API URL 和 API Key" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,4,0,0"/></StackPanel><FontIcon Grid.Column="2" Tag="settings-arrow" Glyph="&#xE76C;" FontFamily="Segoe MDL2 Assets" FontSize="16" VerticalAlignment="Center"/></Grid></Button>
+                <Border Height="1" Background="{ThemeResource SystemControlForegroundBaseLowBrush}" Opacity="0.35"/>
+                <Button Tag="account" Style="{StaticResource SettingsMenuItemStyle}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Padding="12,12" Click="SettingsCategoryButton_Click"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><FontIcon Tag="account" Glyph="&#xE77B;" FontFamily="Segoe MDL2 Assets" Foreground="{ThemeResource SystemControlHighlightAccentBrush}" FontSize="20" VerticalAlignment="Center" Margin="0,0,12,0"/><StackPanel Grid.Column="1"><TextBlock Style="{StaticResource RaiSettingsSectionTitleStyle}" x:Uid="SettingsPage_Text008" Text="账户"/><TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsPage_Text009" Text="头像、登录和自动登录" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,4,0,0"/></StackPanel><FontIcon Grid.Column="2" Tag="settings-arrow" Glyph="&#xE76C;" FontFamily="Segoe MDL2 Assets" FontSize="16" VerticalAlignment="Center"/></Grid></Button>
+                <Border Height="1" Background="{ThemeResource SystemControlForegroundBaseLowBrush}" Opacity="0.35"/>
+                <Button Tag="personalization" Style="{StaticResource SettingsMenuItemStyle}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Padding="12,12" Click="SettingsCategoryButton_Click"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><FontIcon Tag="personalization" Glyph="&#xE771;" FontFamily="Segoe MDL2 Assets" Foreground="{ThemeResource SystemControlHighlightAccentBrush}" FontSize="20" VerticalAlignment="Center" Margin="0,0,12,0"/><StackPanel Grid.Column="1"><TextBlock Style="{StaticResource RaiSettingsSectionTitleStyle}" x:Uid="SettingsPage_Text010" Text="个性化"/><TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsPage_Text011" Text="主题、背景和桌面视觉效果" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,4,0,0"/></StackPanel><FontIcon Grid.Column="2" Tag="settings-arrow" Glyph="&#xE76C;" FontFamily="Segoe MDL2 Assets" FontSize="16" VerticalAlignment="Center"/></Grid></Button>
+                <Border Height="1" Background="{ThemeResource SystemControlForegroundBaseLowBrush}" Opacity="0.35"/>
+                <Button Tag="memory" Style="{StaticResource SettingsMenuItemStyle}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Padding="12,12" Click="SettingsCategoryButton_Click"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><FontIcon Tag="memory" Glyph="&#xE8F1;" FontFamily="Segoe MDL2 Assets" Foreground="{ThemeResource SystemControlHighlightAccentBrush}" FontSize="20" VerticalAlignment="Center" Margin="0,0,12,0"/><StackPanel Grid.Column="1"><TextBlock Style="{StaticResource RaiSettingsSectionTitleStyle}" x:Uid="SettingsPage_Text012" Text="RAI 记忆"/><TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsPage_Text013" Text="长期记忆和个人偏好管理" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,4,0,0"/></StackPanel><FontIcon Grid.Column="2" Tag="settings-arrow" Glyph="&#xE76C;" FontFamily="Segoe MDL2 Assets" FontSize="16" VerticalAlignment="Center"/></Grid></Button>
+                <Border Height="1" Background="{ThemeResource SystemControlForegroundBaseLowBrush}" Opacity="0.35"/>
+                <Button Tag="skills" Style="{StaticResource SettingsMenuItemStyle}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Padding="12,12" Click="SettingsCategoryButton_Click"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><FontIcon Tag="skills" Glyph="&#xEA86;" FontFamily="Segoe MDL2 Assets" Foreground="{ThemeResource SystemControlHighlightAccentBrush}" FontSize="20" VerticalAlignment="Center" Margin="0,0,12,0"/><StackPanel Grid.Column="1"><TextBlock Style="{StaticResource RaiSettingsSectionTitleStyle}" x:Uid="SettingsPage_Text014" Text="技能管理"/><TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsPage_Text015" Text="安装、导入与管理 Skill 扩展" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,4,0,0"/></StackPanel><FontIcon Grid.Column="2" Tag="settings-arrow" Glyph="&#xE76C;" FontFamily="Segoe MDL2 Assets" FontSize="16" VerticalAlignment="Center"/></Grid></Button>
+                <Border Height="1" Background="{ThemeResource SystemControlForegroundBaseLowBrush}" Opacity="0.35"/>
+                <Button Tag="notifications" Style="{StaticResource SettingsMenuItemStyle}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Padding="12,12" Click="SettingsCategoryButton_Click"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><FontIcon Tag="notifications" Glyph="&#xE789;" FontFamily="Segoe MDL2 Assets" Foreground="{ThemeResource SystemControlHighlightAccentBrush}" FontSize="20" VerticalAlignment="Center" Margin="0,0,12,0"/><StackPanel Grid.Column="1"><TextBlock Style="{StaticResource RaiSettingsSectionTitleStyle}" x:Uid="SettingsPage_Text016" Text="通知"/><TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsPage_Text017" Text="回复、未读提醒和下载通知" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,4,0,0"/></StackPanel><FontIcon Grid.Column="2" Tag="settings-arrow" Glyph="&#xE76C;" FontFamily="Segoe MDL2 Assets" FontSize="16" VerticalAlignment="Center"/></Grid></Button>
+                <Border Height="1" Background="{ThemeResource SystemControlForegroundBaseLowBrush}" Opacity="0.35"/>
+                <Button x:Name="DesktopMenuButton" Tag="desktop" Style="{StaticResource SettingsMenuItemStyle}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Padding="12,12" Click="SettingsCategoryButton_Click"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><FontIcon Tag="desktop" Glyph="&#xE968;" FontFamily="Segoe MDL2 Assets" Foreground="{ThemeResource SystemControlHighlightAccentBrush}" FontSize="20" VerticalAlignment="Center" Margin="0,0,12,0"/><StackPanel Grid.Column="1"><TextBlock Style="{StaticResource RaiSettingsSectionTitleStyle}" x:Uid="SettingsPage_Text018" Text="桌面程序"/><TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsPage_Text019" Text="开机自启、系统划词和桌面宠物" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,4,0,0"/></StackPanel><FontIcon Grid.Column="2" Tag="settings-arrow" Glyph="&#xE76C;" FontFamily="Segoe MDL2 Assets" FontSize="16" VerticalAlignment="Center"/></Grid></Button>
+                <Border Height="1" Background="{ThemeResource SystemControlForegroundBaseLowBrush}" Opacity="0.35"/>
+                <Button Tag="storage" Style="{StaticResource SettingsMenuItemStyle}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Padding="12,12" Click="SettingsCategoryButton_Click"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><FontIcon Tag="storage" Glyph="&#xE74E;" FontFamily="Segoe MDL2 Assets" Foreground="{ThemeResource SystemControlHighlightAccentBrush}" FontSize="20" VerticalAlignment="Center" Margin="0,0,12,0"/><StackPanel Grid.Column="1"><TextBlock Style="{StaticResource RaiSettingsSectionTitleStyle}" x:Uid="SettingsPage_Text020" Text="缓存与存储"/><TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsPage_Text021" Text="文字消息与生成图片缓存" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,4,0,0"/></StackPanel><FontIcon Grid.Column="2" Tag="settings-arrow" Glyph="&#xE76C;" FontFamily="Segoe MDL2 Assets" FontSize="16" VerticalAlignment="Center"/></Grid></Button>
+                 <Border x:Name="ServerMenuSeparator" Height="1" Background="{ThemeResource SystemControlForegroundBaseLowBrush}" Opacity="0.35" Visibility="Collapsed"/>
+                 <Button x:Name="ServerMenuButton" Tag="server" Style="{StaticResource SettingsMenuItemStyle}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Padding="12,12" Visibility="Collapsed" Click="SettingsCategoryButton_Click"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><FontIcon Tag="server" Glyph="&#xE90F;" FontFamily="Segoe MDL2 Assets" Foreground="{ThemeResource SystemControlHighlightAccentBrush}" FontSize="20" VerticalAlignment="Center" Margin="0,0,12,0"/><StackPanel Grid.Column="1"><TextBlock Style="{StaticResource RaiSettingsSectionTitleStyle}" x:Uid="SettingsPage_Text022" Text="开发者选项"/><TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsPage_Text023" Text="请求诊断、token 用量、缓存率和服务器" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,4,0,0" TextWrapping="Wrap"/></StackPanel><FontIcon Grid.Column="2" Tag="settings-arrow" Glyph="&#xE76C;" FontFamily="Segoe MDL2 Assets" FontSize="16" VerticalAlignment="Center"/></Grid></Button>
+                <Border Height="1" Background="{ThemeResource SystemControlForegroundBaseLowBrush}" Opacity="0.35"/>
+                <Button Tag="about" Style="{StaticResource SettingsMenuItemStyle}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Padding="12,12" Click="SettingsCategoryButton_Click"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><FontIcon Tag="about" Glyph="&#xE946;" FontFamily="Segoe MDL2 Assets" Foreground="{ThemeResource SystemControlHighlightAccentBrush}" FontSize="20" VerticalAlignment="Center" Margin="0,0,12,0"/><StackPanel Grid.Column="1"><TextBlock Style="{StaticResource RaiSettingsSectionTitleStyle}" x:Uid="SettingsPage_Text024" Text="关于"/><TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsPage_Text025" Text="版本、系统信息和项目链接" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,4,0,0"/></StackPanel><FontIcon Grid.Column="2" Tag="settings-arrow" Glyph="&#xE76C;" FontFamily="Segoe MDL2 Assets" FontSize="16" VerticalAlignment="Center"/></Grid></Button>
+            </StackPanel>
+
+            <ListView x:Name="SettingsSearchResultsListView"
+                      Visibility="Collapsed"
+                      IsItemClickEnabled="True"
+                      SelectionMode="None"
+                      HorizontalContentAlignment="Stretch"
+                      ItemClick="SettingsSearchResult_Click">
+                <ListView.ItemContainerStyle>
+                    <Style TargetType="ListViewItem">
+                        <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                    </Style>
+                </ListView.ItemContainerStyle>
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <Grid Padding="12,10">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+                            <FontIcon Glyph="{Binding IconGlyph}"
+                                      FontFamily="Segoe MDL2 Assets"
+                                      Foreground="{ThemeResource SystemControlHighlightAccentBrush}"
+                                      FontSize="20"
+                                      VerticalAlignment="Center"
+                                      Margin="0,0,12,0"/>
+                            <StackPanel Grid.Column="1">
+                                <TextBlock Text="{Binding Name}"
+                                           FontSize="15"
+                                           FontWeight="SemiBold"
+                                           TextWrapping="Wrap"/>
+                                <TextBlock Style="{StaticResource RaiCaptionTextStyle}" Text="{Binding CategoryName}"
+                                           Foreground="{ThemeResource RaiSecondaryTextBrush}"
+                                           Margin="0,3,0,0"/>
+                            </StackPanel>
+                            <FontIcon Grid.Column="2"
+                                      Glyph="&#xE76C;"
+                                      FontFamily="Segoe MDL2 Assets"
+                                      FontSize="16"
+                                      VerticalAlignment="Center"/>
+                        </Grid>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+            <TextBlock x:Uid="SettingsPage_SettingsSearchEmptyTextBlock" x:Name="SettingsSearchEmptyTextBlock"
+                       Text="没有找到匹配的设置。"
+                       Foreground="{ThemeResource RaiSecondaryTextBrush}"
+                       TextWrapping="Wrap"
+                       Visibility="Collapsed"
+                       Margin="12,12,12,0"/>
+        </StackPanel>
+    </ScrollViewer>
+    </Grid>
+</Page>

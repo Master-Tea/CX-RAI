@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10" xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10" xmlns:mp="http://schemas.microsoft.com/appx/2014/phone/manifest" IgnorableNamespaces="uap mp">
+  <Identity Name="CXRAI.NativeBackdrop.QA" Publisher="CN=CXRAI.NativeBackdrop.QA" Version="0.1.35.0" />
+ <mp:PhoneIdentity PhoneProductId="4b6b33c0-f19a-4375-a9d2-66945b518332" PhonePublisherId="00000000-0000-0000-0000-000000000000" />
+ <Properties><DisplayName>CX RAI Backdrop QA</DisplayName><PublisherDisplayName>CX RAI QA</PublisherDisplayName><Logo>Assets\StoreLogo.png</Logo></Properties>
+ <Dependencies><TargetDeviceFamily Name="Windows.Universal" MinVersion="10.0.14393.0" MaxVersionTested="10.0.19041.0" /></Dependencies>
+ <Resources><Resource Language="en-US" /></Resources>
+ <Applications><Application Id="App" Executable="$targetnametoken$.exe" EntryPoint="NativeBackdropQa.App">
+  <uap:VisualElements DisplayName="CX RAI Backdrop QA" Description="Offline isolated production backdrop shader. No capabilities or product data." BackgroundColor="#202020" Square150x150Logo="Assets\Square150x150Logo.png" Square44x44Logo="Assets\Square44x44Logo.png" />
+ </Application></Applications>
+</Package>

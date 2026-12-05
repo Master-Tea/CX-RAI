@@ -1,0 +1,103 @@
+<Page
+    x:Class="MicaNativeHarness.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="360" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <Border Grid.Column="0" Tag="SidebarSurface">
+            <StackPanel>
+                <TextBlock Text="Mica Native Harness QA" FontSize="18" FontWeight="SemiBold" />
+                <TextBlock x:Name="StartupText" FontSize="11" TextWrapping="Wrap" Margin="0,4,0,0" />
+                <Button x:Name="StartButton" Content="Start 100x" HorizontalAlignment="Stretch" Margin="0,12,0,0" />
+                <Button x:Name="StopButton" Content="Stop" HorizontalAlignment="Stretch" Margin="0,8,0,0" IsEnabled="False" />
+                <ToggleSwitch x:Name="SidebarToggle" Header="QA material power" IsOn="True" Margin="0,8,0,0" />
+                <ListView x:Name="SidebarList" Height="160" Margin="0,8,0,0">
+                    <ListViewItem Content="QA item A" />
+                    <ListViewItem Content="QA item B" />
+                    <ListViewItem Content="QA item C" />
+                </ListView>
+                <TextBlock x:Name="EnabledText" FontSize="11" TextWrapping="Wrap" Margin="0,8,0,0" />
+            </StackPanel>
+        </Border>
+
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <Border Grid.Row="0" Height="40" Tag="TitleBarSurface" Background="Transparent">
+                <Grid>
+                    <TextBlock Text="isolated QA window | identity MicaNativeHarness.QA" FontSize="13" Margin="12,0,0,0" VerticalAlignment="Center" />
+                    <Button x:Name="ThemeToggleButton" Content="Theme" HorizontalAlignment="Right" Margin="0,0,12,0" />
+                </Grid>
+            </Border>
+
+            <Border Grid.Row="1" Height="80" Tag="PageHeaderSurface" Padding="12,8,12,8" Background="Transparent">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <StackPanel Orientation="Horizontal">
+                        <Button x:Name="RefreshButton" Content="Refresh" />
+                        <Button x:Name="PopoutButton" Content="Popup" Margin="8,0,0,0" />
+                        <Button x:Name="ToggleButton" Content="Toggle material" Margin="8,0,0,0" />
+                    </StackPanel>
+                    <TextBlock Grid.Row="1" FontSize="11" Margin="0,6,0,0" Text="QA sidebar/header/buttons; image opt-out island is below" />
+                </Grid>
+            </Border>
+
+            <Grid Grid.Row="2">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <Border x:Name="HeaderHost" Grid.Row="0" Height="120" Tag="PageHeaderSurface" Padding="16,10,16,10" Background="Transparent">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock x:Name="RunPhaseText" Text="idle" FontSize="13" FontWeight="SemiBold" />
+                            <TextBlock x:Name="RunProgressText" Text="samples 0/100" FontSize="12" Margin="12,0,0,0" />
+                        </StackPanel>
+                        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,8,0,0">
+                            <TextBlock x:Name="ThemeText" Text="theme=light" FontSize="12" />
+                            <TextBlock x:Name="UiHeartbeatText" Text="ui heartbeat=250ms" FontSize="12" Margin="12,0,0,0" />
+                            <TextBlock x:Name="StatusText" Text="Ready" FontSize="12" Margin="12,0,0,0" TextWrapping="Wrap" />
+                        </StackPanel>
+                    </Grid>
+                </Border>
+
+                <Grid x:Name="DetailHost" Grid.Row="1" Margin="16,8,16,8" />
+
+                <Grid Grid.Row="2" Margin="16,8,16,12">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock x:Name="PopupBoundaryText" Text="popup boundary pending" FontSize="11" />
+                        <TextBlock x:Name="RunPathText" Text="" FontSize="11" Margin="12,0,0,0" TextWrapping="Wrap" />
+                    </StackPanel>
+                    <Border x:Name="PixelProbeHost" Grid.Row="1" Tag="PageHeaderSurface" Height="198" Margin="0,8,0,0" Background="Transparent">
+                        <Grid>
+                            <TextBlock Text="QA pixel probe (RenderTargetBitmap of QA element; real window never captured)" FontSize="11" Margin="8,4,0,0" VerticalAlignment="Top" />
+                            <Image x:Name="PixelProbeImage" Margin="8,28,8,8" Stretch="Uniform" />
+                        </Grid>
+                    </Border>
+                </Grid>
+            </Grid>
+        </Grid>
+    </Grid>
+</Page>

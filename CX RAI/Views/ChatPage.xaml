@@ -1,0 +1,767 @@
+﻿<Page
+    x:Class="CX_RAI.Views.ChatPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:controls="using:CX_RAI.Controls"
+    xmlns:helpers="using:CX_RAI.Helpers"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Page.Resources>
+        <CornerRadius x:Key="ComposerMenuItemCornerRadius">0</CornerRadius>
+        <Style x:Key="Mdl2UserMessageSurfaceStyle" TargetType="Border">
+            <Setter Property="Background" Value="{ThemeResource SystemControlBackgroundBaseLowBrush}"/>
+            <Setter Property="BorderBrush" Value="{ThemeResource SystemControlForegroundBaseLowBrush}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="0"/>
+        </Style>
+        <Style x:Key="Mdl2MessageTextStyle" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="{ThemeResource SystemControlForegroundBaseHighBrush}"/>
+        </Style>
+        <Style x:Key="Mdl2MessageRichTextStyle" TargetType="RichTextBlock">
+            <Setter Property="Foreground" Value="{ThemeResource SystemControlForegroundBaseHighBrush}"/>
+        </Style>
+        <Style x:Key="Mdl2SkillSuggestionPresenterStyle" TargetType="FlyoutPresenter">
+            <Setter Property="Padding" Value="{ThemeResource MenuFlyoutPresenterThemePadding}"/>
+        </Style>
+        <Style x:Key="ComposerIconButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderBrush" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="0"/>
+            <Setter Property="MinWidth" Value="44"/>
+            <Setter Property="MinHeight" Value="44"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="FontFamily" Value="Segoe MDL2 Assets"/>
+            <Setter Property="FontSize" Value="18"/>
+        </Style>
+        <!-- The hit target stays 44px tall; only its painted state is inset. -->
+        <Style x:Key="InsetMenuButtonStyle" TargetType="Button">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Grid x:Name="NativePressRoot" Background="Transparent">
+                            <VisualStateManager.VisualStateGroups>
+                                <VisualStateGroup x:Name="CommonStates">
+                                    <VisualState x:Name="Normal"><Storyboard><PointerUpThemeAnimation Storyboard.TargetName="NativePressRoot"/></Storyboard></VisualState>
+                                    <VisualState x:Name="PointerOver">
+                                        <Storyboard>
+                                            <PointerUpThemeAnimation Storyboard.TargetName="NativePressRoot"/>
+                                            <DoubleAnimation Storyboard.TargetName="StateFill" Storyboard.TargetProperty="Opacity" To="1" Duration="0"/>
+                                        </Storyboard>
+                                    </VisualState>
+                                    <VisualState x:Name="Pressed">
+                                        <Storyboard>
+                                            <PointerDownThemeAnimation Storyboard.TargetName="NativePressRoot"/>
+                                            <DoubleAnimation Storyboard.TargetName="StateFill" Storyboard.TargetProperty="Opacity" To="0.7" Duration="0"/>
+                                        </Storyboard>
+                                    </VisualState>
+                                    <VisualState x:Name="Disabled">
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="MenuContent" Storyboard.TargetProperty="Opacity" To="0.4" Duration="0"/>
+                                        </Storyboard>
+                                    </VisualState>
+                                </VisualStateGroup>
+                            </VisualStateManager.VisualStateGroups>
+                            <Border Background="{TemplateBinding Background}" CornerRadius="{StaticResource ComposerMenuItemCornerRadius}"/>
+                            <Border x:Name="StateFill" Background="{ThemeResource SystemControlHighlightListLowBrush}" CornerRadius="{StaticResource ComposerMenuItemCornerRadius}" Opacity="0"/>
+                            <ContentPresenter x:Name="MenuContent"
+                                              Content="{TemplateBinding Content}"
+                                              ContentTemplate="{TemplateBinding ContentTemplate}"
+                                              Padding="{TemplateBinding Padding}"
+                                              HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                              VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}"/>
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <!-- Tool rows paint hover/press over the full button, without an inset surface. -->
+        <Style x:Key="ToolActivityButtonStyle" TargetType="Button">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Grid x:Name="NativePressRoot" Background="Transparent">
+                            <VisualStateManager.VisualStateGroups>
+                                <VisualStateGroup x:Name="CommonStates">
+                                    <VisualState x:Name="Normal"><Storyboard><PointerUpThemeAnimation Storyboard.TargetName="NativePressRoot"/></Storyboard></VisualState>
+                                    <VisualState x:Name="PointerOver">
+                                        <Storyboard>
+                                            <PointerUpThemeAnimation Storyboard.TargetName="NativePressRoot"/>
+                                            <DoubleAnimation Storyboard.TargetName="StateFill" Storyboard.TargetProperty="Opacity" To="1" Duration="0"/>
+                                        </Storyboard>
+                                    </VisualState>
+                                    <VisualState x:Name="Pressed">
+                                        <Storyboard>
+                                            <PointerDownThemeAnimation Storyboard.TargetName="NativePressRoot"/>
+                                            <DoubleAnimation Storyboard.TargetName="StateFill" Storyboard.TargetProperty="Opacity" To="0.7" Duration="0"/>
+                                        </Storyboard>
+                                    </VisualState>
+                                    <VisualState x:Name="Disabled">
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="MenuContent" Storyboard.TargetProperty="Opacity" To="0.4" Duration="0"/>
+                                        </Storyboard>
+                                    </VisualState>
+                                </VisualStateGroup>
+                            </VisualStateManager.VisualStateGroups>
+                            <Border Background="{TemplateBinding Background}" Margin="0" CornerRadius="0"/>
+                            <Border x:Name="StateFill" Background="{ThemeResource SystemControlHighlightListLowBrush}" Margin="0" CornerRadius="0" Opacity="0"/>
+                            <ContentPresenter x:Name="MenuContent"
+                                              Content="{TemplateBinding Content}"
+                                              ContentTemplate="{TemplateBinding ContentTemplate}"
+                                              Padding="{TemplateBinding Padding}"
+                                              HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                              VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}"/>
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <!-- + 菜单动作行：与开关行同样的度量（Padding 11,9,11,10；图标 16×16；文字缩进一致） -->
+        <Style x:Key="AttachMenuActionButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="11,9,11,10"/>
+            <Setter Property="MinHeight" Value="0"/>
+            <Setter Property="HorizontalAlignment" Value="Stretch"/>
+            <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+    </Page.Resources>
+
+    <Grid x:Name="ChatLayoutRoot">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition x:Name="DecisionColumn" Width="0"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- 消息列表区域 -->
+        <Grid x:Name="MessageArea" Grid.Row="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- 进入过渡只作用于消息区（含空态）；底部输入框在 Grid.Row="1"，不在本子树内，
+                 因此切换会话时输入框保持常驻不动。 -->
+            <Grid.Transitions>
+                <TransitionCollection>
+                    <EntranceThemeTransition FromVerticalOffset="24"/>
+                </TransitionCollection>
+            </Grid.Transitions>
+
+            <ScrollViewer x:Name="MessageScrollViewer"
+                          Background="Transparent"
+                          VerticalScrollBarVisibility="Auto"
+                          HorizontalScrollMode="Disabled"
+                          HorizontalScrollBarVisibility="Disabled"
+                          ZoomMode="Disabled" MinZoomFactor="0.8" MaxZoomFactor="1"
+                          ViewChanging="MessageScrollViewer_ViewChanging"
+                          ViewChanged="MessageScrollViewer_ViewChanged">
+                <helpers:MessageSelectionHost x:Name="ConversationSelection">
+                    <Grid>
+                        <StackPanel x:Name="MessagePanel" Margin="10"/>
+                        <Grid x:Name="ConversationOverviewTurns" Margin="10" Visibility="Collapsed"/>
+                    </Grid>
+                </helpers:MessageSelectionHost>
+            </ScrollViewer>
+
+            <StackPanel x:Name="ChatIndexNavigator" Grid.Column="1" Width="40" VerticalAlignment="Center" Visibility="Collapsed">
+                <Button x:Name="PreviousChatTurnButton" Style="{StaticResource ComposerIconButtonStyle}" Content="&#xE70E;"
+                        Width="32" Height="32" Click="PreviousChatTurnButton_Click"/>
+                <ScrollViewer x:Name="ChatIndexScroll" VerticalScrollBarVisibility="Hidden"
+                              HorizontalScrollMode="Disabled" HorizontalScrollBarVisibility="Disabled" IsTabStop="False">
+                    <StackPanel x:Name="ChatIndexMarkers" Background="Transparent"/>
+                </ScrollViewer>
+                <Button x:Name="NextChatTurnButton" Style="{StaticResource ComposerIconButtonStyle}" Content="&#xE70D;"
+                        Width="32" Height="32" Click="NextChatTurnButton_Click"/>
+            </StackPanel>
+            <Button x:Name="CloseConversationOverviewButton" Grid.Column="1" VerticalAlignment="Center" Visibility="Collapsed"
+                    Style="{StaticResource ComposerIconButtonStyle}" Content="&#xE8A3;"
+                    Click="CloseConversationOverviewButton_Click"/>
+
+            <!-- 空态：新对话尚无消息时显示首页同款 logo 与欢迎语，一旦有问答即隐藏 -->
+            <StackPanel x:Name="EmptyStatePanel"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"
+                        Visibility="Collapsed"
+                        IsHitTestVisible="False">
+                <Image Source="ms-appx:///Assets/Square150x150Logo.scale-200.png"
+                       Width="80"
+                       Height="80"
+                       Stretch="Uniform"/>
+                <TextBlock x:Uid="ChatPage_Text001" Text="询问任何问题 :D"
+                           FontSize="32" FontWeight="Bold"
+                           HorizontalAlignment="Center"
+                           Margin="0,20,0,0"/>
+                <TextBlock x:Uid="ChatPage_Text002" Text="输入消息开始对话"
+                           FontSize="14"
+                           Foreground="{ThemeResource RaiSecondaryTextBrush}"
+                           HorizontalAlignment="Center"
+                           Margin="0,10,0,0"/>
+            </StackPanel>
+
+            <!-- 开关互斥提示（顶部居中，短暂显示后自动消失） -->
+            <Border x:Name="ModeSwitchHint"
+                    Visibility="Collapsed"
+                    Background="{ThemeResource SystemControlBackgroundChromeMediumBrush}"
+                    BorderBrush="{ThemeResource SystemControlForegroundBaseMediumLowBrush}"
+                    BorderThickness="1"
+                    CornerRadius="12"
+                    Padding="14,8"
+                    Margin="0,12,0,0"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Top"
+                    IsHitTestVisible="False">
+                <TextBlock x:Name="ModeSwitchHintText"
+                           FontSize="13"
+                           Foreground="{ThemeResource SystemControlForegroundBaseHighBrush}"
+                           TextWrapping="Wrap"/>
+            </Border>
+
+            <Border x:Name="InitialSessionLoadingOverlay"
+                    Grid.ColumnSpan="2"
+                    Tag="PageHeaderSurface"
+                    Visibility="Collapsed"
+                    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}"
+                    HorizontalAlignment="Stretch"
+                    VerticalAlignment="Stretch">
+                <StackPanel HorizontalAlignment="Center"
+                            VerticalAlignment="Center">
+                    <ProgressRing x:Name="InitialSessionLoadingRing"
+                                  Width="36"
+                                  Height="36"
+                                  IsActive="False"
+                                  HorizontalAlignment="Center"/>
+                    <TextBlock x:Uid="ChatPage_Text003" Text="加载中..."
+                               HorizontalAlignment="Center"
+                               Margin="0,10,0,0"
+                               Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+
+        <!-- One separator defines the composer without a filled card. -->
+        <Border x:Name="ComposerDivider" Grid.Row="1"
+                Height="1" VerticalAlignment="Top"
+                Background="{ThemeResource SystemControlForegroundBaseLowBrush}"
+                IsHitTestVisible="False"/>
+        <!-- 底部输入区域 -->
+        <Border x:Name="ComposerSurface" Grid.Row="1"
+                 Tag="TransparentComposerSurface"
+                 MinHeight="56"
+                Background="Transparent"
+                BorderThickness="0">
+        <Grid Padding="8">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <Button x:Uid="ChatPage_ClipboardImageSuggestion" x:Name="ClipboardImageSuggestion"
+                    Grid.Row="0"
+                    Visibility="Collapsed"
+                    HorizontalAlignment="Left"
+                    MaxWidth="320"
+                    Margin="4,0,4,12"
+                    Padding="8"
+                    BorderThickness="0"
+                    Background="{ThemeResource SystemControlBackgroundBaseLowBrush}"
+                    AutomationProperties.Name="添加剪贴板图片为附件"
+                    Click="ClipboardImageSuggestion_Click">
+                <StackPanel Orientation="Horizontal">
+                    <Border x:Name="ClipboardImageSuggestionSurface" Width="72" Height="56" CornerRadius="8" Background="{ThemeResource SystemControlBackgroundBaseMediumLowBrush}">
+                        <Image x:Name="ClipboardImageSuggestionThumbnail" Stretch="UniformToFill"/>
+                    </Border>
+                    <StackPanel Margin="12,0,8,0" VerticalAlignment="Center">
+                        <TextBlock x:Uid="ChatPage_Text005" Text="添加附件" FontSize="15" FontWeight="SemiBold"/>
+                        <TextBlock x:Uid="ChatPage_Text006" Text="剪贴板中的图片" FontSize="12" Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}"/>
+                    </StackPanel>
+                </StackPanel>
+            </Button>
+            <Border x:Name="AttachmentPreview"
+                    Grid.Row="1"
+                    Visibility="Collapsed"
+                    Background="{ThemeResource SystemControlBackgroundBaseLowBrush}"
+                    BorderBrush="{ThemeResource SystemControlForegroundBaseLowBrush}"
+                    BorderThickness="1"
+                    Padding="10"
+                    Margin="0,0,0,8">
+                <Grid>
+                    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Border x:Name="AttachmentThumbnailBorder"
+                            Width="72"
+                            Height="72"
+                            Background="{ThemeResource SystemControlBackgroundBaseMediumLowBrush}"
+                            Visibility="Collapsed">
+                        <Image x:Name="AttachmentThumbnail"
+                               Stretch="UniformToFill"/>
+                    </Border>
+                    <FontIcon x:Name="AttachmentFileIconImage"
+                               Width="44"
+                               Height="44"
+                               FontFamily="Segoe MDL2 Assets"
+                               FontSize="40"
+                               Glyph="&#xE7C3;"
+                               VerticalAlignment="Center"
+                               Visibility="Collapsed"/>
+                    <StackPanel Grid.Column="1"
+                                VerticalAlignment="Center"
+                                Margin="12,0,8,0">
+                        <TextBlock x:Name="AttachmentTypeText"
+                                   FontSize="13"
+                                   Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}"/>
+                        <TextBlock x:Name="AttachmentNameText"
+                                   FontSize="16"
+                                   TextTrimming="CharacterEllipsis"
+                                   MaxLines="2"
+                                   TextWrapping="Wrap"
+                                   Foreground="{ThemeResource SystemControlForegroundBaseHighBrush}"/>
+                    </StackPanel>
+                    <Button x:Uid="ChatPage_OcrAttachmentButton" x:Name="OcrAttachmentButton"
+                             Grid.Column="2"
+                             Content="&#xE8A1;"
+                             FontFamily="Segoe MDL2 Assets"
+                             FontSize="16"
+                             Width="36"
+                             Height="36"
+                             Padding="0"
+                             Margin="0,0,4,0"
+                             Background="Transparent"
+                             BorderThickness="0"
+                             VerticalAlignment="Top"
+                             Visibility="Collapsed"
+                             ToolTipService.ToolTip="识别图片文字"
+                             Click="OcrAttachmentButton_Click"/>
+                    <Button x:Uid="ChatPage_ClearAttachmentButton" x:Name="ClearAttachmentButton"
+                             Grid.Column="3"
+                             Content="&#xE711;"
+                            FontFamily="Segoe MDL2 Assets"
+                            FontSize="16"
+                            Width="36"
+                            Height="36"
+                            Padding="0"
+                            Background="Transparent"
+                            BorderThickness="0"
+                            VerticalAlignment="Top"
+                            ToolTipService.ToolTip="移除附件"
+                            Click="ClearAttachmentButton_Click"/>
+                    <ScrollViewer x:Name="MultipleAttachmentPreview" Grid.Row="1" Grid.ColumnSpan="4" Visibility="Collapsed"
+                                  HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Disabled" HorizontalScrollMode="Enabled" VerticalScrollMode="Disabled">
+                        <StackPanel x:Name="MultipleAttachmentThumbnails" Orientation="Horizontal"/>
+                    </ScrollViewer>
+                    <ProgressRing x:Name="AttachmentUploadProgress"
+                                  Grid.ColumnSpan="4"
+                                  Width="28"
+                                  Height="28"
+                                  IsActive="False"
+                                  Visibility="Collapsed"
+                                  Foreground="{ThemeResource SystemControlForegroundAccentBrush}"
+                                  HorizontalAlignment="Center"
+                                  VerticalAlignment="Center"/>
+                </Grid>
+            </Border>
+            <Border x:Name="ToolPermissionPreview"
+                    Grid.Row="3"
+                    Visibility="Collapsed"
+                    Background="{ThemeResource SystemControlBackgroundBaseLowBrush}"
+                    BorderBrush="{ThemeResource SystemControlHighlightAccentBrush}"
+                    BorderThickness="1"
+                    Padding="10"
+                    Margin="0,0,0,8">
+                <Grid x:Name="ToolPermissionGrid">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <FontIcon x:Name="ToolPermissionIcon"
+                              Grid.Row="0"
+                              Grid.Column="0"
+                              Glyph="&#xE72E;"
+                              FontFamily="Segoe MDL2 Assets"
+                              FontSize="20"
+                              Foreground="{ThemeResource SystemControlHighlightAccentBrush}"
+                              VerticalAlignment="Top"/>
+                    <StackPanel x:Name="ToolPermissionTextPanel"
+                                Grid.Row="0"
+                                Grid.Column="1"
+                                VerticalAlignment="Center"
+                                Margin="12,0,8,0">
+                        <TextBlock x:Uid="ChatPage_ToolPermissionTitle" x:Name="ToolPermissionTitle"
+                                   Text="AI 请求执行敏感操作"
+                                   FontSize="13"
+                                   FontWeight="SemiBold"
+                                   Foreground="{ThemeResource SystemControlHighlightAccentBrush}"/>
+                        <TextBlock x:Name="ToolPermissionText"
+                                   FontSize="13"
+                                   TextTrimming="CharacterEllipsis"
+                                   TextWrapping="Wrap"
+                                   MaxLines="3"
+                                   Foreground="{ThemeResource SystemControlForegroundBaseHighBrush}"/>
+                    </StackPanel>
+                    <StackPanel x:Name="ToolPermissionButtonsPanel"
+                                Grid.Row="0"
+                                Grid.Column="2"
+                                Orientation="Horizontal"
+                                VerticalAlignment="Center">
+                        <Button x:Uid="ChatPage_ToolPermissionAlwaysButton" x:Name="ToolPermissionAlwaysButton"
+                                Content="始终允许"
+                                FontSize="13"
+                                Height="32"
+                                Margin="0,0,6,0"
+                                VerticalAlignment="Center"
+                                ToolTipService.ToolTip="当前对话内该类型操作不再询问，自动处理"
+                                Click="ToolPermissionAlwaysButton_Click"/>
+                        <Button x:Uid="ChatPage_ToolPermissionAllowButton" x:Name="ToolPermissionAllowButton"
+                                Content="允许本次"
+                                FontSize="13"
+                                Height="32"
+                                Margin="0,0,6,0"
+                                VerticalAlignment="Center"
+                                Click="ToolPermissionAllowButton_Click"/>
+                        <Button x:Uid="ChatPage_ToolPermissionIgnoreButton" x:Name="ToolPermissionIgnoreButton" Content="忽略" FontSize="13" Height="32" Margin="0,0,6,0"
+                                Click="ToolPermissionIgnoreButton_Click"/>
+                        <Button x:Uid="ChatPage_ToolPermissionDenyButton" x:Name="ToolPermissionDenyButton"
+                                Content="拒绝"
+                                FontSize="13"
+                                Height="32"
+                                VerticalAlignment="Center"
+                                Click="ToolPermissionDenyButton_Click"/>
+                        <Button x:Uid="ChatPage_ToolPermissionFullCommandButton" x:Name="ToolPermissionFullCommandButton"
+                                Content="查看完整命令"
+                                FontSize="12"
+                                Height="32"
+                                Margin="6,0,0,0"
+                                VerticalAlignment="Center"
+                                Visibility="Collapsed"
+                                ToolTipService.ToolTip="查看完整的命令/脚本内容"
+                                Click="ToolPermissionFullCommandButton_Click"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+            <Border x:Name="QuotedMessagePreview"
+                    Grid.Row="4"
+                    Visibility="Collapsed"
+                    BorderBrush="{ThemeResource SystemControlHighlightAccentBrush}"
+                    BorderThickness="3,0,0,0"
+                    Background="{ThemeResource SystemControlBackgroundBaseLowBrush}"
+                    Padding="10,6,6,6"
+                    Margin="0,0,0,8">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <StackPanel>
+                        <TextBlock x:Name="QuotedMessageLabel"
+                                   FontSize="12"
+                                   FontWeight="SemiBold"
+                                   Foreground="{ThemeResource SystemControlHighlightAccentBrush}"/>
+                        <TextBlock x:Name="QuotedMessageText"
+                                   FontSize="13"
+                                   TextTrimming="CharacterEllipsis"
+                                   MaxLines="2"
+                                   TextWrapping="Wrap"
+                                   Foreground="{ThemeResource SystemControlForegroundBaseHighBrush}"/>
+                    </StackPanel>
+                    <Button x:Uid="ChatPage_ClearQuotedMessageButton" x:Name="ClearQuotedMessageButton"
+                            Grid.Column="1"
+                            Content="&#xE711;"
+                            FontFamily="Segoe MDL2 Assets"
+                            FontSize="14"
+                            Width="32"
+                            Height="32"
+                            Padding="0"
+                            Background="Transparent"
+                            BorderThickness="0"
+                            ToolTipService.ToolTip="取消引用"
+                            Click="ClearQuotedMessageButton_Click"/>
+                </Grid>
+            </Border>
+            <!-- 已选技能提示：选中 @ 菜单里的技能后一直显示，之后的消息都会带上该技能，直到手动取消 -->
+            <Grid x:Name="ComposerContextBar" Grid.Row="5" Visibility="Collapsed" Margin="2,0,0,6">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <ScrollViewer x:Name="SelectedSkillsScrollViewer"
+                              HorizontalScrollBarVisibility="Hidden" VerticalScrollBarVisibility="Disabled"
+                              HorizontalScrollMode="Enabled" VerticalScrollMode="Disabled" ZoomMode="Disabled">
+                    <StackPanel Orientation="Horizontal">
+                        <Border x:Name="WorkingDirectoryPreview" Visibility="Collapsed" Margin="0,0,6,0">
+                            <Button x:Name="WorkingDirectoryButton" Padding="8,0" MinHeight="32" Height="32"
+                                    Background="{ThemeResource SystemControlBackgroundBaseLowBrush}"
+                                    BorderBrush="{ThemeResource SystemControlForegroundBaseLowBrush}" BorderThickness="1">
+                                <Grid x:Name="WorkingDirectoryGrid">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <FontIcon x:Name="WorkingDirectoryIcon" Glyph="&#xE7F8;" FontFamily="Segoe MDL2 Assets" FontSize="14"/>
+                                    <TextBlock x:Name="WorkingDirectoryPathText" Grid.Column="1" FontSize="12" MaxWidth="112"
+                                               TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" VerticalAlignment="Center" Margin="6,0"/>
+                                    <FontIcon Grid.Column="2" Glyph="&#xE70D;" FontFamily="Segoe MDL2 Assets" FontSize="9"/>
+                                </Grid>
+                                <Button.Flyout>
+                                    <MenuFlyout>
+                                        <MenuFlyoutItem x:Name="WorkingDirectoryFullPathItem" IsEnabled="False"/>
+                                        <MenuFlyoutSeparator/>
+                                        <MenuFlyoutItem x:Uid="ChatPage_OpenWorkingDirectoryButton" x:Name="OpenWorkingDirectoryButton"
+                                                        Text="在资源管理器中打开" Click="OpenWorkingDirectoryButton_Click"/>
+                                        <MenuFlyoutItem x:Uid="ChatPage_ReselectWorkingDirectoryButton" x:Name="ReselectWorkingDirectoryButton"
+                                                        Text="重新选择工作目录" Click="ReselectWorkingDirectoryButton_Click"/>
+                                        <MenuFlyoutItem x:Uid="ChatPage_ClearWorkingDirectoryButton" x:Name="ClearWorkingDirectoryButton"
+                                                        Text="关闭本地电脑" Click="ClearWorkingDirectoryButton_Click"/>
+                                    </MenuFlyout>
+                                </Button.Flyout>
+                            </Button>
+                        </Border>
+                        <StackPanel x:Name="SelectedSkillPreview" Visibility="Collapsed" Orientation="Horizontal">
+                            <TextBlock x:Name="SelectedSkillCountText" FontSize="12" Margin="0,0,6,0"
+                                       VerticalAlignment="Center" Foreground="{ThemeResource SystemControlForegroundBaseMediumBrush}"/>
+                            <StackPanel x:Name="SelectedSkillChipsPanel" Orientation="Horizontal"/>
+                        </StackPanel>
+                    </StackPanel>
+                </ScrollViewer>
+                <Button x:Name="AddSelectedSkillButton" Grid.Column="1" Content="&#xE710;"
+                        FontFamily="Segoe MDL2 Assets" FontSize="12" Width="32" Height="32" MinWidth="32" MinHeight="32"
+                        Padding="0" Margin="2,0,0,0" Background="Transparent" BorderThickness="0"
+                        ToolTipService.ToolTip="选择技能" AutomationProperties.Name="选择技能" Click="SkillsMenuItem_Click"/>
+                <Button x:Uid="ChatPage_ClearSelectedSkillButton" x:Name="ClearSelectedSkillButton" Grid.Column="2" Content="&#xE74D;"
+                        FontFamily="Segoe MDL2 Assets" FontSize="12" Width="32" Height="32" MinWidth="32" MinHeight="32"
+                        Padding="0" Background="Transparent" BorderThickness="0" Visibility="Collapsed"
+                        ToolTipService.ToolTip="取消全部已选技能" Click="ClearSelectedSkillButton_Click"/>
+            </Grid>
+            <!-- The text editor and both icon buttons share one input surface. -->
+            <Grid x:Name="ComposerInputGrid" Grid.Row="6">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Border x:Name="AttachMenuAnchor"
+                        Grid.ColumnSpan="2"
+                        HorizontalAlignment="Left"
+                        VerticalAlignment="Top"
+                        Height="1"
+                        IsHitTestVisible="False"/>
+
+                <!-- 更多功能按钮（附件、上下文等） -->
+                <Button x:Uid="ChatPage_AttachButton" x:Name="AttachButton"
+                        Grid.Column="0"
+                        Content="&#xE710;"
+                         FontFamily="Segoe MDL2 Assets"
+                         FontSize="18"
+                         Width="40" Height="40"
+                         Style="{StaticResource ComposerIconButtonStyle}"
+                        Margin="4,0,0,0"
+                        Background="Transparent" BorderThickness="0"
+                        ToolTipService.ToolTip="更多功能"
+                        Click="AttachButton_Click">
+                    <Button.Flyout>
+                        <!-- Native flyouts and submenus retain OS input, placement and animations. -->
+                        <MenuFlyout x:Name="AttachFlyout" Opened="AttachFlyout_Opened">
+                            <MenuFlyoutItem x:Uid="ChatPage_UploadFileMenuItem" x:Name="UploadFileMenuItem" Text="上传文件" Tag="file" Click="AttachMenuItem_Click"/>
+                            <MenuFlyoutItem x:Uid="ChatPage_UploadImageMenuItem" x:Name="UploadImageMenuItem" Text="上传图片" Tag="image" Click="AttachMenuItem_Click"/>
+                            <MenuFlyoutItem x:Uid="ChatPage_SkillsMenuItem" x:Name="SkillsMenuItem" Text="技能" Tag="skills" Click="SkillsMenuItem_Click"/>
+                            <MenuFlyoutSeparator/>
+                            <MenuFlyoutSubItem x:Uid="ChatPage_ModelSelectorFlyout" x:Name="ModelSelectorFlyout" Text="模型 · 智能模型">
+                                <MenuFlyoutSubItem x:Uid="ChatPage_Text027" Text="智能模型" Tag="auto"/>
+                                <MenuFlyoutSeparator/>
+                                <MenuFlyoutItem x:Uid="ChatPage_Text030" Text="深度研究 · 多模型" Tag="research" Click="ModelItem_Click"/>
+                                <MenuFlyoutSeparator/>
+                                <MenuFlyoutSubItem Text="GPT 6 Luna" Tag="gpt-6-luna"/>
+                                <MenuFlyoutSubItem Text="GPT 6.2 Sol" Tag="gpt-6.2-sol"/>
+                                <MenuFlyoutSubItem Text="GPT 6.2 Astra" Tag="gpt-6.2-astra"/>
+                                <MenuFlyoutSubItem Text="DeepSeek V4.1 Flash" Tag="deepseek-v4.1-flash"/>
+                                <MenuFlyoutSeparator x:Name="CustomModelSeparator"/>
+                            </MenuFlyoutSubItem>
+                        </MenuFlyout>
+                    </Button.Flyout>
+                </Button>
+                <!-- 状态绑定源不放入 Flyout；WP10 不会实例化复杂菜单树。 -->
+                <Grid x:Name="AttachStateHost" Visibility="Collapsed">
+                    <ToggleSwitch x:Name="LocalComputerToggleSwitch" Toggled="LocalComputerToggleSwitch_Toggled"/>
+                    <ToggleSwitch x:Name="ThinkingModeToggleSwitch" Toggled="ThinkingModeToggleSwitch_Toggled"/>
+                    <ToggleSwitch x:Name="InternetSearchToggleSwitch" Toggled="InternetSearchToggleSwitch_Toggled"/>
+                    <ToggleSwitch x:Name="AutoCompressToggleSwitch" Toggled="AutoCompressToggleSwitch_Toggled"/>
+                    <Button x:Name="CompressContextButton" Click="CompressContextMenuItem_Click"/>
+                </Grid>
+                <Border x:Name="ComposerInputSurface"
+                        Grid.Column="1"
+                        Background="Transparent"
+                        CornerRadius="0"
+                        BorderThickness="0"
+                        Margin="8,0,0,0"
+                        IsHitTestVisible="False"/>
+                <!-- 输入框 -->
+                <controls:ChatInputTextBox x:Uid="ChatPage_InputTextBox" x:Name="InputTextBox"
+                          Grid.Column="1"
+                          AcceptsReturn="True"
+                          TextWrapping="Wrap"
+                          FontSize="16"
+                           Background="Transparent"
+                           BorderBrush="Transparent"
+                           BorderThickness="0"
+                          TextAlignment="Left"
+                           Padding="12,8,104,8"
+                          MaxHeight="120"
+                          MinHeight="40"
+                           PlaceholderText="输入消息，输入 @ 调用技能；可粘贴文件或图片"
+                           TextChanged="InputTextBox_TextChanged"
+                           SelectionChanged="InputTextBox_SelectionChanged"
+                           AllowDrop="True"
+                           DragOver="InputTextBox_DragOver"
+                           Drop="InputTextBox_Drop"
+                           Paste="InputTextBox_Paste"
+                           Margin="8,0,0,0"
+                           >
+                    <controls:ChatInputTextBox.InputScope>
+                        <InputScope>
+                            <InputScope.Names>
+                                <InputScopeName NameValue="Chat"/>
+                            </InputScope.Names>
+                        </InputScope>
+                    </controls:ChatInputTextBox.InputScope>
+                </controls:ChatInputTextBox>
+
+                <!-- Icon-only controls overlay the editor's reserved right-hand padding. -->
+                <StackPanel x:Name="ComposerActions"
+                            Grid.Column="1"
+                            HorizontalAlignment="Right"
+                            VerticalAlignment="Center"
+                            Orientation="Horizontal"
+                            Margin="4,0,4,0">
+                <Button x:Uid="ChatPage_VoiceInputButton" x:Name="VoiceInputButton"
+                        Content="&#xE720;"
+                        FontFamily="Segoe MDL2 Assets"
+                        FontSize="18"
+                        Width="44"
+                        Height="44"
+                        Style="{StaticResource ComposerIconButtonStyle}"
+                        Background="Transparent"
+                        BorderThickness="0"
+                        ToolTipService.ToolTip="语音输入"
+                        AutomationProperties.Name="语音输入"
+                        Click="VoiceInputButton_Click"/>
+
+                <!-- 发送/停止按钮 -->
+                <Button x:Uid="ChatPage_SendButton" x:Name="SendButton"
+                         Content="&#xE724;"
+                         Style="{StaticResource ComposerIconButtonStyle}"
+                         Width="44" Height="44"
+                         Background="Transparent"
+                         BorderThickness="0"
+                         ToolTipService.ToolTip="发送"
+                         AutomationProperties.Name="发送"
+                        Click="SendButton_Click"/>
+                </StackPanel>
+            </Grid>
+        </Grid>
+        </Border>
+        <Thumb x:Name="DecisionGrip" Grid.Column="1" Grid.RowSpan="2" Width="22" Height="48" MinWidth="0"
+               VerticalAlignment="Center" Visibility="Collapsed" IsTabStop="True" UseSystemFocusVisuals="True">
+            <Thumb.Template>
+                <ControlTemplate TargetType="Thumb">
+                    <Grid Background="Transparent">
+                        <VisualStateManager.VisualStateGroups>
+                            <VisualStateGroup x:Name="GripStates">
+                                <VisualStateGroup.Transitions><VisualTransition GeneratedDuration="0:0:0.12"/></VisualStateGroup.Transitions>
+                                <VisualState x:Name="Arrow"/>
+                                <VisualState x:Name="Resizing">
+                                    <Storyboard>
+                                        <DoubleAnimation Storyboard.TargetName="Chevron" Storyboard.TargetProperty="Opacity" To="0" Duration="0"/>
+                                        <DoubleAnimation Storyboard.TargetName="Line" Storyboard.TargetProperty="Opacity" To="1" Duration="0"/>
+                                    </Storyboard>
+                                </VisualState>
+                            </VisualStateGroup>
+                        </VisualStateManager.VisualStateGroups>
+                        <TextBlock x:Name="Chevron" Text="{Binding Tag, RelativeSource={RelativeSource TemplatedParent}}" FontFamily="Segoe MDL2 Assets" FontSize="12" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        <Border x:Name="Line" Width="2" Height="32" Opacity="0" HorizontalAlignment="Center" VerticalAlignment="Center" Background="{ThemeResource SystemControlForegroundBaseHighBrush}"/>
+                    </Grid>
+                </ControlTemplate>
+            </Thumb.Template>
+        </Thumb>
+        <Grid x:Name="DecisionPane" Grid.Column="2" Grid.RowSpan="2" Visibility="Collapsed">
+            <Border Width="1" HorizontalAlignment="Left" IsHitTestVisible="False"
+                    Background="{ThemeResource SystemControlForegroundBaseLowBrush}"/>
+            <ScrollViewer x:Name="DecisionScroll" VerticalScrollBarVisibility="Auto"
+                          HorizontalScrollMode="Disabled" HorizontalScrollBarVisibility="Disabled"/>
+        </Grid>
+        <Border x:Name="SkillSuggestionSurface"
+                Grid.Row="0"
+                Visibility="Collapsed"
+                HorizontalAlignment="Left"
+                VerticalAlignment="Bottom"
+                Margin="8,0,8,6"
+                Padding="0"
+                CornerRadius="8"
+                Background="Transparent"
+                BorderThickness="0">
+            <ScrollViewer x:Name="SkillSuggestionScrollViewer"
+                          Background="Transparent"
+                          BorderThickness="0"
+                          Padding="0"
+                          HorizontalScrollBarVisibility="Disabled"
+                          HorizontalScrollMode="Disabled"
+                          VerticalScrollBarVisibility="Auto"
+                          VerticalScrollMode="Enabled"/>
+        </Border>
+        <Grid x:Name="ConversationCopyOverlay"
+              Grid.RowSpan="2"
+              Background="{ThemeResource ApplicationPageBackgroundThemeBrush}"
+              Visibility="Collapsed"
+              Padding="12">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock x:Uid="ChatPage_Text034" Text="选择复制消息" FontSize="18" VerticalAlignment="Center"/>
+                <Button x:Uid="ChatPage_Text035" Grid.Column="1" Content="返回对话" MinHeight="44" Click="CloseConversationCopy_Click"/>
+            </Grid>
+            <TextBlock x:Uid="ChatPage_Text036" Grid.Row="1"
+                       Text="当前消息快照：长按或拖动文字精确选择，可跨消息和表格复制。"
+                       FontSize="12" TextWrapping="Wrap" Margin="0,8,0,8"/>
+            <TextBox x:Name="ConversationCopyTextBox"
+                     Grid.Row="2"
+                     IsReadOnly="True"
+                     AcceptsReturn="True"
+                     TextWrapping="Wrap"
+                     FontSize="16"
+                     VerticalAlignment="Stretch"
+                     ScrollViewer.VerticalScrollBarVisibility="Auto"/>
+        </Grid>
+    </Grid>
+</Page>

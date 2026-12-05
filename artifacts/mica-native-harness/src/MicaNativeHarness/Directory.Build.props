@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <PropertyGroup>
+    <HarnessSnapshotVariant Condition="'$(HarnessSnapshotVariant)' == ''">current</HarnessSnapshotVariant>
+    <HarnessRoot Condition="'$(HarnessRoot)' == ''">$(MSBuildThisFileDirectory)..\..\</HarnessRoot>
+    <RestoreSources>$(UserProfile)\.nuget\packages</RestoreSources>
+    <RestoreIgnoreFailedSources>true</RestoreIgnoreFailedSources>
+    <RestoreDisableParallel>true</RestoreDisableParallel>
+  </PropertyGroup>
+</Project>

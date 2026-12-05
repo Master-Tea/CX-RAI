@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<assembly manifestVersion="1.0" xmlns="urn:schemas-microsoft-com:asm.v1">
+  <assemblyIdentity version="1.0.0.0" name="CXRAIHelper.app" />
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <!-- 保持 asInvoker：fullTrustProcess 启动器无法直接拉起 requireAdministrator 的进程
+             （会报"请求的操作需要提升"错误）。提权在运行时通过 runas 自提权重启完成。 -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <!-- 系统级 DPI 感知（不使用 PerMonitorV2）：
+       Win11 上 PerMonitorV2 与 UpdateLayeredWindow 图层窗口存在已知合成器问题
+       （宠物窗口空白/消失），系统级感知可保证钩子坐标（物理像素）与窗体定位一致。
+       高缩放显示器上弹窗字体按 96 DPI 渲染（略小但清晰稳定）。 -->
+  <application xmlns="urn:schemas-microsoft-com:asm.v3">
+    <windowsSettings>
+      <dpiAware xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">true</dpiAware>
+    </windowsSettings>
+  </application>
+</assembly>

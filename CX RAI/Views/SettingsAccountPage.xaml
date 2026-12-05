@@ -1,0 +1,142 @@
+﻿<Page x:Class="CX_RAI.Views.SettingsAccountPage" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:views="using:CX_RAI.Views" Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <VisualStateManager.VisualStateGroups>
+            <VisualStateGroup>
+                <VisualState x:Name="NarrowLayout">
+                    <VisualState.StateTriggers>
+                        <AdaptiveTrigger MinWindowWidth="0"/>
+                    </VisualState.StateTriggers>
+                    <VisualState.Setters>
+                        <Setter Target="ContentPanel.Padding" Value="12"/>
+                        <Setter Target="ProfileHeader.Orientation" Value="Vertical"/>
+                        <Setter Target="ProfileDetails.Margin" Value="0,12,0,0"/>
+                        <Setter Target="CheckinButton.(Grid.Row)" Value="1"/>
+                        <Setter Target="CheckinButton.(Grid.Column)" Value="0"/>
+                        <Setter Target="CheckinButton.(Grid.ColumnSpan)" Value="2"/>
+                        <Setter Target="MembershipBadgeBorder.Margin" Value="0,0,0,0"/>
+                        <Setter Target="CheckinButton.Margin" Value="0,8,0,0"/>
+                        <Setter Target="ProPlanCard.(Grid.ColumnSpan)" Value="2"/>
+                        <Setter Target="MaxPlanCard.(Grid.Column)" Value="0"/>
+                        <Setter Target="MaxPlanCard.(Grid.Row)" Value="1"/>
+                        <Setter Target="MaxPlanCard.(Grid.ColumnSpan)" Value="2"/>
+                        <Setter Target="MaxPlanCard.Margin" Value="0,10,0,0"/>
+                    </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="WideLayout">
+                    <VisualState.StateTriggers>
+                        <AdaptiveTrigger MinWindowWidth="600"/>
+                    </VisualState.StateTriggers>
+                    <VisualState.Setters>
+                        <Setter Target="ContentPanel.Padding" Value="20"/>
+                        <Setter Target="ProfileHeader.Orientation" Value="Horizontal"/>
+                        <Setter Target="ProfileDetails.Margin" Value="12,0,0,0"/>
+                        <Setter Target="CheckinButton.(Grid.Row)" Value="0"/>
+                        <Setter Target="CheckinButton.(Grid.Column)" Value="3"/>
+                        <Setter Target="CheckinButton.(Grid.ColumnSpan)" Value="1"/>
+                        <Setter Target="MembershipBadgeBorder.Margin" Value="8,0,0,0"/>
+                        <Setter Target="CheckinButton.Margin" Value="10,0,0,0"/>
+                        <Setter Target="ProPlanCard.(Grid.ColumnSpan)" Value="1"/>
+                        <Setter Target="MaxPlanCard.(Grid.Column)" Value="1"/>
+                        <Setter Target="MaxPlanCard.(Grid.Row)" Value="0"/>
+                        <Setter Target="MaxPlanCard.(Grid.ColumnSpan)" Value="1"/>
+                        <Setter Target="MaxPlanCard.Margin" Value="10,0,0,0"/>
+                    </VisualState.Setters>
+                </VisualState>
+            </VisualStateGroup>
+        </VisualStateManager.VisualStateGroups>
+        <!-- 返回按钮固定在顶部，不随内容滚动 -->
+        <Border Grid.Row="0" views:SettingsBackHeader.IsMobileOnly="True" Tag="PageHeaderSurface" Padding="20,16,20,4" Background="Transparent">
+            <Button Style="{StaticResource SettingsBackButtonStyle}" Click="BackButton_Click"><StackPanel Orientation="Horizontal"><FontIcon Glyph="&#xE72B;" FontFamily="Segoe MDL2 Assets" FontSize="16" Margin="0,0,8,0"/><TextBlock x:Uid="SettingsAccountPage_Text001" Text="返回设置" VerticalAlignment="Center"/></StackPanel></Button>
+        </Border>
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+        <StackPanel x:Name="ContentPanel" HorizontalAlignment="Stretch" Padding="20,4,20,20">
+            <TextBlock Style="{StaticResource RaiPageTitleStyle}" x:Uid="SettingsAccountPage_Text002" Text="账户" Margin="0,12,0,20" TextWrapping="Wrap"/>
+            <StackPanel x:Name="ProfileHeader" Orientation="Horizontal" Margin="0,0,0,10">
+                <Border x:Name="AvatarPreviewBorder" Width="64" Height="64" CornerRadius="32" Tag="UserAvatarSurface" Background="{ThemeResource SystemControlHighlightAccentBrush}">
+                    <Grid>
+                        <Border x:Name="AvatarPreviewImageBorder" Width="64" Height="64" CornerRadius="32" Tag="UserAvatarSurface"/>
+                        <TextBlock x:Name="AvatarPreviewTextBlock" Text="U" FontSize="24" FontWeight="SemiBold" Foreground="White" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </Grid>
+                </Border>
+                <StackPanel x:Name="ProfileDetails" Margin="12,0,0,0" VerticalAlignment="Center" HorizontalAlignment="Stretch">
+                    <Grid x:Name="ProfileTitleRow">
+                        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+                        <TextBlock x:Uid="SettingsAccountPage_UsernameTextBlock" x:Name="UsernameTextBlock" Grid.Row="0" Grid.Column="0" Text="未登录" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+                        <Border x:Name="MembershipBadgeBorder" Grid.Row="0" Grid.Column="1" Background="#FF6C6C6C" CornerRadius="4" Padding="7,2" Margin="8,0,0,0" VerticalAlignment="Center" Visibility="Collapsed"><TextBlock x:Name="MembershipBadgeTextBlock" Text="free" FontSize="12" FontWeight="SemiBold" Foreground="White"/></Border>
+                        <Button x:Uid="SettingsAccountPage_EditUsernameButton" x:Name="EditUsernameButton" Grid.Row="0" Grid.Column="2" Content="&#xE70F;" FontFamily="Segoe MDL2 Assets" FontSize="14" Width="32" Height="32" Margin="6,0,0,0" Padding="0" Background="Transparent" BorderThickness="0" Click="EditUsernameButton_Click" ToolTipService.ToolTip="修改用户名"/>
+                        <Button x:Uid="SettingsAccountPage_CheckinButton" x:Name="CheckinButton" Grid.Row="0" Grid.Column="3" Content="每日签到 +20" Margin="10,0,0,0" Padding="10,4" Click="CheckinButton_Click" Visibility="Collapsed"/>
+                        <StackPanel x:Name="UsernameEditorPanel" Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="4" Margin="0,8,0,0" Visibility="Collapsed">
+                            <TextBox x:Uid="SettingsAccountPage_UsernameEditorTextBox" x:Name="UsernameEditorTextBox" PlaceholderText="输入用户名" MaxLength="80" KeyDown="UsernameEditorTextBox_KeyDown"/>
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,6,0,0">
+                                <Button x:Uid="SettingsAccountPage_SaveUsernameButton" x:Name="SaveUsernameButton" Content="保存" Click="SaveUsernameButton_Click"/>
+                                <Button x:Uid="SettingsAccountPage_CancelUsernameButton" x:Name="CancelUsernameButton" Content="取消" Margin="8,0,0,0" Click="CancelUsernameButton_Click"/>
+                            </StackPanel>
+                            <TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Name="UsernameEditStatusTextBlock" Foreground="IndianRed" TextWrapping="Wrap" Margin="0,6,0,0" Visibility="Collapsed"/>
+                        </StackPanel>
+                    </Grid>
+                    <TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Name="EmailTextBlock" Text="" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,4,0,0" TextWrapping="Wrap"/>
+                    <TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsAccountPage_Text009" Text="头像将居中裁剪为方形" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,2,0,0"/>
+                    <Button x:Uid="SettingsAccountPage_ChangeAvatarButton" x:Name="ChangeAvatarButton" Content="更换头像" Margin="0,6,0,0" Click="ChangeAvatarButton_Click"/>
+                </StackPanel>
+            </StackPanel>
+            <Border Height="1" Margin="0,20,0,20" Background="{ThemeResource SystemControlForegroundBaseLowBrush}" Opacity="0.35"/>
+            <StackPanel x:Name="MembershipPanel" Visibility="Collapsed">
+                <TextBlock Style="{StaticResource RaiSettingsSectionTitleStyle}" x:Uid="SettingsAccountPage_Text011" Text="会员与点数" Margin="0,0,0,10"/>
+                <Border x:Name="MembershipSummarySurface" BorderBrush="{ThemeResource SystemControlForegroundBaseLowBrush}" BorderThickness="1" CornerRadius="6" Padding="14" Margin="0,0,0,12">
+                    <Grid>
+                        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                        <StackPanel>
+                            <TextBlock x:Uid="SettingsAccountPage_MembershipStatusTextBlock" x:Name="MembershipStatusTextBlock" Text="正在同步会员状态..." FontSize="15" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                            <TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Name="MembershipExpiryTextBlock" Text="" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,5,0,0"/>
+                        </StackPanel>
+                        <StackPanel Grid.Column="1" HorizontalAlignment="Right">
+                            <TextBlock x:Uid="SettingsAccountPage_Text013" Text="当前点数" FontSize="12" Foreground="{ThemeResource RaiSecondaryTextBrush}" HorizontalAlignment="Right"/>
+                            <TextBlock x:Name="PointsTextBlock" Text="--" FontSize="24" FontWeight="SemiBold" HorizontalAlignment="Right"/>
+                        </StackPanel>
+                    </Grid>
+                </Border>
+                <TextBlock x:Uid="SettingsAccountPage_Text014" Text="滚动 24 小时对话额度" FontSize="15" FontWeight="SemiBold" Margin="0,12,0,8"/>
+                <TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsAccountPage_Text015" Text="模型                 Free / Pro / MAX&#10;GPT 6.2 Astra           3 / 50 / 80 次&#10;GPT 6.2 Sol          50 / 100 / 200 次" TextWrapping="Wrap"/>
+                <TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsAccountPage_Text016" Text="用户提问且 AI 成功答完计 1 次；失败、取消、供应商重试及内部工具调用不重复扣次。各模型独立按滚动 24 小时计算，同账号 Web 与 CX RAI 共用额度，达到上限后等待恢复，不自动扣积分。DeepSeek V4.1 Flash 未设置本表次数上限。研究使用的每个 GPT 模型每轮问答最多计 1 次。" Foreground="{ThemeResource RaiSecondaryTextBrush}" TextWrapping="Wrap" Margin="0,6,0,12"/>
+                <TextBlock x:Uid="SettingsAccountPage_Text017" Text="点数兑换会员" FontSize="15" FontWeight="SemiBold" Margin="0,0,0,8"/>
+                <Grid Margin="0,0,0,8">
+                    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                    <Border x:Name="ProPlanCard" Grid.Column="0" MinHeight="158" BorderBrush="{ThemeResource SystemControlForegroundBaseLowBrush}" BorderThickness="1" CornerRadius="6" Padding="14">
+                        <StackPanel>
+                            <TextBlock Text="Pro" FontSize="20" FontWeight="SemiBold" Foreground="#FF0078D4"/>
+                            <TextBlock x:Uid="SettingsAccountPage_Text018" Text="560 点数 / 30 天" FontSize="18" FontWeight="SemiBold" Margin="0,10,0,0"/>
+                            <TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsAccountPage_Text019" Text="约 28 天签到可兑换" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,3,0,10"/>
+                            <Button x:Uid="SettingsAccountPage_RedeemProButton" x:Name="RedeemProButton" Content="560 点兑换" HorizontalAlignment="Stretch" Click="RedeemProButton_Click"/>
+                        </StackPanel>
+                    </Border>
+                    <Border x:Name="MaxPlanCard" Grid.Column="1" MinHeight="158" BorderBrush="{ThemeResource SystemControlForegroundBaseLowBrush}" BorderThickness="1" CornerRadius="6" Padding="14" Margin="10,0,0,0">
+                        <StackPanel>
+                            <TextBlock Text="MAX" FontSize="20" FontWeight="SemiBold" Foreground="#FFF4B942"/>
+                            <TextBlock x:Uid="SettingsAccountPage_Text021" Text="6,000 点数 / 30 天" FontSize="18" FontWeight="SemiBold" Margin="0,10,0,0"/>
+                            <TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsAccountPage_Text022" Text="适合重度使用场景" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,3,0,10"/>
+                            <Button x:Uid="SettingsAccountPage_RedeemMaxButton" x:Name="RedeemMaxButton" Content="6,000 点兑换" HorizontalAlignment="Stretch" Click="RedeemMaxButton_Click"/>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+                <TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Name="MembershipSyncStatusTextBlock" Text="" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,0,0,2"/>
+                <Border Height="1" Margin="0,20,0,20" Background="{ThemeResource SystemControlForegroundBaseLowBrush}" Opacity="0.35"/>
+            </StackPanel>
+            <TextBlock Style="{StaticResource RaiSettingsSectionTitleStyle}" x:Uid="SettingsAccountPage_Text024" Text="安全" Margin="0,0,0,10"/>
+            <Button x:Uid="SettingsAccountPage_DevicesButton" x:Name="DevicesButton" Content="登录设备管理" HorizontalAlignment="Left" Click="DevicesButton_Click"/>
+            <TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsAccountPage_Text026" Text="识别本机并同步设备名称、系统版本和浏览器内核。" Foreground="{ThemeResource RaiSecondaryTextBrush}" TextWrapping="Wrap" Margin="0,6,0,0"/>
+            <Border Height="1" Margin="0,20,0,20" Background="{ThemeResource SystemControlForegroundBaseLowBrush}" Opacity="0.35"/>
+            <TextBlock Style="{StaticResource RaiSettingsSectionTitleStyle}" x:Uid="SettingsAccountPage_Text027" Text="自动登录" Margin="0,0,0,10"/>
+            <CheckBox x:Uid="SettingsAccountPage_AutoLoginCheckBox" x:Name="AutoLoginCheckBox" Content="启用自动登录（下次启动时自动登录已保存的账号）" FontSize="14" Checked="AutoLoginCheckBox_Changed" Unchecked="AutoLoginCheckBox_Changed"/>
+            <Border Height="1" Margin="0,20,0,16" Background="{ThemeResource SystemControlForegroundBaseLowBrush}" Opacity="0.35"/>
+            <Button x:Uid="SettingsAccountPage_LogoutButton" x:Name="LogoutButton" Content="退出登录" Background="{ThemeResource SystemControlHighlightAccentBrush}" Foreground="White" HorizontalAlignment="Left" Click="LogoutButton_Click"/>
+        </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

@@ -1,0 +1,119 @@
+<Page x:Class="CX_RAI.Views.SettingsAboutPage" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:views="using:CX_RAI.Views" Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+    <Page.Resources>
+        <Style x:Key="AboutLinkStyle" TargetType="Button">
+            <Setter Property="HorizontalAlignment" Value="Stretch"/><Setter Property="VerticalAlignment" Value="Stretch"/>
+            <Setter Property="HorizontalContentAlignment" Value="Left"/><Setter Property="Padding" Value="18,14"/>
+            <Setter Property="Background" Value="Transparent"/><Setter Property="BorderThickness" Value="0"/>
+        </Style>
+        <Style x:Key="AboutLabelStyle" TargetType="TextBlock"><Setter Property="FontSize" Value="14"/><Setter Property="FontWeight" Value="Bold"/><Setter Property="TextWrapping" Value="Wrap"/></Style>
+        <Style x:Key="AboutDetailStyle" TargetType="TextBlock"><Setter Property="FontSize" Value="13"/><Setter Property="Foreground" Value="{ThemeResource SystemControlForegroundBaseMediumHighBrush}"/><Setter Property="Margin" Value="0,4,0,0"/><Setter Property="TextTrimming" Value="CharacterEllipsis"/></Style>
+        <Style x:Key="AboutSectionStyle" TargetType="Border"><Setter Property="CornerRadius" Value="12"/><Setter Property="Padding" Value="20,16"/><Setter Property="Margin" Value="0,0,0,12"/><Setter Property="Background" Value="{ThemeResource SystemControlBackgroundChromeMediumLowBrush}"/></Style>
+        <LinearGradientBrush x:Key="AboutRingBrush" StartPoint="0,1" EndPoint="1,0"><GradientStop Color="#F9E79F" Offset="0"/><GradientStop Color="#FEF5E7" Offset="1"/></LinearGradientBrush>
+    </Page.Resources>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <!-- 返回按钮固定在顶部，不随内容滚动 -->
+        <Border Grid.Row="0" views:SettingsBackHeader.IsMobileOnly="True" Tag="PageHeaderSurface" Padding="20,16,20,4" Background="Transparent">
+            <Button Style="{StaticResource SettingsBackButtonStyle}" Click="BackButton_Click"><StackPanel Orientation="Horizontal"><FontIcon Glyph="&#xE72B;" FontFamily="Segoe MDL2 Assets" FontSize="16" Margin="0,0,8,0"/><TextBlock x:Uid="SettingsAboutPage_Text001" Text="返回设置" VerticalAlignment="Center"/></StackPanel></Button>
+        </Border>
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"><StackPanel HorizontalAlignment="Stretch" Padding="20,4,20,20">
+        <TextBlock Style="{StaticResource RaiPageTitleStyle}" x:Uid="SettingsAboutPage_Text002" Text="关于" Margin="0,12,0,20" TextWrapping="Wrap"/>
+        <StackPanel x:Name="AboutWebSection">
+        <Border x:Name="AboutBrandCard" MinHeight="148" CornerRadius="12">
+            <Border.Background><ImageBrush x:Name="SaturnArtwork" Stretch="UniformToFill" AlignmentX="Center" AlignmentY="Center" ImageSource="ms-appx:///Assets/FirstLight/onboarding-saturn.png"/></Border.Background>
+            <Border Background="#61040404" CornerRadius="12" Padding="24">
+                <Grid>
+                    <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                    <Border Width="70" Height="70" CornerRadius="20" Background="#1FFFFFFF" Padding="9" VerticalAlignment="Center" AutomationProperties.AccessibilityView="Raw">
+                        <Viewbox><Canvas Width="64" Height="64" IsHitTestVisible="False">
+                            <Ellipse Width="28" Height="28" Canvas.Left="18" Canvas.Top="18"><Ellipse.Fill><LinearGradientBrush StartPoint="0,0" EndPoint="1,1"><GradientStop Color="#F5D547" Offset="0"/><GradientStop Color="#E6A824" Offset="1"/></LinearGradientBrush></Ellipse.Fill></Ellipse>
+                            <Path Data="M10,42 C10,35 54,20 54,28 C54,32 40,40 32,40" Stroke="{StaticResource AboutRingBrush}" StrokeThickness="4" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Opacity="0.8"/>
+                            <Path Data="M54,28 C54,36 10,50 10,42" Stroke="{StaticResource AboutRingBrush}" StrokeThickness="4" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Opacity="0.9"/>
+                            <Ellipse Canvas.Left="22" Canvas.Top="22" Width="8" Height="8" Fill="White" Opacity="0.2"/>
+                        </Canvas></Viewbox>
+                    </Border>
+                    <StackPanel Grid.Column="1" Margin="18,0,0,0" VerticalAlignment="Center">
+                        <TextBlock x:Name="AboutHeadline" Text="关于 CX RAI" FontSize="21" FontWeight="Bold" Foreground="White" TextWrapping="Wrap"/>
+                        <TextBlock x:Name="AboutIntro" Margin="0,5,0,8" FontSize="15" Foreground="#D1FFFFFF" TextWrapping="Wrap"/>
+                        <Border HorizontalAlignment="Left" CornerRadius="11" Background="#A62A2827"><Button x:Name="VersionButton" Style="{StaticResource AboutLinkStyle}" Padding="12,5" Click="VersionButton_Click"><TextBlock x:Name="AppVersionTextBlock" Foreground="White" FontSize="14" FontWeight="Bold" TextWrapping="Wrap"/></Button></Border>
+                    </StackPanel>
+                </Grid>
+            </Border>
+        </Border>
+        <Grid x:Name="AboutLinks" Margin="0,12,0,14" SizeChanged="AboutLinks_SizeChanged">
+            <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+            <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+            <Border x:Name="RepositoryTile" Background="{ThemeResource SystemControlBackgroundChromeMediumLowBrush}" CornerRadius="12"><Button Style="{StaticResource AboutLinkStyle}" Tag="https://github.com/Master-Tea/CX-RAI" Click="AboutLink_Click"><StackPanel><TextBlock Text="GitHub" Style="{StaticResource AboutLabelStyle}"/><TextBlock Text="github.com/Master-Tea/CX-RAI" Style="{StaticResource AboutDetailStyle}"/></StackPanel></Button></Border>
+            <Border x:Name="AuthorTile" Grid.Column="1" Background="{ThemeResource SystemControlBackgroundChromeMediumLowBrush}" CornerRadius="12"><Button Style="{StaticResource AboutLinkStyle}" Tag="mailto:rick080402+raisupport@gmail.com" Click="AboutLink_Click"><StackPanel><TextBlock x:Name="AuthorLabel" Style="{StaticResource AboutLabelStyle}"/><TextBlock Text="rick080402+raisupport@gmail.com" Style="{StaticResource AboutDetailStyle}"/></StackPanel></Button></Border>
+            <Border x:Name="ReplayTile" Grid.Column="2" Background="{ThemeResource SystemControlBackgroundChromeMediumLowBrush}" CornerRadius="12"><Button x:Name="ReplayFirstLightButton" Style="{StaticResource AboutLinkStyle}" Click="ReplayFirstLightButton_Click"><StackPanel><TextBlock x:Name="ReplayLabel" Style="{StaticResource AboutLabelStyle}"/><TextBlock Text="RAI welcome guide" Style="{StaticResource AboutDetailStyle}"/></StackPanel></Button></Border>
+        </Grid>
+        <Border Style="{StaticResource AboutSectionStyle}"><StackPanel>
+            <TextBlock x:Name="StoryTitle" FontSize="18" FontWeight="Bold" TextWrapping="Wrap"/>
+            <TextBlock x:Name="StoryIntro" FontSize="14" Margin="0,6,0,16" Foreground="{ThemeResource SystemControlForegroundBaseMediumHighBrush}" TextWrapping="Wrap"/>
+            <StackPanel x:Name="StoryTimeline"/>
+            <HyperlinkButton x:Name="ReleaseHistoryLink" NavigateUri="https://github.com/Master-Tea/CX-RAI/releases"/>
+        </StackPanel></Border>
+        </StackPanel>
+        <Border Style="{StaticResource AboutSectionStyle}"><StackPanel>
+        <TextBlock x:Name="SystemInfoTextBlock" TextWrapping="Wrap"/>
+        <ToggleSwitch x:Uid="SettingsAboutPage_AutomaticUpdatesToggle" x:Name="AutomaticUpdatesToggle" Header="自动检查并更新" OnContent="开启（默认）" OffContent="关闭" Margin="0,12,0,4" Toggled="AutomaticUpdatesToggle_Toggled"/>
+        <TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsAboutPage_Text004" Text="同时检查 RAI 更新服务器、GitHub 和 OneDrive，按版本号选择最新包。桌面端后台下载并验证签名，在关闭窗口或托盘退出时安装；生成中、独立窗口或远程服务仍在使用时延后。退出触发的更新不会重新打开窗口。手机由系统确认安装。" TextWrapping="Wrap" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,0,0,8"/>
+        <TextBlock x:Name="UpdateStatusTextBlock" TextWrapping="Wrap" Margin="0,0,0,8"/>
+        <views:ManualUpdateControl/>
+        </StackPanel></Border>
+        <Border Style="{StaticResource AboutSectionStyle}"><StackPanel>
+        <TextBlock Style="{StaticResource RaiBodyTextStyle}" x:Uid="SettingsAboutPage_Text008" Text="诊断日志" FontWeight="SemiBold" Margin="0,0,0,5"/>
+        <TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsAboutPage_Text009" Text="导出最近的脱敏事件、请求编号、耗时和流式统计。不含密钥、聊天正文、文件名或账号信息；只保存到你选择的位置，不会自动上传。" TextWrapping="Wrap" Margin="0,0,0,8"/>
+        <Button x:Uid="SettingsAboutPage_ExportDiagnosticsButton" x:Name="ExportDiagnosticsButton" Content="导出诊断日志" Click="ExportDiagnosticsButton_Click" HorizontalAlignment="Left"/>
+        <TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Name="DiagnosticsStatusText" TextWrapping="Wrap" Margin="0,8,0,8"/>
+        <TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsAboutPage_ServerLogs" Text="登录后，操作标识、账户、毫秒时间、对话与请求编号、IP、系统环境、模型与技能状态及错误元数据会记录到服务器，供管理员排障，保留 30 天。不记录密码、API Key 或聊天正文。" TextWrapping="Wrap" Margin="0,8,0,8"/>
+        <TextBlock Style="{StaticResource RaiBodyTextStyle}" x:Uid="SettingsAboutPage_Text011" Text="设置备份" FontWeight="SemiBold" Margin="0,20,0,5"/>
+        <TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Uid="SettingsAboutPage_Text012" Text="导出或导入自定义 API 和本地应用设置。备份文件包含 API Key，请务必妥善保存，谨防 API Key 泄露。" TextWrapping="Wrap" Margin="0,0,0,8"/>
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,4">
+            <Button x:Name="ExportSettingsButton" Click="ExportSettingsButton_Click" Margin="0,0,8,0">
+                <StackPanel Orientation="Horizontal"><FontIcon Glyph="&#xE74E;" FontFamily="Segoe MDL2 Assets" Margin="0,0,8,0"/><TextBlock x:Uid="SettingsAboutPage_Text013" Text="导出设置"/></StackPanel>
+            </Button>
+            <Button x:Name="ImportSettingsButton" Click="ImportSettingsButton_Click">
+                <StackPanel Orientation="Horizontal"><FontIcon Glyph="&#xE8B5;" FontFamily="Segoe MDL2 Assets" Margin="0,0,8,0"/><TextBlock x:Uid="SettingsAboutPage_Text014" Text="导入设置"/></StackPanel>
+            </Button>
+        </StackPanel>
+        <TextBlock Style="{StaticResource RaiCaptionTextStyle}" x:Name="SettingsBackupStatusTextBlock" TextWrapping="Wrap" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,0,0,8"/>
+        </StackPanel></Border>
+        <Border Style="{StaticResource AboutSectionStyle}"><StackPanel>
+        <TextBlock Style="{StaticResource RaiBodyTextStyle}" x:Uid="SettingsAboutPage_Text015" Text="打包构建: Master Tea" Margin="0,0,0,5"/>
+        <TextBlock Style="{StaticResource RaiBodyTextStyle}" x:Uid="SettingsAboutPage_Text016" Text="RAI Web：Rick 全权构建；CX RAI：老茶最初开发，Rick 中后期维护" TextWrapping="Wrap" Margin="0,0,0,15"/>
+        <TextBlock Style="{StaticResource RaiBodyTextStyle}" x:Uid="SettingsAboutPage_Text017" Text="GitHub 仓库" FontWeight="SemiBold" Margin="0,0,0,5"/>
+        <HyperlinkButton Content="Rick-953/RAI" NavigateUri="https://github.com/Rick-953/RAI" Margin="0,0,0,3"/>
+        <TextBlock Style="{StaticResource RaiBodyTextStyle}" x:Uid="SettingsAboutPage_Text018" Text="联系我们" FontWeight="SemiBold" Margin="0,15,0,5"/>
+        <TextBlock Style="{StaticResource RaiBodyTextStyle}" TextWrapping="Wrap" Margin="0,0,0,5"><Run x:Uid="SettingsAboutPage_Text019" Text="AI功能，点数会员，新功能提议，合作共创，请联系："/><Hyperlink NavigateUri="mailto:rick080402+raisupport@gmail.com">rick080402+raisupport@gmail.com</Hyperlink></TextBlock>
+        <TextBlock Style="{StaticResource RaiBodyTextStyle}" TextWrapping="Wrap"><Run x:Uid="SettingsAboutPage_Text020" Text="CX RAI软件BUG，功能缺失，建议意见，请联系："/><Hyperlink NavigateUri="mailto:Master.Tea+raisupport@outlook.com">Master.Tea+raisupport@outlook.com</Hyperlink><Run x:Uid="SettingsAboutPage_Text021" Text="或"/><Hyperlink NavigateUri="mailto:rick080402+raisupport@gmail.com">rick080402+raisupport@gmail.com</Hyperlink></TextBlock>
+        </StackPanel></Border>
+        <Button x:Name="ThirdPartyToggle" Click="ThirdPartyToggle_Click" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Padding="12,8" MinHeight="36" AutomationProperties.Name="开源软件与许可">
+            <Grid>
+                <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                <TextBlock x:Name="ThirdPartyTitle" Text="开源软件与许可" TextWrapping="Wrap" VerticalAlignment="Center"/>
+                <FontIcon x:Name="ThirdPartyChevron" Grid.Column="1" Glyph="&#xE70D;" FontFamily="Segoe MDL2 Assets" FontSize="12" Margin="12,0,0,0" VerticalAlignment="Center"/>
+            </Grid>
+        </Button>
+        <StackPanel x:Name="ThirdPartyPanel" Visibility="Collapsed" Margin="0,8,0,0">
+            <TextBlock x:Name="ThirdPartyDescription" Style="{StaticResource RaiCaptionTextStyle}" TextWrapping="Wrap" Foreground="{ThemeResource RaiSecondaryTextBrush}"/>
+            <TextBox x:Name="ThirdPartySearch" Margin="0,8,0,4" PlaceholderText="搜索项目或许可证" TextChanged="ThirdPartySearch_TextChanged"/>
+            <TextBlock x:Name="ThirdPartyStatus" Style="{StaticResource RaiCaptionTextStyle}" Margin="0,4,0,6" TextWrapping="Wrap" Foreground="{ThemeResource RaiSecondaryTextBrush}"/>
+            <ListView x:Name="ThirdPartyList" MaxHeight="320" SelectionMode="None" IsItemClickEnabled="True" ItemClick="ThirdPartyList_ItemClick" ScrollViewer.VerticalScrollBarVisibility="Auto">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Padding="0,7,0,7">
+                            <TextBlock Text="{Binding Title}" FontSize="14" TextWrapping="Wrap"/>
+                            <TextBlock Text="{Binding Description}" FontSize="12" TextWrapping="Wrap" Foreground="{ThemeResource RaiSecondaryTextBrush}" Margin="0,3,0,0"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+        </StackPanel>
+    </StackPanel></ScrollViewer>
+    </Grid>
+</Page>

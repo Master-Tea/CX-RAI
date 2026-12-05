@@ -1,0 +1,22 @@
+[
+  {"name":"flowchart","code":"flowchart TD\n A[\"开始 Start\"] --> B{Ready?}\n B -->|Yes| C[Done]\n B -->|No| A"},
+  {"name":"sequence","code":"sequenceDiagram\n participant U as User\n participant R as CX RAI\n U->>R: Render diagram\n R-->>U: Ready"},
+  {"name":"class","code":"classDiagram\n class User {\n +String name\n +save()\n }\n User --> Session"},
+  {"name":"state","code":"stateDiagram-v2\n [*] --> Idle\n Idle --> Running: Send\n Running --> Idle: Done"},
+  {"name":"ER","code":"erDiagram\n USER ||--o{ SESSION : owns\n SESSION ||--o{ MESSAGE : contains"},
+  {"name":"gantt","code":"gantt\n title Release\n dateFormat YYYY-MM-DD\n section Client\n Build :2026-10-31, 1d\n Verify :2026-11-01, 1d"},
+  {"name":"pie","code":"pie title Cache\n \"Memory\" : 10\n \"Disk\" : 50"},
+  {"name":"pie-short-fence","code":"pie showData\n title \u7f13\u5b58\u547d\u4e2d\u5360\u6bd4\uff08\u793a\u610f\uff09\n \"\u7f13\u5b58\u547d\u4e2d\" : 95\n \"\u672a\u547d\u4e2d\" : 5","close":"``"},
+  {"name":"pie-eof","code":"pie showData\n title Cache\n \"Hit\" : 95\n \"Miss\" : 5","close":""},
+  {"name":"mindmap","code":"mindmap\n root((CX RAI))\n  Chat\n  Tools\n  Settings"},
+  {"name":"wide-flowchart","code":"flowchart LR\nA[\"Beginning of a very wide workflow\"]-->B[\"Read the supplied information completely\"]-->C[\"Compare the document and diagram details\"]-->D[\"Analyze the possible explanations\"]-->E[\"Verify measurements and assumptions\"]-->F[\"Build a complete and accurate response\"]-->G[\"Review source references and labels\"]-->H[\"Include all output without clipping\"]-->I[\"Finish\"]"},
+  {"name":"tall-flowchart","code":"flowchart TD\nA[Start]-->B[Read]-->C[Analyze]-->D[Check]-->E[Prepare]-->F[Render]-->G[Review]-->H[Publish]-->I[Verify]-->J[Finish]"},
+  {"name":"pie-long-legend","code":"pie showData\n title Cache usage\n \"Cache hit including memory and disk results\" : 95\n \"Cache miss requiring a complete request\" : 5"},
+  {"name":"journey","code":"journey\n title Conversation\n section Client\n Open: 5: User\n Reply: 4: RAI"},
+  {"name":"quadrant","code":"quadrantChart\n title Work\n x-axis Low --> High\n y-axis Low --> High\n Example: [0.3, 0.6]"},
+  {"name":"xychart","code":"xychart-beta\n title \"Latency\"\n x-axis [A, B, C]\n y-axis \"ms\" 0 --> 100\n bar [80, 40, 20]"},
+  {"name":"git","code":"gitGraph\n commit\n branch feature\n checkout feature\n commit\n checkout main\n merge feature"},
+  {"name":"invalid","code":"not-a-valid-diagram","reject":true},
+  {"name":"blocked-config","code":"%%{init: {securityLevel: 'loose'}}%%\nflowchart LR\nA-->B","reject":true},
+  {"name":"blocked-click","code":"flowchart LR\nA-->B\nclick A \"https://example.invalid\"","reject":true}
+]

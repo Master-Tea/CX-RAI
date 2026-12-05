@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="ChatPage_AttachButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>More options</value></data>
+  <data name="ChatPage_ClearAttachmentButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Remove attachment</value></data>
+  <data name="ChatPage_ClearQuotedMessageButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Remove quote</value></data>
+  <data name="ChatPage_ClearSelectedSkillButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Clear all selected skills</value></data>
+  <data name="ChatPage_ClearWorkingDirectoryButton.Text" xml:space="preserve"><value>Remove working folder</value></data>
+  <data name="ChatPage_ClipboardImageSuggestion.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Attach clipboard image</value></data>
+  <data name="ChatPage_InputTextBox.PlaceholderText" xml:space="preserve"><value>Enter a message, type @ for skills, or paste a file or image</value></data>
+  <data name="ChatPage_ModelSelectorFlyout.Text" xml:space="preserve"><value>Model - Smart model</value></data>
+  <data name="ChatPage_OcrAttachmentButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Recognize image text</value></data>
+  <data name="ChatPage_OpenWorkingDirectoryButton.Text" xml:space="preserve"><value>Show in File Explorer</value></data>
+  <data name="ChatPage_ReselectWorkingDirectoryButton.Text" xml:space="preserve"><value>Select working folder again</value></data>
+  <data name="ChatPage_SendButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Send</value></data>
+  <data name="ChatPage_SendButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Send</value></data>
+  <data name="ChatPage_SkillsMenuItem.Text" xml:space="preserve"><value>Skills</value></data>
+  <data name="ChatPage_Text001.Text" xml:space="preserve"><value>Ask anything :D</value></data>
+  <data name="ChatPage_Text002.Text" xml:space="preserve"><value>Enter a message to start a conversation</value></data>
+  <data name="ChatPage_Text003.Text" xml:space="preserve"><value>Loading...</value></data>
+  <data name="ChatPage_Text005.Text" xml:space="preserve"><value>Add attachment</value></data>
+  <data name="ChatPage_Text006.Text" xml:space="preserve"><value>Clipboard image</value></data>
+  <data name="ChatPage_Text009.Text" xml:space="preserve"><value>Agent workspace</value></data>
+  <data name="ChatPage_Text020.Text" xml:space="preserve"><value>Selected skills (used until removed)</value></data>
+  <data name="ChatPage_Text027.Text" xml:space="preserve"><value>Smart model</value></data>
+  <data name="ChatPage_Text028.Text" xml:space="preserve"><value>Fast</value></data>
+  <data name="ChatPage_Text029.Text" xml:space="preserve"><value>Thinking</value></data>
+  <data name="ChatPage_Text030.Text" xml:space="preserve"><value>Deep research - Multiple models</value></data>
+  <data name="ChatPage_Text034.Text" xml:space="preserve"><value>Select messages to copy</value></data>
+  <data name="ChatPage_Text035.Content" xml:space="preserve"><value>Back to conversation</value></data>
+  <data name="ChatPage_Text036.Text" xml:space="preserve"><value>Current message snapshot: hold or drag to select text precisely, including across messages and tables.</value></data>
+  <data name="ChatPage_ToolPermissionAllowButton.Content" xml:space="preserve"><value>Allow once</value></data>
+  <data name="ChatPage_ToolPermissionAlwaysButton.Content" xml:space="preserve"><value>Always allow</value></data>
+  <data name="ChatPage_ToolPermissionAlwaysButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Do not ask again for this type of operation in the current conversation</value></data>
+  <data name="ChatPage_ToolPermissionDenyButton.Content" xml:space="preserve"><value>Deny</value></data>
+  <data name="ChatPage_ToolPermissionFullCommandButton.Content" xml:space="preserve"><value>View full command</value></data>
+  <data name="ChatPage_ToolPermissionFullCommandButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>View the full command or script</value></data>
+  <data name="ChatPage_ToolPermissionIgnoreButton.Content" xml:space="preserve"><value>Ignore</value></data>
+  <data name="ChatPage_ToolPermissionTitle.Text" xml:space="preserve"><value>AI requests a sensitive operation</value></data>
+  <data name="ChatPage_UploadFileMenuItem.Text" xml:space="preserve"><value>Upload file</value></data>
+  <data name="ChatPage_UploadImageMenuItem.Text" xml:space="preserve"><value>Upload image</value></data>
+  <data name="ChatPage_VoiceInputButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Voice input</value></data>
+  <data name="ChatPage_VoiceInputButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Voice input</value></data>
+  <data name="CrfFileDisplayName" xml:space="preserve"><value>CX RAI conversation file</value></data>
+  <data name="ExplanationPage_StatusTextBlock.Text" xml:space="preserve"><value>Loading explanation...</value></data>
+  <data name="ExplanationPage_Text001.Text" xml:space="preserve"><value>Back to conversation</value></data>
+  <data name="ExplanationPage_TitleTextBlock.Text" xml:space="preserve"><value>Explain</value></data>
+  <data name="FileLibraryPage_Files.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Account files</value></data>
+  <data name="FileLibraryPage_More.Content" xml:space="preserve"><value>Load more</value></data>
+  <data name="FileLibraryPage_RefreshButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Refresh</value></data>
+  <data name="FileLibraryPage_RefreshButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Refresh</value></data>
+  <data name="FileLibraryPage_Search.PlaceholderText" xml:space="preserve"><value>Search filenames</value></data>
+  <data name="FileLibraryPage_Search.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Search filenames</value></data>
+  <data name="FileLibraryPage_Text001.Text" xml:space="preserve"><value>File</value></data>
+  <data name="FileLibraryPage_Text002.Text" xml:space="preserve"><value>Your account's file library, synced with RAI Web</value></data>
+  <data name="FileLibraryPage_UploadButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Upload file</value></data>
+  <data name="FileLibraryPage_UploadButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Upload file</value></data>
+  <data name="LoginPage_CancelTwoFactorButton.Content" xml:space="preserve"><value>Cancel</value></data>
+  <data name="LoginPage_EmailTextBox.PlaceholderText" xml:space="preserve"><value>Enter your email address</value></data>
+  <data name="LoginPage_LoginButton.Content" xml:space="preserve"><value>Sign in</value></data>
+  <data name="LoginPage_PasswordBox.PlaceholderText" xml:space="preserve"><value>Enter your password</value></data>
+  <data name="LoginPage_RememberPasswordCheckBox.Content" xml:space="preserve"><value>Remember password securely</value></data>
+  <data name="LoginPage_Text001.Text" xml:space="preserve"><value>Server URL</value></data>
+  <data name="LoginPage_Text002.Text" xml:space="preserve"><value>Email</value></data>
+  <data name="LoginPage_Text004.Text" xml:space="preserve"><value>Password</value></data>
+  <data name="LoginPage_Text007.Text" xml:space="preserve"><value>Two-factor authentication</value></data>
+  <data name="LoginPage_Text008.Text" xml:space="preserve"><value>Enter an authenticator code or recovery code</value></data>
+  <data name="LoginPage_Text013.Content" xml:space="preserve"><value>Create account</value></data>
+  <data name="LoginPage_Text014.Content" xml:space="preserve"><value>Sign in with QR code</value></data>
+  <data name="LoginPage_Text015.Text" xml:space="preserve"><value>Q: Why do I need to sign in to RAI when using my own API key?</value></data>
+  <data name="LoginPage_Text016.Text" xml:space="preserve"><value>A: RAI accounts sync user information, record app usage and support continued development of RAI.</value></data>
+  <data name="LoginPage_Text017.Text" xml:space="preserve"><value>Your API key connects to the third-party AI service you choose. RAI does not manage or use the key on your behalf.</value></data>
+  <data name="LoginPage_Text018.Text" xml:space="preserve"><value>CX RAI does not upload your API key to RAI. Keys are stored locally in Windows Credential Locker; related requests follow your configuration.</value></data>
+  <data name="LoginPage_Text019.Text" xml:space="preserve"><value>Custom API keys give advanced users more choice while keeping the app ready to use for everyone else.</value></data>
+  <data name="LoginPage_Text020.Text" xml:space="preserve"><value>Check for updates</value></data>
+  <data name="LoginPage_TwoFactorCodeTextBox.PlaceholderText" xml:space="preserve"><value>6-digit verification code or recovery code</value></data>
+  <data name="LoginPage_VerifyTwoFactorButton.Content" xml:space="preserve"><value>Verify</value></data>
+  <data name="LoginRegisterPage_Text001.Text" xml:space="preserve"><value>Back to sign-in</value></data>
+  <data name="ManualUpdate_Check.Content" xml:space="preserve"><value>Check for updates</value></data>
+  <data name="ManualUpdate_Source.Text" xml:space="preserve"><value>Update source</value></data>
+  <data name="ManualUpdate_Automatic.Content" xml:space="preserve"><value>Automatic (newest)</value></data>
+  <data name="ManualUpdate_Server.Content" xml:space="preserve"><value>RAI server</value></data>
+  <data name="MainPage_FileLibraryButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>File</value></data>
+  <data name="MainPage_FileLibraryButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>File</value></data>
+  <data name="MainPage_FolderSectionHeaderButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Folders</value></data>
+  <data name="MainPage_NewFolderButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>New folder</value></data>
+  <data name="MainPage_NewFolderButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>New folder</value></data>
+  <data name="MainPage_RefreshCurrentChatButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Refresh conversation list and current conversation</value></data>
+  <data name="MainPage_ScanLoginButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Scan to authorize another device to sign in</value></data>
+  <data name="MainPage_ScanLoginButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Scan to authorize another device to sign in</value></data>
+  <data name="MainPage_SearchBox.PlaceholderText" xml:space="preserve"><value>Search conversations</value></data>
+  <data name="MainPage_TemporaryChatButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Temporary chat</value></data>
+  <data name="MainPage_Text002.Text" xml:space="preserve"><value>Ask anything :D</value></data>
+  <data name="MainPage_Text003.Text" xml:space="preserve"><value>Choose a conversation on the left to start chatting</value></data>
+  <data name="MainPage_Text005.Text" xml:space="preserve"><value>New conversation</value></data>
+  <data name="MainPage_Text007.Text" xml:space="preserve"><value>Saved temporary chat</value></data>
+  <data name="MainPage_Text008.Text" xml:space="preserve"><value>Classic temporary chat</value></data>
+  <data name="MainPage_Text009.Text" xml:space="preserve"><value>Temporary chat</value></data>
+  <data name="MainPage_Text011.Text" xml:space="preserve"><value>Folders</value></data>
+  <data name="MainPage_Text013.Text" xml:space="preserve"><value>Pinned conversations</value></data>
+  <data name="MainPage_Text014.Text" xml:space="preserve"><value>Conversation</value></data>
+  <data name="MainPage_Text015.Text" xml:space="preserve"><value>Third-party model conversations</value></data>
+  <data name="MainPage_Text016.Text" xml:space="preserve"><value>Loading...</value></data>
+  <data name="MainPage_UserProfileButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Account settings</value></data>
+  <data name="MainPage_UsernameTextBlock.Text" xml:space="preserve"><value>User</value></data>
+  <data name="SettingsAboutPage_AutomaticUpdatesToggle.Header" xml:space="preserve"><value>Automatic updates</value></data>
+  <data name="SettingsAboutPage_AutomaticUpdatesToggle.OffContent" xml:space="preserve"><value>Close</value></data>
+  <data name="SettingsAboutPage_AutomaticUpdatesToggle.OnContent" xml:space="preserve"><value>On (default)</value></data>
+  <data name="SettingsAboutPage_CheckForUpdatesButton.Content" xml:space="preserve"><value>Check for updates</value></data>
+  <data name="SettingsAboutPage_ExportDiagnosticsButton.Content" xml:space="preserve"><value>Export diagnostic logs</value></data>
+  <data name="SettingsAboutPage_Text001.Text" xml:space="preserve"><value>Back to settings</value></data>
+  <data name="SettingsAboutPage_Text002.Text" xml:space="preserve"><value>About</value></data>
+  <data name="SettingsAboutPage_Text004.Text" xml:space="preserve"><value>Check the RAI update server, GitHub and OneDrive and choose the newest package by version. On desktop, download and verify its signature in the background, then install when the window or tray exits. Installation waits while generation, separate windows or remote services are active. Exit-triggered updates do not reopen the app. Mobile installation requires system confirmation.</value></data>
+  <data name="SettingsAboutPage_Text005.Text" xml:space="preserve"><value>Update source</value></data>
+  <data name="SettingsAboutPage_Text006.Content" xml:space="preserve"><value>Automatic (newest version)</value></data>
+  <data name="SettingsAboutPage_UpdateServer.Content" xml:space="preserve"><value>RAI server</value></data>
+  <data name="SettingsAboutPage_Text008.Text" xml:space="preserve"><value>Diagnostic logs</value></data>
+  <data name="SettingsAboutPage_Text009.Text" xml:space="preserve"><value>Export recent redacted events, request IDs, timings and streaming statistics. No keys, chat content, filenames or account details are included. Logs are saved only where you choose and are never uploaded automatically.</value></data>
+  <data name="SettingsAboutPage_ServerLogs.Text" xml:space="preserve"><value>While signed in, action identifiers, account, millisecond timestamps, conversation and request IDs, IP addresses, system environment, model and skill state, and error metadata are recorded on the server for administrator troubleshooting and retained for 30 days. Passwords, API keys and chat content are excluded.</value></data>
+  <data name="SettingsAboutPage_Text011.Text" xml:space="preserve"><value>Settings backup</value></data>
+  <data name="SettingsAboutPage_Text012.Text" xml:space="preserve"><value>Export or import custom APIs and local app settings. Backups contain API keys. Keep them secure to prevent key exposure.</value></data>
+  <data name="SettingsAboutPage_Text013.Text" xml:space="preserve"><value>Export settings</value></data>
+  <data name="SettingsAboutPage_Text014.Text" xml:space="preserve"><value>Import settings</value></data>
+  <data name="SettingsAboutPage_Text015.Text" xml:space="preserve"><value>Package build: Master Tea</value></data>
+  <data name="SettingsAboutPage_Text016.Text" xml:space="preserve"><value>RAI Web: built entirely by Rick. CX RAI: originally developed by MasterTea, later maintained by Rick.</value></data>
+  <data name="SettingsAboutPage_Text017.Text" xml:space="preserve"><value>GitHub repository</value></data>
+  <data name="SettingsAboutPage_Text018.Text" xml:space="preserve"><value>Contact us</value></data>
+  <data name="SettingsAboutPage_Text019.Text" xml:space="preserve"><value>For AI features, points, membership, feature ideas or collaboration, contact:</value></data>
+  <data name="SettingsAboutPage_Text020.Text" xml:space="preserve"><value>For CX RAI bugs, missing features or suggestions, contact:</value></data>
+  <data name="SettingsAboutPage_Text021.Text" xml:space="preserve"><value>or</value></data>
+  <data name="SettingsAccountPage_AutoLoginCheckBox.Content" xml:space="preserve"><value>Sign in automatically on the next launch using saved credentials</value></data>
+  <data name="SettingsAccountPage_CancelUsernameButton.Content" xml:space="preserve"><value>Cancel</value></data>
+  <data name="SettingsAccountPage_ChangeAvatarButton.Content" xml:space="preserve"><value>Change avatar</value></data>
+  <data name="SettingsAccountPage_CheckinButton.Content" xml:space="preserve"><value>Daily check-in +20</value></data>
+  <data name="SettingsAccountPage_DevicesButton.Content" xml:space="preserve"><value>Signed-in devices</value></data>
+  <data name="SettingsAccountPage_EditUsernameButton.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Change username</value></data>
+  <data name="SettingsAccountPage_LogoutButton.Content" xml:space="preserve"><value>Sign out</value></data>
+  <data name="SettingsAccountPage_MembershipStatusTextBlock.Text" xml:space="preserve"><value>Syncing membership...</value></data>
+  <data name="SettingsAccountPage_RedeemMaxButton.Content" xml:space="preserve"><value>Redeem for 6,000 points</value></data>
+  <data name="SettingsAccountPage_RedeemProButton.Content" xml:space="preserve"><value>Redeem for 560 points</value></data>
+  <data name="SettingsAccountPage_SaveUsernameButton.Content" xml:space="preserve"><value>Save</value></data>
+  <data name="SettingsAccountPage_Text001.Text" xml:space="preserve"><value>Back to settings</value></data>
+  <data name="SettingsAccountPage_Text002.Text" xml:space="preserve"><value>Account</value></data>
+  <data name="SettingsAccountPage_Text009.Text" xml:space="preserve"><value>The avatar is cropped to a centered square</value></data>
+  <data name="SettingsAccountPage_Text011.Text" xml:space="preserve"><value>Membership and points</value></data>
+  <data name="SettingsAccountPage_Text013.Text" xml:space="preserve"><value>Current points</value></data>
+  <data name="SettingsAccountPage_Text014.Text" xml:space="preserve"><value>Rolling 24-hour conversation quota</value></data>
+  <data name="SettingsAccountPage_Text015.Text" xml:space="preserve"><value>Model                Free / Pro / MAX
+GPT 6.2 Astra           3 / 50 / 80
+GPT 6.2 Sol          50 / 100 / 200</value></data>
+  <data name="SettingsAccountPage_Text016.Text" xml:space="preserve"><value>One use is counted only after a user question receives a completed AI answer. Failures, cancellations, provider retries and internal tool calls are not charged again. Each model has a rolling 24-hour quota shared by Web and CX RAI on the same account. At the limit, wait for quota to recover; points are not deducted automatically. DeepSeek V4.1 Flash has no limit in this table. Each GPT model used in research counts at most once per question-and-answer round.</value></data>
+  <data name="SettingsAccountPage_Text017.Text" xml:space="preserve"><value>Redeem points for membership</value></data>
+  <data name="SettingsAccountPage_Text018.Text" xml:space="preserve"><value>560 points / 30 days</value></data>
+  <data name="SettingsAccountPage_Text019.Text" xml:space="preserve"><value>Redeem after about 28 days of check-ins</value></data>
+  <data name="SettingsAccountPage_Text021.Text" xml:space="preserve"><value>6,000 points / 30 days</value></data>
+  <data name="SettingsAccountPage_Text022.Text" xml:space="preserve"><value>For heavy use</value></data>
+  <data name="SettingsAccountPage_Text024.Text" xml:space="preserve"><value>Safe</value></data>
+  <data name="SettingsAccountPage_Text026.Text" xml:space="preserve"><value>Identify this device and sync its name, system version and browser engine.</value></data>
+  <data name="SettingsAccountPage_Text027.Text" xml:space="preserve"><value>Automatic sign-in</value></data>
+  <data name="SettingsAccountPage_UsernameEditorTextBox.PlaceholderText" xml:space="preserve"><value>Enter username</value></data>
+  <data name="SettingsAccountPage_UsernameTextBlock.Text" xml:space="preserve"><value>Not signed in</value></data>
+  <data name="SettingsCustomApiPage_ApiKeyPasswordBox.PlaceholderText" xml:space="preserve"><value>Enter API key</value></data>
+  <data name="SettingsCustomApiPage_DisplayNameTextBox.PlaceholderText" xml:space="preserve"><value>For example: UWP RAI GPT</value></data>
+  <data name="SettingsCustomApiPage_EditorTitleTextBlock.Text" xml:space="preserve"><value>Add API</value></data>
+  <data name="SettingsCustomApiPage_ImportCrfButton.Content" xml:space="preserve"><value>Import CRF file</value></data>
+  <data name="SettingsCustomApiPage_ModelNameTextBox.PlaceholderText" xml:space="preserve"><value>For example: gpt-5.5</value></data>
+  <data name="SettingsCustomApiPage_RemoveButton.Content" xml:space="preserve"><value>Delete</value></data>
+  <data name="SettingsCustomApiPage_SaveButton.Content" xml:space="preserve"><value>Save API</value></data>
+  <data name="SettingsCustomApiPage_SaveLocalConversationsToggleSwitch.Header" xml:space="preserve"><value>Save conversations locally</value></data>
+  <data name="SettingsCustomApiPage_SaveLocalConversationsToggleSwitch.OffContent" xml:space="preserve"><value>Off</value></data>
+  <data name="SettingsCustomApiPage_SaveLocalConversationsToggleSwitch.OnContent" xml:space="preserve"><value>On</value></data>
+  <data name="SettingsCustomApiPage_Text001.Text" xml:space="preserve"><value>Back to settings</value></data>
+  <data name="SettingsCustomApiPage_Text002.Text" xml:space="preserve"><value>Custom APIs</value></data>
+  <data name="SettingsCustomApiPage_Text003.Text" xml:space="preserve"><value>Use an OpenAI-compatible Chat Completions API. The display name is only used in the app; the API model ID must match your provider's documentation. API keys are stored in Windows Credential Locker.</value></data>
+  <data name="SettingsCustomApiPage_Text004.Text" xml:space="preserve"><value>Import CRF conversation</value></data>
+  <data name="SettingsCustomApiPage_Text005.Text" xml:space="preserve"><value>Import a CX RAI CRF file. The conversation type is detected automatically, restoring user messages and AI replies.</value></data>
+  <data name="SettingsCustomApiPage_Text008.Text" xml:space="preserve"><value>Imported APIs</value></data>
+  <data name="SettingsCustomApiPage_Text009.Content" xml:space="preserve"><value>Add API</value></data>
+  <data name="SettingsCustomApiPage_Text011.Text" xml:space="preserve"><value>Display name</value></data>
+  <data name="SettingsCustomApiPage_Text013.Text" xml:space="preserve"><value>API model ID</value></data>
+  <data name="SettingsCustomApiPage_Text018.Text" xml:space="preserve"><value>Trusted provider:</value></data>
+  <data name="SettingsCustomApiPage_Text019.Text" xml:space="preserve"><value>Need a reliable API provider?</value></data>
+  <data name="SettingsCustomApiPage_Text020.Content" xml:space="preserve"><value>Get a key from Fast</value></data>
+  <data name="SettingsCustomApiPage_Text021.Text" xml:space="preserve"><value>Q: Why do I need to sign in to RAI when using my own API key?</value></data>
+  <data name="SettingsCustomApiPage_Text022.Text" xml:space="preserve"><value>A: CX RAI accounts sync user information, record app usage and support continued development of RAI.</value></data>
+  <data name="SettingsCustomApiPage_Text023.Text" xml:space="preserve"><value>Your API key connects to the AI service you choose. RAI does not manage or use the key on your behalf.</value></data>
+  <data name="SettingsCustomApiPage_Text024.Text" xml:space="preserve"><value>CX RAI does not upload your API key to RAI. Keys are stored locally in Windows Credential Locker; related requests follow your configuration.</value></data>
+  <data name="SettingsCustomApiPage_Text025.Text" xml:space="preserve"><value>Custom API keys give advanced users more choice while keeping the app ready to use for everyone else.</value></data>
+  <data name="SettingsDesktopPage_AutoStartDescriptionTextBlock.Text" xml:space="preserve"><value>Run CX RAI in the background at Windows sign-in and keep its tray icon available. Click the icon to open the window. No window opens automatically; administrator approval is requested only when needed.</value></data>
+  <data name="SettingsDesktopPage_AutoStartToggleSwitch.Header" xml:space="preserve"><value>Run at startup</value></data>
+  <data name="SettingsDesktopPage_HelperAdminModeToggleSwitch.Header" xml:space="preserve"><value>Always run Helper as administrator</value></data>
+  <data name="SettingsDesktopPage_MainWindowCloseBehaviorComboBox.Header" xml:space="preserve"><value>When the main window closes</value></data>
+  <data name="SettingsDesktopPage_PetAlwaysOnTopToggleSwitch.Header" xml:space="preserve"><value>Always on top</value></data>
+  <data name="SettingsDesktopPage_PetAnimEnabledToggleSwitch.Header" xml:space="preserve"><value>Animation</value></data>
+  <data name="SettingsDesktopPage_PetEnabledToggleSwitch.Header" xml:space="preserve"><value>Enable desktop pet</value></data>
+  <data name="SettingsDesktopPage_SelectionExplainToggleSwitch.Header" xml:space="preserve"><value>Selection explanation</value></data>
+  <data name="SettingsDesktopPage_SelectionTranslateToggleSwitch.Header" xml:space="preserve"><value>Selection translation</value></data>
+  <data name="SettingsDesktopPage_Text001.Text" xml:space="preserve"><value>Back to settings</value></data>
+  <data name="SettingsDesktopPage_Text002.Text" xml:space="preserve"><value>Desktop app</value></data>
+  <data name="SettingsDesktopPage_Text003.Text" xml:space="preserve"><value>Behavior and appearance options for Windows desktop only.</value></data>
+  <data name="SettingsDesktopPage_Text005.Content" xml:space="preserve"><value>Keep selection tools, translation and the system tray (default)</value></data>
+  <data name="SettingsDesktopPage_Text006.Content" xml:space="preserve"><value>Exit app and Helper</value></data>
+  <data name="SettingsDesktopPage_Text007.Text" xml:space="preserve"><value>Resident mode keeps background services running. Click the tray icon to reopen the main window. Exit in the tray always closes the app and Helper.</value></data>
+  <data name="SettingsDesktopPage_Text011.Text" xml:space="preserve"><value>Run Helper as administrator. Commands requiring elevation run without separate prompts. Enabling requests Windows approval once; startup uses elevated privileges and may request approval once at sign-in.</value></data>
+  <data name="SettingsDesktopPage_Text012.Text" xml:space="preserve"><value>System-wide selection tools</value></data>
+  <data name="SettingsDesktopPage_Text013.Text" xml:space="preserve"><value>Select text in any app to show a floating toolbar for explanation or translation. Keep CX RAI running in the background.</value></data>
+  <data name="SettingsDesktopPage_Text015.Text" xml:space="preserve"><value>Show Explain in the selection toolbar to explain selected text.</value></data>
+  <data name="SettingsDesktopPage_Text017.Text" xml:space="preserve"><value>Show Translate in the selection toolbar. Translate selected text into Simplified Chinese, or into English if the source is already Chinese.</value></data>
+  <data name="SettingsDesktopPage_Text018.Text" xml:space="preserve"><value>Desktop pet</value></data>
+  <data name="SettingsDesktopPage_Text019.Text" xml:space="preserve"><value>Click to greet your pet, drag to move, or right-click to hide.</value></data>
+  <data name="SettingsDesktopPage_PetAppearance.Header" xml:space="preserve"><value>Pet appearance</value></data>
+  <data name="SettingsDesktopPage_PetField.Text" xml:space="preserve"><value>Field Photographer</value></data>
+  <data name="SettingsDesktopPage_PetDumpling.Text" xml:space="preserve"><value>Dumpling Tea</value></data>
+  <data name="SettingsDesktopPage_PetPixel.Text" xml:space="preserve"><value>Classic Pixel Tea</value></data>
+  <data name="SettingsDesktopPage_PetSummer.Text" xml:space="preserve"><value>Summer Tea</value></data>
+  <data name="SettingsDesktopPage_PetDragon.Text" xml:space="preserve"><value>Greeck</value></data>
+  <data name="SettingsDesktopPage_PetOnly.Content" xml:space="preserve"><value>Play with my pet (keep my window)</value></data>
+  <data name="SettingsDesktopPage_Text021.Text" xml:space="preserve"><value>Turning this off hides the pet completely. Turning it on makes the pet visible immediately.</value></data>
+  <data name="SettingsDesktopPage_Text022.Text" xml:space="preserve"><value>Pet size</value></data>
+  <data name="SettingsDesktopPage_Text023.Content" xml:space="preserve"><value>Small</value></data>
+  <data name="SettingsDesktopPage_Text024.Content" xml:space="preserve"><value>Medium</value></data>
+  <data name="SettingsDesktopPage_Text025.Content" xml:space="preserve"><value>Large</value></data>
+  <data name="SettingsDesktopPage_Text027.Text" xml:space="preserve"><value>Keep the pet above other windows.</value></data>
+  <data name="SettingsDesktopPage_Text029.Text" xml:space="preserve"><value>Respects Windows animation settings. With motion off, your pet holds the pose for the current activity.</value></data>
+  <data name="SettingsDesktopPage_Text030.Text" xml:space="preserve"><value>When the pet is clicked</value></data>
+  <data name="SettingsDesktopPage_Text031.Content" xml:space="preserve"><value>Show main window</value></data>
+  <data name="SettingsDesktopPage_Text032.Content" xml:space="preserve"><value>New conversation</value></data>
+  <data name="SettingsDesktopPage_Text033.Content" xml:space="preserve"><value>New saved temporary chat</value></data>
+  <data name="SettingsDesktopPage_Text034.Content" xml:space="preserve"><value>New temporary chat</value></data>
+  <data name="SettingsDesktopPage_Text035.Content" xml:space="preserve"><value>New chat in a separate window</value></data>
+  <data name="SettingsDesktopPage_Text036.Text" xml:space="preserve"><value>Chatter frequency</value></data>
+  <data name="SettingsDesktopPage_Text037.Content" xml:space="preserve"><value>Off</value></data>
+  <data name="SettingsDesktopPage_Text038.Content" xml:space="preserve"><value>Local (every 3-5 minutes)</value></data>
+  <data name="SettingsDesktopPage_Text039.Content" xml:space="preserve"><value>AI (every 15–30 minutes)</value></data>
+  <data name="SettingsDesktopPage_Text040.Content" xml:space="preserve"><value>AI + Local</value></data>
+  <data name="SettingsDesktopPage_Text041.Text" xml:space="preserve"><value>The pet occasionally says something while idle. AI chatter is rate-limited by the server and skipped silently when the network is unavailable.</value></data>
+  <data name="SettingsDesktopPage_Text042.Text" xml:space="preserve"><value>Bubble style</value></data>
+  <data name="SettingsDesktopPage_Text043.Content" xml:space="preserve"><value>Rounded</value></data>
+  <data name="SettingsDesktopPage_Text044.Content" xml:space="preserve"><value>Square</value></data>
+  <data name="SettingsDesktopPage_Text045.Text" xml:space="preserve"><value>Rounded bubbles on Windows 11; square bubbles on Windows 10 by default.</value></data>
+  <data name="SettingsDevicesPage_LogoutAllDevicesButton.Content" xml:space="preserve"><value>Sign out all devices</value></data>
+  <data name="SettingsDevicesPage_NoActiveDevicesTextBlock.Text" xml:space="preserve"><value>Loading signed-in devices...</value></data>
+  <data name="SettingsDevicesPage_NoHistoryDevicesTextBlock.Text" xml:space="preserve"><value>No previous sign-in sessions.</value></data>
+  <data name="SettingsDevicesPage_RefreshButton.Content" xml:space="preserve"><value>Refresh signed-in devices</value></data>
+  <data name="SettingsDevicesPage_Text001.Text" xml:space="preserve"><value>Back to account</value></data>
+  <data name="SettingsDevicesPage_Text002.Text" xml:space="preserve"><value>Signed-in devices</value></data>
+  <data name="SettingsDevicesPage_Text003.Text" xml:space="preserve"><value>Device details identify sign-in sessions. Cloud sessions are audited by the server.</value></data>
+  <data name="SettingsDevicesPage_Text004.Text" xml:space="preserve"><value>This PC</value></data>
+  <data name="SettingsDevicesPage_Text007.Text" xml:space="preserve"><value>Active sessions</value></data>
+  <data name="SettingsDevicesPage_Text009.Text" xml:space="preserve"><value>Conversation history</value></data>
+  <data name="SettingsGeneralPage_CompatibilityModeDescriptionTextBlock.Text" xml:space="preserve"><value>Use the compatible two-factor input interface and display Markdown strikethrough as plain text.</value></data>
+  <data name="SettingsGeneralPage_CompatibilityModeToggleSwitch.Header" xml:space="preserve"><value>14393 compatibility mode</value></data>
+  <data name="SettingsGeneralPage_CrfAutoImportToggleSwitch.Header" xml:space="preserve"><value>Import CRF files automatically</value></data>
+  <data name="SettingsGeneralPage_CxRemoteAuthorizationStatus.Text" xml:space="preserve"><value>Remote execution disabled</value></data>
+  <data name="SettingsGeneralPage_CxRemoteControlStatus.Text" xml:space="preserve"><value>Disabled</value></data>
+  <data name="SettingsGeneralPage_CxRemoteControlToggle.Header" xml:space="preserve"><value>Allow remote execution approved by Web on the same account</value></data>
+  <data name="SettingsGeneralPage_DialogFolderNamingRadioButton.Content" xml:space="preserve"><value>Rename in a dialog (best for long folder names)</value></data>
+  <data name="SettingsGeneralPage_EnterToSendCheckBox.Content" xml:space="preserve"><value>Press Enter to send</value></data>
+  <data name="SettingsGeneralPage_FullChatHistoryLimitItem.Content" xml:space="preserve"><value>Full history</value></data>
+  <data name="SettingsGeneralPage_InlineFolderNamingRadioButton.Content" xml:space="preserve"><value>Rename inline (best for short folder names)</value></data>
+  <data name="SettingsGeneralPage_Text001.Text" xml:space="preserve"><value>Back to settings</value></data>
+  <data name="SettingsGeneralPage_Text002.Text" xml:space="preserve"><value>General</value></data>
+  <data name="SettingsGeneralPage_Text003.Text" xml:space="preserve"><value>Adjust the sidebar, chat and default model.</value></data>
+  <data name="SettingsGeneralPage_Text004.Text" xml:space="preserve"><value>Open on startup</value></data>
+  <data name="SettingsGeneralPage_Text005.Text" xml:space="preserve"><value>Choose what appears after CX RAI restores your sign-in. A new conversation is created only when you send the first message.</value></data>
+  <data name="SettingsGeneralPage_Text006.Content" xml:space="preserve"><value>New conversation</value></data>
+  <data name="SettingsGeneralPage_Text007.Content" xml:space="preserve"><value>Last conversation</value></data>
+  <data name="SettingsGeneralPage_Text008.Content" xml:space="preserve"><value>CX RAI home</value></data>
+  <data name="SettingsGeneralPage_Text010.Text" xml:space="preserve"><value>Opening a .crf file in File Explorer imports it directly as a local third-party model conversation.</value></data>
+  <data name="SettingsGeneralPage_Text011.Text" xml:space="preserve"><value>Default model</value></data>
+  <data name="SettingsGeneralPage_Text012.Text" xml:space="preserve"><value>Newly opened conversations use this model by default. You can still switch models beside the message box.</value></data>
+  <data name="SettingsGeneralPage_Text013.Content" xml:space="preserve"><value>Smart model</value></data>
+  <data name="SettingsGeneralPage_Text014.Content" xml:space="preserve"><value>Fast</value></data>
+  <data name="SettingsGeneralPage_Text015.Content" xml:space="preserve"><value>Thinking</value></data>
+  <data name="SettingsGeneralPage_Text016.Content" xml:space="preserve"><value>Research</value></data>
+  <data name="SettingsGeneralPage_Text017.Text" xml:space="preserve"><value>GPT compression threshold: 258,000; hard context limit: 272,000. DeepSeek: 400,000 / 1,000,000. Luna: 258,000 / 272,000. Server compression preserves original history. A compression threshold is not a hard context limit.</value></data>
+  <data name="SettingsGeneralPage_Text018.Text" xml:space="preserve"><value>Reasoning effort</value></data>
+  <data name="SettingsGeneralPage_Text019.Text" xml:space="preserve"><value>New users start with Smart Model and low reasoning. Your last model and reasoning level are remembered. Turning thinking on selects Adaptive. GPT 6.2 Sol cannot disable thinking; returned reasoning is shown. Smart Model routing is configured by the server.</value></data>
+  <data name="SettingsGeneralPage_Text020.Text" xml:space="preserve"><value>Adaptive</value></data>
+  <data name="SettingsGeneralPage_Text021.Text" xml:space="preserve"><value>Low</value></data>
+  <data name="SettingsGeneralPage_Text022.Text" xml:space="preserve"><value>Medium</value></data>
+  <data name="SettingsGeneralPage_Text023.Text" xml:space="preserve"><value>High</value></data>
+  <data name="SettingsGeneralPage_Text024.Text" xml:space="preserve"><value>Chat appearance and input</value></data>
+  <data name="SettingsGeneralPage_Text025.Text" xml:space="preserve"><value>Message text size</value></data>
+  <data name="SettingsGeneralPage_Text026.Content" xml:space="preserve"><value>Small</value></data>
+  <data name="SettingsGeneralPage_Text027.Content" xml:space="preserve"><value>Standard</value></data>
+  <data name="SettingsGeneralPage_Text028.Content" xml:space="preserve"><value>Large</value></data>
+  <data name="SettingsGeneralPage_Text029.Content" xml:space="preserve"><value>Extra large</value></data>
+  <data name="SettingsGeneralPage_Text031.Text" xml:space="preserve"><value>Shift+Enter and Ctrl+Enter always insert a new line. When disabled, Enter also inserts a new line.</value></data>
+  <data name="SettingsGeneralPage_Text032.Text" xml:space="preserve"><value>History message limit</value></data>
+  <data name="SettingsGeneralPage_Text033.Text" xml:space="preserve"><value>Choose how many recent messages appear when opening a conversation and how much context is sent to the model. Full history remains saved locally and on the server.</value></data>
+  <data name="SettingsGeneralPage_Text034.Content" xml:space="preserve"><value>30 messages</value></data>
+  <data name="SettingsGeneralPage_Text035.Content" xml:space="preserve"><value>60 messages</value></data>
+  <data name="SettingsGeneralPage_Text036.Content" xml:space="preserve"><value>100 messages</value></data>
+  <data name="SettingsGeneralPage_Text037.Content" xml:space="preserve"><value>200 messages</value></data>
+  <data name="SettingsGeneralPage_Text041.Text" xml:space="preserve"><value>Sidebar text size</value></data>
+  <data name="SettingsGeneralPage_Text042.Text" xml:space="preserve"><value>Adjust the text size of conversations, folders and actions in the sidebar menu.</value></data>
+  <data name="SettingsGeneralPage_Text043.Content" xml:space="preserve"><value>Small</value></data>
+  <data name="SettingsGeneralPage_Text044.Content" xml:space="preserve"><value>Medium</value></data>
+  <data name="SettingsGeneralPage_Text045.Content" xml:space="preserve"><value>Large</value></data>
+  <data name="SettingsGeneralPage_Text046.Text" xml:space="preserve"><value>Unified sidebar scrolling</value></data>
+  <data name="SettingsGeneralPage_Text047.Text" xml:space="preserve"><value>Folders, pinned conversations and other conversations share one scroll area. Click a section heading to expand or collapse it.</value></data>
+  <data name="SettingsGeneralPage_Text048.Text" xml:space="preserve"><value>Conversations section</value></data>
+  <data name="SettingsGeneralPage_Text049.Text" xml:space="preserve"><value>Choose whether the conversation section starts expanded or collapsed.</value></data>
+  <data name="SettingsGeneralPage_Text050.Content" xml:space="preserve"><value>Expand</value></data>
+  <data name="SettingsGeneralPage_Text051.Content" xml:space="preserve"><value>Collapse section</value></data>
+  <data name="SettingsGeneralPage_Text052.Text" xml:space="preserve"><value>Pinned section</value></data>
+  <data name="SettingsGeneralPage_Text053.Text" xml:space="preserve"><value>Choose whether the pinned section starts expanded or collapsed.</value></data>
+  <data name="SettingsGeneralPage_Text054.Content" xml:space="preserve"><value>Expand</value></data>
+  <data name="SettingsGeneralPage_Text055.Content" xml:space="preserve"><value>Collapse section</value></data>
+  <data name="SettingsGeneralPage_Text056.Text" xml:space="preserve"><value>Folder naming style</value></data>
+  <data name="SettingsGeneralPage_Text060.Text" xml:space="preserve"><value>On another device, open RAI Web &gt; More &gt; Connect CX RAI. Enabling explicitly permits one-time or ongoing Web approval for files and full-trust commands without confirming again on the PC. Scripts can access the whole PC; this is not a directory sandbox. Only this PC resolves folders; unavailable or changed targets are rejected. Helper only keeps the connection alive and wakes CX RAI when necessary. Green: online; amber: verifying/running; red: offline or must be enabled again. Disable on this PC, exit Helper or sign out to stop. Web can revoke ongoing approval. Old permissions retain per-operation PC confirmation until explicitly disabled and enabled again. Off by default; not synced across accounts.</value></data>
+  <data name="SettingsMemoryPage_AddMemoryButton.Content" xml:space="preserve"><value>Add memory</value></data>
+  <data name="SettingsMemoryPage_ClearMemoriesButton.Content" xml:space="preserve"><value>Clear memories</value></data>
+  <data name="SettingsMemoryPage_LongMemoryToggleSwitch.Header" xml:space="preserve"><value>Enable long-term memory</value></data>
+  <data name="SettingsMemoryPage_NewMemoryTextBox.PlaceholderText" xml:space="preserve"><value>Add something you want RAI to remember</value></data>
+  <data name="SettingsMemoryPage_NoMemoriesTextBlock.Text" xml:space="preserve"><value>No long-term memories saved yet.</value></data>
+  <data name="SettingsMemoryPage_Text001.Text" xml:space="preserve"><value>Back to settings</value></data>
+  <data name="SettingsMemoryPage_Text002.Text" xml:space="preserve"><value>RAI memory</value></data>
+  <data name="SettingsMemoryPage_Text003.Text" xml:space="preserve"><value>Manage long-term memories saved by RAI. Temporary chats do not read long-term memory.</value></data>
+  <data name="SettingsMemoryPage_Text004.Text" xml:space="preserve"><value>Long-term memory</value></data>
+  <data name="SettingsMemoryPage_Text005.Text" xml:space="preserve"><value>RAI remembers stable personal information and preferences automatically when enabled.</value></data>
+  <data name="SettingsMemoryPage_Text009.Text" xml:space="preserve"><value>When memory is enabled, RAI uses the ten latest conversation titles as rolling short-term memory.</value></data>
+  <data name="SettingsNotificationsPage_HelperErrorNotificationCheckBox.Content" xml:space="preserve"><value>Show Windows notifications for Helper errors</value></data>
+  <data name="SettingsNotificationsPage_ImageDownloadNotificationCheckBox.Content" xml:space="preserve"><value>Show Windows notifications when Image 2 downloads finish</value></data>
+  <data name="SettingsNotificationsPage_ReplyUnreadBadgeCheckBox.Content" xml:space="preserve"><value>Show a red dot in the menu for unread RAI replies</value></data>
+  <data name="SettingsNotificationsPage_ReplyWindowsNotificationCheckBox.Content" xml:space="preserve"><value>Show Windows notifications when replies arrive while the app is running</value></data>
+  <data name="SettingsNotificationsPage_Text001.Text" xml:space="preserve"><value>Back to settings</value></data>
+  <data name="SettingsNotificationsPage_Text002.Text" xml:space="preserve"><value>Notifications</value></data>
+  <data name="SettingsNotificationsPage_Text009.Text" xml:space="preserve"><value>Off by default. When enabled, you receive notifications if Helper cannot start, an operation times out or an error is returned.</value></data>
+  <data name="SettingsNotificationsPage_ToolFileNotificationCheckBox.Content" xml:space="preserve"><value>Show Windows notifications when files are created or updated</value></data>
+  <data name="SettingsNotificationsPage_ToolPermissionNotificationCheckBox.Content" xml:space="preserve"><value>Show Windows notifications when AI requests tool approval</value></data>
+  <data name="SettingsPage_SettingsSearchBox.PlaceholderText" xml:space="preserve"><value>Search settings</value></data>
+  <data name="SettingsPage_SettingsSearchEmptyTextBlock.Text" xml:space="preserve"><value>No matching settings found.</value></data>
+  <data name="SettingsPage_Text001.Text" xml:space="preserve"><value>Settings</value></data>
+  <data name="SettingsPage_Text002.Text" xml:space="preserve"><value>Choose a category to manage RAI.</value></data>
+  <data name="SettingsPage_Text004.Text" xml:space="preserve"><value>General</value></data>
+  <data name="SettingsPage_Text005.Text" xml:space="preserve"><value>Sidebar, chat and default model</value></data>
+  <data name="SettingsPage_Text006.Text" xml:space="preserve"><value>Import custom API</value></data>
+  <data name="SettingsPage_Text007.Text" xml:space="preserve"><value>Model name, API URL and API key</value></data>
+  <data name="SettingsPage_Text008.Text" xml:space="preserve"><value>Account</value></data>
+  <data name="SettingsPage_Text009.Text" xml:space="preserve"><value>Avatar, sign-in and automatic sign-in</value></data>
+  <data name="SettingsPage_Text010.Text" xml:space="preserve"><value>Personalization</value></data>
+  <data name="SettingsPage_Text011.Text" xml:space="preserve"><value>Theme, background and desktop visual effects</value></data>
+  <data name="SettingsPage_Text012.Text" xml:space="preserve"><value>RAI memory</value></data>
+  <data name="SettingsPage_Text013.Text" xml:space="preserve"><value>Long-term memory and preferences</value></data>
+  <data name="SettingsPage_Text014.Text" xml:space="preserve"><value>Skill management</value></data>
+  <data name="SettingsPage_Text015.Text" xml:space="preserve"><value>Install, import and manage skill extensions</value></data>
+  <data name="SettingsPage_Text016.Text" xml:space="preserve"><value>Notifications</value></data>
+  <data name="SettingsPage_Text017.Text" xml:space="preserve"><value>Replies, unread indicators and download notifications</value></data>
+  <data name="SettingsPage_Text018.Text" xml:space="preserve"><value>Desktop app</value></data>
+  <data name="SettingsPage_Text019.Text" xml:space="preserve"><value>Startup, selection tools and desktop pet</value></data>
+  <data name="SettingsPage_Text020.Text" xml:space="preserve"><value>Cache and storage</value></data>
+  <data name="SettingsPage_Text021.Text" xml:space="preserve"><value>Text message and generated image cache</value></data>
+  <data name="SettingsPage_Text022.Text" xml:space="preserve"><value>Developer options</value></data>
+  <data name="SettingsPage_Text023.Text" xml:space="preserve"><value>Request diagnostics, token usage, cache hit rates and server</value></data>
+  <data name="SettingsPage_Text024.Text" xml:space="preserve"><value>About</value></data>
+  <data name="SettingsPage_Text025.Text" xml:space="preserve"><value>Version, system information and project links</value></data>
+  <data name="SettingsPersonalizationPage_AccentDescription.Text" xml:space="preserve"><value>Choose an accent color for buttons and selected items in CX RAI instead of following Windows.</value></data>
+  <data name="SettingsPersonalizationPage_AccentHeading.Text" xml:space="preserve"><value>Accent color</value></data>
+  <data name="SettingsPersonalizationPage_AcrylicTransparencyDescription.Text" xml:space="preserve"><value>Windows 10 version 1809+ desktop only. Enable sidebar transparency above and disable the sidebar image background. Higher values are more transparent.</value></data>
+  <data name="SettingsPersonalizationPage_AcrylicTransparencyHeading.Text" xml:space="preserve"><value>Acrylic transparency</value></data>
+  <data name="SettingsPersonalizationPage_AppThemeModeComboBox.Header" xml:space="preserve"><value>App colors</value></data>
+  <data name="SettingsPersonalizationPage_BackgroundAreasHeading.Text" xml:space="preserve"><value>Show the background image in</value></data>
+  <data name="SettingsPersonalizationPage_BackgroundBlurDescription.Text" xml:space="preserve"><value>0 keeps the original image; higher values increase background blur.</value></data>
+  <data name="SettingsPersonalizationPage_BackgroundBlurHeading.Text" xml:space="preserve"><value>Background image blur</value></data>
+  <data name="SettingsPersonalizationPage_BackgroundDescription.Text" xml:space="preserve"><value>Use one image background across all pages. Settings stay on this device.</value></data>
+  <data name="SettingsPersonalizationPage_BackgroundHeading.Text" xml:space="preserve"><value>App background</value></data>
+  <data name="SettingsPersonalizationPage_BackgroundImageToggleSwitch.Header" xml:space="preserve"><value>Use image background</value></data>
+  <data name="SettingsPersonalizationPage_BrightnessDescription.Text" xml:space="preserve"><value>Adjust image background brightness. 100% shows the original image; lower values make it darker.</value></data>
+  <data name="SettingsPersonalizationPage_BrightnessHeading.Text" xml:space="preserve"><value>Brightness</value></data>
+  <data name="SettingsPersonalizationPage_ChooseBackgroundImageButton.Content" xml:space="preserve"><value>Choose image</value></data>
+  <data name="SettingsPersonalizationPage_ChooseCustomAccentButton.Content" xml:space="preserve"><value>Custom color...</value></data>
+  <data name="SettingsPersonalizationPage_ChooseMobileStatusBarColorButton.Content" xml:space="preserve"><value>Custom status bar color...</value></data>
+  <data name="SettingsPersonalizationPage_DesktopVisualEffectsDescription.Text" xml:space="preserve"><value>Manage Windows 11 Mica and Windows 10 sidebar acrylic effects.</value></data>
+  <data name="SettingsPersonalizationPage_DesktopVisualEffectsHeading.Text" xml:space="preserve"><value>Desktop visual effects</value></data>
+  <data name="SettingsPersonalizationPage_MaterialEffectDescription.Text" xml:space="preserve"><value>Menus and the sidebar follow Windows transparency by default. On overrides that setting. High contrast, older Windows versions and unsupported GPUs still use a clear, opaque fallback.</value></data>
+  <data name="SettingsPersonalizationPage_MaterialEffectModeComboBox.Header" xml:space="preserve"><value>Blur material</value></data>
+  <data name="SettingsPersonalizationPage_MobileStatusBarColorDescription.Text" xml:space="preserve"><value>Windows Phone only. When unset, the status bar follows the app's top bar.</value></data>
+  <data name="SettingsPersonalizationPage_MobileStatusBarColorHeading.Text" xml:space="preserve"><value>Status bar color</value></data>
+  <data name="SettingsPersonalizationPage_MobileStatusBarColorValueText.Text" xml:space="preserve"><value>Follow top bar</value></data>
+  <data name="SettingsPersonalizationPage_RemoveBackgroundImageButton.Content" xml:space="preserve"><value>Remove image</value></data>
+  <data name="SettingsPersonalizationPage_ResetAccentButton.Content" xml:space="preserve"><value>Use system accent</value></data>
+  <data name="SettingsPersonalizationPage_ResetMobileStatusBarColorButton.Content" xml:space="preserve"><value>Follow top bar</value></data>
+  <data name="SettingsPersonalizationPage_ShowBackgroundInSidebarCheckBox.Content" xml:space="preserve"><value>Sidebar</value></data>
+  <data name="SettingsPersonalizationPage_ShowBackgroundInTitleBarCheckBox.Content" xml:space="preserve"><value>Title bar</value></data>
+  <data name="SettingsPersonalizationPage_SidebarAcrylicDescriptionText.Text" xml:space="preserve"><value>Use Windows 10 acrylic transparency in the sidebar.</value></data>
+  <data name="SettingsPersonalizationPage_SidebarAcrylicToggleSwitch.Header" xml:space="preserve"><value>Sidebar transparency</value></data>
+  <data name="SettingsPersonalizationPage_Text001.Text" xml:space="preserve"><value>Back to settings</value></data>
+  <data name="SettingsPersonalizationPage_Text002.Text" xml:space="preserve"><value>Personalization</value></data>
+  <data name="SettingsPersonalizationPage_Text003.Text" xml:space="preserve"><value>Customize the accent color, app background and desktop effects. RAI core behavior rules are built in and cannot be changed.</value></data>
+  <data name="SettingsPersonalizationPage_Text007.Content" xml:space="preserve"><value>Follow system</value></data>
+  <data name="SettingsPersonalizationPage_Text008.Content" xml:space="preserve"><value>Light</value></data>
+  <data name="SettingsPersonalizationPage_Text009.Content" xml:space="preserve"><value>Dark</value></data>
+  <data name="SettingsPersonalizationPage_Text017.Content" xml:space="preserve"><value>Follow system (default)</value></data>
+  <data name="SettingsPersonalizationPage_Text018.Content" xml:space="preserve"><value>On (override system transparency)</value></data>
+  <data name="SettingsPersonalizationPage_Text019.Content" xml:space="preserve"><value>Close</value></data>
+  <data name="SettingsPersonalizationPage_Text026.Content" xml:space="preserve"><value>Low (more transparent)</value></data>
+  <data name="SettingsPersonalizationPage_Text027.Content" xml:space="preserve"><value>Standard</value></data>
+  <data name="SettingsPersonalizationPage_Text028.Content" xml:space="preserve"><value>High (more opaque)</value></data>
+  <data name="SettingsPersonalizationPage_ThemeModeDescription.Text" xml:space="preserve"><value>Follow Windows by default, or choose light or dark for CX RAI.</value></data>
+  <data name="SettingsPersonalizationPage_ThemeModeHeading.Text" xml:space="preserve"><value>Appearance</value></data>
+  <data name="SettingsPersonalizationPage_Windows11MicaEffectDescriptionTextBlock.Text" xml:space="preserve"><value>Show Windows 11 Mica behind pages.</value></data>
+  <data name="SettingsPersonalizationPage_Windows11MicaEffectToggleSwitch.Header" xml:space="preserve"><value>Enable Windows 11 Mica</value></data>
+  <data name="SettingsPersonalizationPage_Windows11MicaOpacityHeading.Text" xml:space="preserve"><value>Mica opacity</value></data>
+  <data name="SettingsPersonalizationPage_Windows11VisualEffectsDescriptionTextBlock.Text" xml:space="preserve"><value>Use rounded controls, Fluent icons and rounded hover feedback.</value></data>
+  <data name="SettingsPersonalizationPage_Windows11VisualEffectsToggleSwitch.Header" xml:space="preserve"><value>Enable Windows 11 visual effects</value></data>
+  <data name="SettingsServerPage_CrfTemporarySignatureServerToggleSwitch.Header" xml:space="preserve"><value>Use temporary signing server (development only)</value></data>
+  <data name="SettingsServerPage_CrfTemporarySignatureServerUrlTextBox.Header" xml:space="preserve"><value>Temporary signing server URL</value></data>
+  <data name="SettingsServerPage_ExportRequestDiagnosticsButton.Content" xml:space="preserve"><value>Export JSON</value></data>
+  <data name="SettingsServerPage_ManualEndpointButton.Content" xml:space="preserve"><value>Select route manually</value></data>
+  <data name="SettingsServerPage_PetBubbleAiButton.Content" xml:space="preserve"><value>Say something now (AI)</value></data>
+  <data name="SettingsServerPage_PetBubbleLocalButton.Content" xml:space="preserve"><value>Say something now (local)</value></data>
+  <data name="SettingsServerPage_RequestDiagnosticsComboBox.Header" xml:space="preserve"><value>Recent model requests (each tool round is shown separately)</value></data>
+  <data name="SettingsServerPage_RequestDiagnosticsDetailTextBox.Header" xml:space="preserve"><value>Request details</value></data>
+  <data name="SettingsServerPage_RequestDiagnosticsToggleSwitch.Header" xml:space="preserve"><value>View token usage, cache hit rates and streaming performance</value></data>
+  <data name="SettingsServerPage_RequestUsageToggleSwitch.Header" xml:space="preserve"><value>Request streaming usage from custom APIs (include_usage)</value></data>
+  <data name="SettingsServerPage_ResumeAutomaticButton.Content" xml:space="preserve"><value>Resume automatic</value></data>
+  <data name="SettingsServerPage_SaveCrfTemporarySignatureServerButton.Content" xml:space="preserve"><value>Save temporary signing server</value></data>
+  <data name="SettingsServerPage_SaveServerButton.Content" xml:space="preserve"><value>Save server URL</value></data>
+  <data name="SettingsServerPage_Text001.Text" xml:space="preserve"><value>Back to settings</value></data>
+  <data name="SettingsServerPage_Text002.Text" xml:space="preserve"><value>Developer options</value></data>
+  <data name="SettingsServerPage_Text003.Text" xml:space="preserve"><value>Model request diagnostics</value></data>
+  <data name="SettingsServerPage_Text005.Text" xml:space="preserve"><value>Keep metadata for the most recent 40 model requests in memory during this run only. Disabling clears it. Message text, keys and full URLs are not stored, and nothing uploads automatically. Input, output and cache usage show only data reported by the API; missing does not mean zero.</value></data>
+  <data name="SettingsServerPage_Text007.Text" xml:space="preserve"><value>is turned off by default. After enabling, only stream_options.include_usage will be added for subsequent custom API requests; some services do not support this parameter, please close if you encounter 400. It does not automatically resend the request, nor does it change the protocol of the official server.</value></data>
+  <data name="SettingsServerPage_Text008.Content" xml:space="preserve"><value>Refresh</value></data>
+  <data name="SettingsServerPage_Text009.Content" xml:space="preserve"><value>Clear history</value></data>
+  <data name="SettingsServerPage_Text013.Text" xml:space="preserve"><value>Cache hit rate = cache-read tokens / total input tokens. Anthropic uncached input, cache reads and cache writes are combined into total input. Final cumulative usage is not counted repeatedly across requests. Model names use the built-in catalog; unknown names appear as other.</value></data>
+  <data name="SettingsServerPage_Text014.Text" xml:space="preserve"><value>Server URL</value></data>
+  <data name="SettingsServerPage_Text015.Text" xml:space="preserve"><value>Switching servers signs you out and clears the local conversation list.</value></data>
+  <data name="SettingsServerPage_Text017.Text" xml:space="preserve"><value>Automatic route selection</value></data>
+  <data name="SettingsServerPage_Text018.Text" xml:space="preserve"><value>The app automatically chooses the lowest-latency route when idle, at most once every 5 minutes, and rolls back if switching fails. You can also select a route manually here.</value></data>
+  <data name="SettingsServerPage_Text021.Text" xml:space="preserve"><value>Temporary CRF signing server (development only)</value></data>
+  <data name="SettingsServerPage_Text022.Text" xml:space="preserve"><value>Off by default; uses the official CRF service. Enabling replaces only signing and public key endpoints, not verification pages, sign-in or ordinary conversation requests.</value></data>
+  <data name="SettingsServerPage_Text026.Text" xml:space="preserve"><value>Pet debugging</value></data>
+  <data name="SettingsServerPage_Text027.Text" xml:space="preserve"><value>Make the desktop pet say something now. This does not change the automatic schedule. AI chatter is rate-limited by the server; the result appears here when the request finishes.</value></data>
+  <data name="SettingsSkillPage_ChooseRootButton.Content" xml:space="preserve"><value>Choose external skills folder</value></data>
+  <data name="SettingsSkillPage_ClearRootButton.Content" xml:space="preserve"><value>Disconnect external folder</value></data>
+  <data name="SettingsSkillPage_ImportSkillButton.Content" xml:space="preserve"><value>Import from file</value></data>
+  <data name="SettingsSkillPage_InstallSkillButton.Content" xml:space="preserve"><value>Install</value></data>
+  <data name="SettingsSkillPage_NoSkillsTextBlock.Text" xml:space="preserve"><value>No third-party skills installed. Install or import one above.</value></data>
+  <data name="SettingsSkillPage_OfficialSectionTitle.Text" xml:space="preserve"><value>Built-in skills</value></data>
+  <data name="SettingsSkillPage_Text001.Text" xml:space="preserve"><value>Back to settings</value></data>
+  <data name="SettingsSkillPage_Text002.Text" xml:space="preserve"><value>Skill management</value></data>
+  <data name="SettingsSkillPage_Text003.Text" xml:space="preserve"><value>Configure Chat and Agent skills separately. Chat can switch to Agent and its enabled skills when needed. Natural writing is off by default; minimal coding is enabled in Agent mode. Type @ to select a skill.</value></data>
+  <data name="SettingsSkillPage_Text004.Text" xml:space="preserve"><value>Install or import skills</value></data>
+  <data name="SettingsSkillPage_Text005.Text" xml:space="preserve"><value>Install from an HTTP(S) direct link (SKILL.md or .zip), a GitHub repository/file URL, or a local ZIP or Markdown file.</value></data>
+  <data name="SettingsSkillPage_Text008.Text" xml:space="preserve"><value>Skill location</value></data>
+  <data name="SettingsSkillPage_Text009.Text" xml:space="preserve"><value>Skills are installed in the app sandbox (LocalState\skills) by default. To use an external folder such as ~/.vibe/skills, select it as the skills folder first.</value></data>
+  <data name="SettingsSkillPage_Text012.Text" xml:space="preserve"><value>Installed skills</value></data>
+  <data name="SettingsStoragePage_ClearCustomLocalChatCacheButton.Content" xml:space="preserve"><value>Clear third-party model conversations</value></data>
+  <data name="SettingsStoragePage_ClearImageCacheButton.Content" xml:space="preserve"><value>Clear image cache</value></data>
+  <data name="SettingsStoragePage_ClearTextCacheButton.Content" xml:space="preserve"><value>Clear text message cache</value></data>
+  <data name="SettingsStoragePage_Text001.Text" xml:space="preserve"><value>Back to settings</value></data>
+  <data name="SettingsStoragePage_Text002.Text" xml:space="preserve"><value>Cache and storage</value></data>
+  <data name="SettingsStoragePage_Text003.Text" xml:space="preserve"><value>Text message cache</value></data>
+  <data name="SettingsStoragePage_Text004.Text" xml:space="preserve"><value>Viewed conversation history is cached locally so it opens without reloading.</value></data>
+  <data name="SettingsStoragePage_Text006.Text" xml:space="preserve"><value>Third-party conversation cache</value></data>
+  <data name="SettingsStoragePage_Text007.Text" xml:space="preserve"><value>Third-party API conversations sync to your RAI account. Clearing local copies does not delete cloud conversations. API keys stay on this device.</value></data>
+  <data name="SettingsStoragePage_Text009.Text" xml:space="preserve"><value>Image cache</value></data>
+  <data name="SettingsStoragePage_Text010.Text" xml:space="preserve"><value>Search images, generated images and Mermaid diagrams are cached on this device for faster viewing without downloading or rendering again.</value></data>
+  <data name="ShareTargetDescription" xml:space="preserve"><value>Add files to a new CX RAI conversation</value></data>
+  <data name="StartupPage_Text001.Text" xml:space="preserve"><value>Restoring session</value></data>
+  <data name="UiLanguageHint.Text" xml:space="preserve"><value>Language changes take effect next time you start CX RAI. Current conversations and drafts are preserved.</value></data>
+  <data name="UiLanguagePicker.Header" xml:space="preserve"><value>App language</value></data>
+  <data name="UiLanguageSystem.Content" xml:space="preserve"><value>Follow system</value></data>
+  <data name="AttachmentCacheHeading.Text" xml:space="preserve"><value>Attachment cache</value></data>
+  <data name="AttachmentCacheDescription.Text" xml:space="preserve"><value>Sent screenshots and files keep a local copy with an available path for RAI. Copies unused for 7 days are automatically removed by default. Originals and files in active use are not deleted.</value></data>
+  <data name="AttachmentCacheAutoClean.Header" xml:space="preserve"><value>Automatically remove attachments unused for 7 days</value></data>
+  <data name="ClearAttachmentCacheButton.Content" xml:space="preserve"><value>Clear attachment cache</value></data>
+  <data name="SettingsServerPage_AdminPanelButton.Content" xml:space="preserve"><value>Administrator</value></data>
+</root>

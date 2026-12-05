@@ -1,0 +1,83 @@
+<UserControl x:Class="CX_RAI.Views.FirstLightGuide"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    RequestedTheme="Dark" IsTabStop="False" TabNavigation="Cycle" KeyDown="Guide_KeyDown">
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.ThemeDictionaries>
+                <ResourceDictionary x:Key="Default">
+                    <SolidColorBrush x:Key="GuideInk" Color="#101112"/>
+                    <SolidColorBrush x:Key="GuideGold" Color="#EDCD91"/>
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="HighContrast">
+                    <SolidColorBrush x:Key="GuideInk" Color="{ThemeResource SystemColorWindowColor}"/>
+                    <SolidColorBrush x:Key="GuideGold" Color="{ThemeResource SystemColorWindowTextColor}"/>
+                </ResourceDictionary>
+            </ResourceDictionary.ThemeDictionaries>
+        </ResourceDictionary>
+    </UserControl.Resources>
+    <Grid Background="{ThemeResource GuideInk}">
+        <Grid MaxWidth="832" MaxHeight="760" VerticalAlignment="Stretch">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <ScrollViewer x:Name="PageScroll" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" IsTabStop="False">
+                <StackPanel>
+                    <Grid x:Name="Cover" Height="184" SizeChanged="Cover_SizeChanged">
+                        <Grid.Clip><RectangleGeometry x:Name="CoverClip"/></Grid.Clip>
+                        <Border x:Name="Artwork" Margin="-16" RenderTransformOrigin="0.78,0.5" IsHitTestVisible="False" AutomationProperties.AccessibilityView="Raw">
+                            <Border.Background>
+                                <ImageBrush Stretch="UniformToFill" AlignmentX="Right">
+                                    <ImageBrush.ImageSource><BitmapImage UriSource="ms-appx:///Assets/FirstLight/saturn.jpg" DecodePixelWidth="1280"/></ImageBrush.ImageSource>
+                                </ImageBrush>
+                            </Border.Background>
+                            <Border.RenderTransform><CompositeTransform x:Name="FarPlane"/></Border.RenderTransform>
+                        </Border>
+                        <StackPanel Margin="20,12" VerticalAlignment="Center" HorizontalAlignment="Left" IsHitTestVisible="False">
+                            <TextBlock Text="CX RAI" FontSize="38" FontWeight="Light"/>
+                            <TextBlock x:Name="Edition" FontSize="14" FontWeight="SemiBold" Foreground="{ThemeResource GuideGold}"/>
+                        </StackPanel>
+                    </Grid>
+                    <StackPanel x:Name="Leaf" Margin="20,14,20,12" RenderTransformOrigin="0.5,0.5">
+                        <StackPanel.Projection><PlaneProjection x:Name="PageFold"/></StackPanel.Projection>
+                        <StackPanel.RenderTransform><TranslateTransform x:Name="NearPlane"/></StackPanel.RenderTransform>
+                        <TextBlock x:Name="Chapter" FontSize="14" FontWeight="SemiBold" Foreground="{ThemeResource GuideGold}" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite"/>
+                        <TextBlock x:Name="Heading" FontSize="26" FontWeight="SemiBold" Margin="0,4,0,6" TextWrapping="Wrap"/>
+                        <TextBlock x:Name="Body" FontSize="16" TextWrapping="Wrap"/>
+                        <StackPanel x:Name="Composer" Visibility="Collapsed" Margin="0,14,0,0">
+                            <TextBox x:Name="DemoInput" TextWrapping="Wrap" MaxLength="500" MinHeight="44"/>
+                            <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+                                <Button x:Name="AttachButton" Width="44" Height="44" Click="AttachButton_Click">
+                                    <FontIcon x:Name="AttachIcon" FontFamily="Segoe MDL2 Assets" Glyph="&#xE710;" FontSize="16"/>
+                                </Button>
+                                <TextBlock x:Name="AttachmentState" VerticalAlignment="Center" Margin="10,0,0,0" AutomationProperties.LiveSetting="Polite"/>
+                            </StackPanel>
+                        </StackPanel>
+                        <Border x:Name="Checklist" Visibility="Collapsed" Margin="0,14,0,0" Padding="12,8" BorderThickness="1" BorderBrush="{ThemeResource SystemControlForegroundBaseMediumBrush}">
+                            <StackPanel>
+                                <TextBlock x:Name="ListTitle" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                                <CheckBox x:Name="Tickets" MinHeight="44" Checked="Checklist_Changed" Unchecked="Checklist_Changed"/>
+                                <CheckBox x:Name="Map" MinHeight="44" Checked="Checklist_Changed" Unchecked="Checklist_Changed"/>
+                                <TextBlock x:Name="ListCount" TextWrapping="Wrap" Foreground="{ThemeResource GuideGold}" AutomationProperties.LiveSetting="Polite"/>
+                            </StackPanel>
+                        </Border>
+                        <TextBlock x:Name="Footnote" FontSize="14" Margin="0,12,0,0" TextWrapping="Wrap" Foreground="{ThemeResource SystemControlForegroundBaseMediumHighBrush}"/>
+                    </StackPanel>
+                </StackPanel>
+            </ScrollViewer>
+            <Grid Grid.Row="1" Margin="20,6,20,12">
+                <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+                <ProgressBar x:Name="Progress" Minimum="0" Maximum="4" Height="3" Foreground="{ThemeResource GuideGold}" Margin="0,0,0,8"/>
+                <Grid Grid.Row="1">
+                    <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                    <Button x:Name="SkipButton" MinHeight="44" Click="SkipButton_Click"/>
+                    <Button x:Name="BackButton" Grid.Column="1" HorizontalAlignment="Right" Width="44" Height="44" Margin="6,0" Click="BackButton_Click">
+                        <FontIcon FontFamily="Segoe MDL2 Assets" Glyph="&#xE72B;" FontSize="16"/>
+                    </Button>
+                    <Button x:Name="NextButton" Grid.Column="2" MinWidth="80" MinHeight="44" Click="NextButton_Click"/>
+                </Grid>
+            </Grid>
+        </Grid>
+    </Grid>
+</UserControl>

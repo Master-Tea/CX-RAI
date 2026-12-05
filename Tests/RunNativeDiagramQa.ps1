@@ -1,0 +1,43 @@
+param([switch]$Build, [switch]$Run)
+$ErrorActionPreference = 'Stop'
+$root = Split-Path $PSScriptRoot -Parent
+$projectRoot = Join-Path $PSScriptRoot 'NativeDiagramQa'
+if ($Build) {
+    $vs = & "${env:ProgramFiles(x86)}/Microsoft Visual Studio/Installer/vswhere.exe" -latest -products '*' -requires Microsoft.Component.MSBuild -property installationPath | Select-Object -First 1
+    & "$vs/MSBuild/Current/Bin/MSBuild.exe" (Join-Path $projectRoot 'NativeDiagramQa.csproj') /restore /t:Build /p:AppxPackageSigningEnabled=false /nr:false /v:minimal /nologo
+    if ($LASTEXITCODE) { throw 'Native diagram QA build failed' }
+}
+if (!$Run) { Write-Output 'Use -Build to compile; -Run explicitly registers and launches the independent offline QA identity.'; return }
+if (Get-Process -Name NativeDiagramQa -ErrorAction SilentlyContinue) { throw 'An existing QA window is running. Close that QA window before another run.' }
+$package = Get-ChildItem -LiteralPath (Join-Path $projectRoot 'AppPackages') -Recurse -Filter '*_x64_Debug.appx' | Sort-Object LastWriteTimeUtc -Descending | Select-Object -First 1
+if (!$package) { throw 'Build the native QA app first' }
+$hash = (Get-FileHash -LiteralPath $package.FullName -Algorithm SHA256).Hash
+$layout = Join-Path $root ('artifacts/native-diagram-qa/diagram-qa-' + $hash.Substring(0, 12))
+if (!(Test-Path -LiteralPath $layout)) {
+    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    [IO.Compression.ZipFile]::ExtractToDirectory($package.FullName, $layout)
+}
+$manifest = Join-Path $layout 'AppxManifest.xml'
+[xml]$xml = Get-Content -LiteralPath $manifest -Raw -Encoding UTF8
+if ($xml.Package.Identity.Name -cne 'CXRAI.NativeDiagram.QA' -or $xml.Package.Identity.Publisher -cne 'CN=CXRAI.NativeDiagram.QA') { throw 'QA identity mismatch' }
+if ($xml.SelectNodes('//*[local-name()="Capabilities"]/*').Count -ne 0) { throw 'QA must have zero capabilities' }
+Add-AppxPackage -Register $manifest -ForceUpdateFromAnyVersion
+$qa = Get-AppxPackage -Name 'CXRAI.NativeDiagram.QA'
+if ([IO.Path]::GetFullPath($qa.InstallLocation) -ne [IO.Path]::GetFullPath($layout)) { throw 'QA registration retained a stale layout. Increment the QA manifest version before rebuilding.' }
+if (!('NativeDiagramQaActivation' -as [type])) {
+    Add-Type -TypeDefinition @'
+using System;
+using System.Runtime.InteropServices;
+public static class NativeDiagramQaActivation {
+ [ComImport, Guid("2e941141-7f97-4756-ba1d-9decde894a3d"), InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
+ interface IActivation { [PreserveSig] int ActivateApplication([MarshalAs(UnmanagedType.LPWStr)] string id, [MarshalAs(UnmanagedType.LPWStr)] string args, uint options, out uint pid); }
+ public static uint Launch(string id) {
+  object value=Activator.CreateInstance(Type.GetTypeFromCLSID(new Guid("45BA127D-10A8-46EA-8AB7-56EA9078943C")));
+  try {uint pid;Marshal.ThrowExceptionForHR(((IActivation)value).ActivateApplication(id,"",0,out pid));return pid;}
+  finally {Marshal.ReleaseComObject(value);}
+ }
+}
+'@
+}
+$qaPid = [NativeDiagramQaActivation]::Launch($qa.PackageFamilyName + '!App')
+[pscustomobject]@{ Pid = $qaPid; Identity = $qa.Name; PackageSHA256 = $hash; Evidence = (Join-Path $env:LOCALAPPDATA ('Packages/' + $qa.PackageFamilyName + '/LocalState/results.json')) }

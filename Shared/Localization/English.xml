@@ -1,0 +1,1770 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings>
+  <string><source>无法关闭窗口</source><value>Unable to close the window</value></string>
+  <string><source>系统未能关闭主窗口，请稍后重试。</source><value>Windows could not close the main window. Please try again.</value></string>
+  <string><source>后台服务未能启动，请重新打开 CX RAI 后重试。</source><value>The background service could not start. Reopen CX RAI and try again.</value></string>
+  <string><source>
+
+![网络图片</source><value>
+
+![Online image</value></string>
+  <string><source>
+
+[内容过长，已截断]</source><value>
+
+[Content truncated]</value></string>
+  <string><source>
+
+如果是 GitHub 仓库首页，请把地址指向具体的技能目录，例如：</source><value>
+
+For a GitHub repository URL, link to the specific skill directory, for example:</value></string>
+  <string><source>
+
+已包含签名，可在 </source><value>
+
+A signature is included. Verify it at </value></string>
+  <string><source>
+
+当前无法获取签名，已导出无签名 CRF 文件。</source><value>
+
+A signature is currently unavailable. The CRF file was exported without one.</value></string>
+  <string><source>
+
+当前无法获取签名，此文件无法通过验签。</source><value>
+
+A signature is currently unavailable. This file cannot pass signature verification.</value></string>
+  <string><source>
+
+当前设备无法访问该目录。是否更换工作路径？不更换也能正常导入对话。</source><value>
+
+This device cannot access the folder. Choose a different working folder? You can still import the conversation without changing it.</value></string>
+  <string><source>
+
+相关网络图片：</source><value>
+
+Related online images:</value></string>
+  <string><source>
+
+请在 Windows 设置 - 隐私 - 语音中打开在线语音识别。</source><value>
+
+Enable online speech recognition in Windows Settings &gt; Privacy &gt; Speech.</value></string>
+  <string><source>
+60 秒内未操作将返回授权超时，操作不会执行。</source><value>
+Authorization expires after 60 seconds without a response. The operation will not run.</value></string>
+  <string><source>
+https://github.com/&lt;owner&gt;/&lt;repo&gt;/tree/&lt;分支&gt;/&lt;技能目录&gt;</source><value>
+https://github.com/&lt;owner&gt;/&lt;repo&gt;/tree/&lt;branch&gt;/&lt;skill-directory&gt;</value></string>
+  <string><source>
+云对话：</source><value>
+Cloud conversation:</value></string>
+  <string><source>
+以下为完整操作参数；脚本可操作系统，请仔细检查：
+</source><value>
+Full operation parameters follow. Scripts can access the system; review them carefully:
+</value></string>
+  <string><source>
+创建时间：</source><value>
+Created:</value></string>
+  <string><source>
+加权缓存命中率：</source><value>
+Weighted cache hit rate:</value></string>
+  <string><source>
+固定工作目录：</source><value>
+Fixed working folder:</value></string>
+  <string><source>
+固定本机目录：</source><value>
+Fixed local folder:</value></string>
+  <string><source>
+图片 </source><value>
+Image </value></string>
+  <string><source>
+工具：</source><value>
+Tool:</value></string>
+  <string><source>
+已尝试 </source><value>
+Attempted </value></string>
+  <string><source>
+当前已启用。</source><value>
+Currently enabled.</value></string>
+  <string><source>
+当前未启用。</source><value>
+Currently disabled.</value></string>
+  <string><source>
+撤销原因：</source><value>
+Revocation reason:</value></string>
+  <string><source>
+撤销时间：</source><value>
+Revoked:</value></string>
+  <string><source>
+最后活动：</source><value>
+Last active:</value></string>
+  <string><source>
+服务器：</source><value>
+Server:</value></string>
+  <string><source>
+来源：</source><value>
+Source:</value></string>
+  <string><source>
+此连接固定使用上述目录，网页不能切换；每次操作仍须本机单独确认。</source><value>
+This connection is restricted to the folder above. The website cannot change it; each operation still requires approval on this PC.</value></string>
+  <string><source>
+浏览器：</source><value>
+Browser:</value></string>
+  <string><source>
+登录方式：</source><value>
+Sign-in method:</value></string>
+  <string><source>
+系统：</source><value>
+System:</value></string>
+  <string><source>
+请与手机/网页核对安全码：</source><value>
+Match this security code with your phone or browser:</value></string>
+  <string><source>
+账号：</source><value>
+Account:</value></string>
+  <string><source>
+输入 </source><value>
+Input </value></string>
+  <string><source>
+过期时间：</source><value>
+Expires:</value></string>
+  <string><source>
+连接安全码：</source><value>
+Connection security code:</value></string>
+  <string><source>
+（在客户端电脑上真实执行，请确认脚本安全）</source><value>
+(Runs on the client PC. Confirm the script is safe.)</value></string>
+  <string><source>
+（问题选项将在生成结束后显示）
+</source><value>
+(Question options will appear when generation finishes.)
+</value></string>
+  <string><source>  [文件] </source><value>  [File] </value></string>
+  <string><source>  [目录] </source><value>  [Folder] </value></string>
+  <string><source>  （尚未测速）</source><value>  (not tested yet)</value></string>
+  <string><source>  （当前）</source><value>  (current)</value></string>
+  <string><source> token/s（上报输出 / 首字后耗时）</source><value> tokens/s (reported output / time after first content)</value></string>
+  <string><source> token（已上报 </source><value> tokens (reported for </value></string>
+  <string><source> · 主控 </source><value> · Coordinator </value></string>
+  <string><source> · 协议 </source><value> · Protocol </value></string>
+  <string><source> · 响应头 </source><value> · Headers </value></string>
+  <string><source> · 对话请求 ID：</source><value> · Conversation request ID:</value></string>
+  <string><source> · 工具事件 </source><value> · Tool events </value></string>
+  <string><source> · 总耗时 </source><value> · Total time </value></string>
+  <string><source> · 总计 </source><value> · Total </value></string>
+  <string><source> · 推理 token：</source><value> · Reasoning tokens:</value></string>
+  <string><source> · 推理字符 </source><value> · Reasoning characters </value></string>
+  <string><source> · 未命中 </source><value> · Misses </value></string>
+  <string><source> · 正文字符 </source><value> · Content characters </value></string>
+  <string><source> · 第 </source><value> · Round </value></string>
+  <string><source> · 等待扫描</source><value> · Waiting for scan</value></string>
+  <string><source> · 结束原因 </source><value> · Finish reason </value></string>
+  <string><source> · 缓存写入 </source><value> · Cache writes </value></string>
+  <string><source> · 请在手机确认</source><value> · Confirm on your phone</value></string>
+  <string><source> · 跳过事件 </source><value> · Skipped events </value></string>
+  <string><source> · 输出 </source><value> · Output </value></string>
+  <string><source> · 返回模型：</source><value> · Reported model:</value></string>
+  <string><source> · 重试序号 </source><value> · Retry </value></string>
+  <string><source> · 首段推理 </source><value> · First reasoning </value></string>
+  <string><source> 个地址：
+</source><value> URLs:
+</value></string>
+  <string><source> 个本地缓存文件。</source><value> local cache files.</value></string>
+  <string><source> 个），之后的消息都会带上</source><value> selected); included in subsequent messages</value></string>
+  <string><source> 个）：</source><value> ):</value></string>
+  <string><source> 会员 30 天。</source><value> membership for 30 days.</value></string>
+  <string><source> 保存到其他位置</source><value> to another location</value></string>
+  <string><source> 到工作目录（以管理员权限完成）</source><value> to the working folder (completed as administrator)</value></string>
+  <string><source> 到设备</source><value> to this device</value></string>
+  <string><source> 字符）到工作目录</source><value> characters) to the working folder</value></string>
+  <string><source> 字符），可能不是有效的 SKILL.md</source><value> characters); this may not be a valid SKILL.md</value></string>
+  <string><source> 字符，超过上限 </source><value> characters, exceeding the limit of </value></string>
+  <string><source> 已下载；后台签名校验后将在退出时更新。</source><value> downloaded. The signature will be verified in the background; installation runs on exit.</value></string>
+  <string><source> 已校验（</source><value> verified (</value></string>
+  <string><source> 条早期消息为摘要</source><value> earlier messages into a summary</value></string>
+  <string><source> 条早期消息已归纳为摘要</source><value> earlier messages summarized</value></string>
+  <string><source> 条模型请求（含工具轮次；最多 </source><value> model requests (including tool rounds; limit </value></string>
+  <string><source> 条请求）</source><value> requests)</value></string>
+  <string><source> 条） · 已结束 </source><value> ) · Finished </value></string>
+  <string><source> 消息：
+&gt; </source><value> message:
+&gt; </value></string>
+  <string><source> 点兑换</source><value> points to redeem</value></string>
+  <string><source> 点数兑换 </source><value> points to redeem </value></string>
+  <string><source> 的格式</source><value> format</value></string>
+  <string><source> 秒）。</source><value> seconds).</value></string>
+  <string><source> 秒），进程及子进程已被终止。</source><value> seconds). The process and its children were terminated.</value></string>
+  <string><source> 轮</source><value> rounds</value></string>
+  <string><source> 页】</source><value> pages]</value></string>
+  <string><source> 项)</source><value> items)</value></string>
+  <string><source> 项）</source><value> items)</value></string>
+  <string><source> 验签。</source><value> to verify.</value></string>
+  <string><source>(PDF 内容为空)</source><value>(Empty PDF)</value></string>
+  <string><source>(文档中未找到正文内容)</source><value>(No document body text found)</value></string>
+  <string><source>(未能从 PDF 中提取文本：可能是扫描件或使用了不支持的中文字体编码)</source><value>(Could not extract PDF text: it may be scanned or use an unsupported font encoding)</value></string>
+  <string><source>**错误:** </source><value>**Error:** </value></string>
+  <string><source>- 子目录（共 </source><value>- Subfolders (total </value></string>
+  <string><source>- 文件（共 </source><value>- Files (total </value></string>
+  <string><source>0 为原图；数值越大，背景图片越模糊。</source><value>0 keeps the original image; higher values increase background blur.</value></string>
+  <string><source>100 条</source><value>100 messages</value></string>
+  <string><source>14393 兼容模式</source><value>14393 compatibility mode</value></string>
+  <string><source>200 条</source><value>200 messages</value></string>
+  <string><source>30 条</source><value>30 messages</value></string>
+  <string><source>560 点兑换</source><value>Redeem for 560 points</value></string>
+  <string><source>560 点数 / 30 天</source><value>560 points / 30 days</value></string>
+  <string><source>6 位验证码或恢复码</source><value>6-digit verification code or recovery code</value></string>
+  <string><source>6,000 点兑换</source><value>Redeem for 6,000 points</value></string>
+  <string><source>6,000 点数 / 30 天</source><value>6,000 points / 30 days</value></string>
+  <string><source>60 条</source><value>60 messages</value></string>
+  <string><source>&lt;!-- 此对话暂无消息 --&gt;</source><value>&lt;!-- No messages in this conversation --&gt;</value></string>
+  <string><source>&gt; [推理过程]</source><value>&gt; [Reasoning]</value></string>
+  <string><source>AI + 本地</source><value>AI + Local</value></string>
+  <string><source>AI 请求工具授权</source><value>AI tool approval required</value></string>
+  <string><source>AI 请求工具授权时显示 Windows 通知</source><value>Show Windows notifications when AI requests tool approval</value></string>
+  <string><source>AI 请求执行敏感操作</source><value>AI requests a sensitive operation</value></string>
+  <string><source>AI 请求访问本机文件。只有选择文件夹后，该目录才会对当前对话可用。</source><value>AI requests access to local files. A folder becomes available to this conversation only after you select it.</value></string>
+  <string><source>AI 闲话请求失败，请检查网络后重试。</source><value>The AI chatter request failed. Check your connection and try again.</value></string>
+  <string><source>AI功能，点数会员，新功能提议，合作共创，请联系：</source><value>For AI features, points, membership, feature ideas or collaboration, contact:</value></string>
+  <string><source>AI（每 15-30 分钟一句）</source><value>AI (every 15–30 minutes)</value></string>
+  <string><source>API Key 仅用于连接用户自行选择的 AI 服务，不代表 RAI 会代替用户管理或使用该 Key。</source><value>Your API key connects to the AI service you choose. RAI does not manage or use the key on your behalf.</value></string>
+  <string><source>API Key 仅用于连接用户自行选择的第三方 AI 服务，不代表 RAI 会代替用户管理或使用该 Key。</source><value>Your API key connects to the third-party AI service you choose. RAI does not manage or use the key on your behalf.</value></string>
+  <string><source>API 模型 ID</source><value>API model ID</value></string>
+  <string><source>APP 版本: {0}.{1}.{2}</source><value>App version: {0}.{1}.{2}</value></string>
+  <string><source>CRF 文件中没有可导入的消息。</source><value>No importable messages in this CRF file.</value></string>
+  <string><source>CRF 文件中没有可导入的用户问题或 AI 回复。</source><value>No importable user messages or AI replies in this CRF file.</value></string>
+  <string><source>CRF 文件为空。</source><value>The CRF file is empty.</value></string>
+  <string><source>CRF 文件可能已被篡改</source><value>The CRF file may have been modified</value></string>
+  <string><source>CRF 文件自动导入</source><value>Automatic CRF import</value></string>
+  <string><source>CRF 文件超过 16 MB，无法在此设备上导入。</source><value>The CRF file exceeds 16 MB and cannot be imported on this device.</value></string>
+  <string><source>CRF 签名服务器迁移标记</source><value>CRF signing server migration flag</value></string>
+  <string><source>CX RAI 不会上传用户的 API Key，你的 Key 只在本地 Windows 凭据库保存，所有相关请求均按照用户配置执行。</source><value>CX RAI does not upload your API key to RAI. Keys are stored locally in Windows Credential Locker; related requests follow your configuration.</value></string>
+  <string><source>CX RAI 不会上传用户的 API Key，用户的 Key 只在本地 Windows 凭据库保存，所有相关请求均按照用户配置执行。</source><value>CX RAI does not upload your API key to RAI. Keys are stored locally in Windows Credential Locker; related requests follow your configuration.</value></string>
+  <string><source>CX RAI 主页</source><value>CX RAI home</value></string>
+  <string><source>CX RAI 划词</source><value>CX RAI selection tools</value></string>
+  <string><source>CX RAI 原生客户端的界面与设置项说明。</source><value>A guide to the native CX RAI interface and settings.</value></string>
+  <string><source>CX RAI 对话文件</source><value>CX RAI conversation file</value></string>
+  <string><source>CX RAI 尚未运行，请先打开应用后重试。</source><value>CX RAI is not running. Open the app and try again.</value></string>
+  <string><source>CX RAI 翻译</source><value>CX RAI translation</value></string>
+  <string><source>CX RAI 设置备份
+导出日期: </source><value>CX RAI settings backup
+Export date: </value></string>
+  <string><source>CX RAI软件BUG，功能缺失，建议意见，请联系：</source><value>For CX RAI bugs, missing features or suggestions, contact:</value></string>
+  <string><source>CX 界面</source><value>CX interface</value></string>
+  <string><source>GitHub release 版本标签无效。</source><value>The GitHub release version tag is invalid.</value></string>
+  <string><source>GitHub release 缺少 appxbundle 资产。</source><value>The GitHub release has no appxbundle asset.</value></string>
+  <string><source>GitHub release 缺少版本标签。</source><value>The GitHub release has no version tag.</value></string>
+  <string><source>GitHub 仓库</source><value>GitHub repository</value></string>
+  <string><source>更新服务器、GitHub 和 OneDrive 暂时都不可用；稍后会自动重试。</source><value>All update sources are currently unavailable. Updates will retry later.</value></string>
+  <string><source>{0} 返回了错误状态。</source><value>{0} returned an error.</value></string>
+  <string><source>{0} 连接超时。</source><value>The connection to {0} timed out.</value></string>
+  <string><source>无法连接到 {0}。</source><value>Could not reach {0}.</value></string>
+  <string><source>{0} 返回的数据格式无效。</source><value>{0} returned invalid data.</value></string>
+  <string><source>更新服务器返回的下载地址无效。</source><value>The update server returned an invalid download address.</value></string>
+  <string><source>更新包下载失败。</source><value>Could not download the update package.</value></string>
+  <string><source>更新包下载超时。</source><value>The update download timed out.</value></string>
+  <string><source>无法连接到更新源。</source><value>Could not reach the update source.</value></string>
+  <string><source>GitHub 更新包下载失败。</source><value>The GitHub update download failed.</value></string>
+  <string><source>GitHub 返回了错误状态。</source><value>GitHub returned an error status.</value></string>
+  <string><source>GitHub 返回的数据格式无效。</source><value>GitHub returned an invalid response format.</value></string>
+  <string><source>Github连接超时，请尝试切换更新源或更换网络环境</source><value>The GitHub connection timed out. Try another update source or network.</value></string>
+  <string><source>Github连接超时，请尝试切换更新源或更换网络环境。</source><value>The GitHub connection timed out. Try another update source or network.</value></string>
+  <string><source>Image 2 图片下载完成后显示 Windows 通知</source><value>Show Windows notifications when Image 2 downloads finish</value></string>
+  <string><source>Image 2 生成的图片已准备好。</source><value>Your Image 2 image is ready.</value></string>
+  <string><source>JSON 对话仅作为存档使用，无法直接在 CX RAI 客户端中导入。仍要导出吗？</source><value>JSON conversations are for archival use and cannot be imported directly into CX RAI. Export anyway?</value></string>
+  <string><source>JSON 对话文件</source><value>JSON conversation file</value></string>
+  <string><source>Markdown 兼容模式（Windows 10 14393）</source><value>Markdown compatibility mode (Windows 10 14393)</value></string>
+  <string><source>点一下和桌宠打招呼，拖动换位置，右键可隐藏。</source><value>Click to greet your pet, drag to move, or right-click to hide.</value></string>
+  <string><source>桌宠外观</source><value>Pet appearance</value></string>
+  <string><source>摄影师茶</source><value>Field Photographer</value></string>
+  <string><source>团子茶</source><value>Dumpling Tea</value></string>
+  <string><source>传统像素茶</source><value>Classic Pixel Tea</value></string>
+  <string><source>夏日茶</source><value>Summer Tea</value></string>
+  <string><source>龙龙</source><value>Greeck</value></string>
+  <string><source>只和桌宠互动（不打开应用）</source><value>Play with my pet (keep my window)</value></string>
+  <string><source>OneDrive 中没有找到 appxbundle 更新包。</source><value>No appxbundle update was found on OneDrive.</value></string>
+  <string><source>OneDrive 更新包下载失败。</source><value>The OneDrive update download failed.</value></string>
+  <string><source>OneDrive 更新包文件名版本号无效。</source><value>The version in the OneDrive update filename is invalid.</value></string>
+  <string><source>OneDrive 返回的数据格式无效。</source><value>OneDrive returned an invalid response format.</value></string>
+  <string><source>PPT 演示</source><value>PowerPoint presentation</value></string>
+  <string><source>RAI Web 在桌面、手机与 PWA 上的界面说明。</source><value>A guide to RAI Web on desktop, mobile and installed PWAs.</value></string>
+  <string><source>RAI Web：Rick 全权构建；CX RAI：老茶最初开发，Rick 中后期维护</source><value>RAI Web: built entirely by Rick. CX RAI: originally developed by MasterTea, later maintained by Rick.</value></string>
+  <string><source>RAI 产品事实与归属说明。</source><value>RAI product facts and attribution.</value></string>
+  <string><source>RAI 回复未查看时在菜单显示红点</source><value>Show a red dot in the menu for unread RAI replies</value></string>
+  <string><source>RAI 已回复</source><value>RAI has replied</value></string>
+  <string><source>RAI 正在思考中</source><value>RAI is thinking</value></string>
+  <string><source>RAI 记忆</source><value>RAI memory</value></string>
+  <string><source>RAI 记忆不可用</source><value>RAI memory is unavailable</value></string>
+  <string><source>Shift+Enter 和 Ctrl+Enter 始终换行。关闭后，Enter 也会换行。</source><value>Shift+Enter and Ctrl+Enter always insert a new line. When disabled, Enter also inserts a new line.</value></string>
+  <string><source>TXT 文档</source><value>Text document</value></string>
+  <string><source>Web 界面</source><value>Web interface</value></string>
+  <string><source>Web 请求连接此电脑</source><value>A website requests a connection to this PC</value></string>
+  <string><source>Windows 11 云母（Mica）效果</source><value>Windows 11 Mica material</value></string>
+  <string><source>Windows 11 视觉特效</source><value>Windows 11 visual effects</value></string>
+  <string><source>Windows 11 默认圆角气泡，Windows 10 默认方角气泡。</source><value>Rounded bubbles on Windows 11; square bubbles on Windows 10 by default.</value></string>
+  <string><source>Windows Phone 状态栏颜色（#RRGGBB，缺失表示跟随顶栏）</source><value>Windows Phone status bar color (#RRGGBB; unset follows the top bar)</value></string>
+  <string><source>Windows 未安装可用的 OCR 语言包。</source><value>No supported OCR language pack is installed in Windows.</value></string>
+  <string><source>Windows 设备</source><value>Windows device</value></string>
+  <string><source>Windows 语音识别当前不可用。请确认已启用在线语音识别，并安装了当前语言的语音功能。</source><value>Windows speech recognition is unavailable. Enable online speech recognition and install speech features for your current language.</value></string>
+  <string><source>Word 文档</source><value>Word document</value></string>
+  <string><source>helper 保活中；Web 授权请求会唤醒 CX 执行</source><value>Helper is keeping the connection alive; approved Web requests wake CX RAI to run</value></string>
+  <string><source>helper 保活中；请求会唤醒此电脑确认</source><value>Helper is keeping the connection alive; requests wake this PC for approval</value></string>
+  <string><source>ms vs 最优 </source><value>ms vs best </value></string>
+  <string><source>ms），候选切换</source><value>ms); candidate switch</value></string>
+  <string><source>”后，历史对话中的这个附件也将无法下载。</source><value>” is deleted, this attachment will also be unavailable in conversation history.</value></string>
+  <string><source>✓ 官方导出 · 内容未被篡改</source><value>✓ Official export · Content unchanged</value></string>
+  <string><source>✓ 官方认证</source><value>✓ Officially verified</value></string>
+  <string><source>✓ 官方认证 · 导出于 </source><value>✓ Officially verified · Exported </value></string>
+  <string><source>。只输出译文本身，不要添加任何解释、引号或前后缀。
+
+</source><value>. Output only the translation, without explanation, quotation marks or prefixes.
+
+</value></string>
+  <string><source>。可先用 list_files 查看有哪些文件。</source><value>. Use list_files to see available files first.</value></string>
+  <string><source>。若这是仓库首页/索引页而非单个技能，请把地址指向具体技能目录。</source><value>. If this is a repository or index page, link to a specific skill directory.</value></string>
+  <string><source>」。
+可在聊天页的 @ 菜单中选择使用。</source><value>”.
+Select it from the @ menu in chat.</value></string>
+  <string><source>」。
+它已加入 @ 菜单的可用技能列表。</source><value>”.
+It is now available in the @ skill menu.</value></string>
+  <string><source>」及其 SKILL.md，此操作不可撤销。</source><value>” and its SKILL.md. This cannot be undone.</value></string>
+  <string><source>」已移动到 </source><value>” moved to </value></string>
+  <string><source>【工作表：</source><value>[Worksheet:</value></string>
+  <string><source>【第 </source><value>[Page </value></string>
+  <string><source>上一次离开的对话</source><value>Last conversation</value></string>
+  <string><source>上下文</source><value>Context</value></string>
+  <string><source>上下文压缩失败，请稍后重试</source><value>Context compression failed. Try again later.</value></string>
+  <string><source>上下文已压缩</source><value>Context compressed</value></string>
+  <string><source>上下文已压缩：</source><value>Context compressed:</value></string>
+  <string><source>上下文已自动压缩，原始历史仍然保留（256k）</source><value>Context was compressed automatically; original history is preserved (256k)</value></string>
+  <string><source>上下文较长，已自动归纳 </source><value>Long context: automatically summarized </value></string>
+  <string><source>上传中...</source><value>Uploading...</value></string>
+  <string><source>上传中…</source><value>Uploading…</value></string>
+  <string><source>上传图片</source><value>Upload image</value></string>
+  <string><source>上传太频繁，请稍后再试。</source><value>Too many uploads. Try again later.</value></string>
+  <string><source>上传失败</source><value>Upload failed</value></string>
+  <string><source>上传失败（HTTP {0}）。</source><value>Upload failed (HTTP {0}).</value></string>
+  <string><source>上传文件</source><value>Upload file</value></string>
+  <string><source>上传时发生错误：{0}</source><value>An error occurred while uploading: {0}</value></string>
+  <string><source>上传未完成，请检查网络、文件大小和登录状态后重试。</source><value>Upload incomplete. Check your connection, file size and sign-in status, then try again.</value></string>
+  <string><source>上次打开的云端会话 ID</source><value>Last opened cloud conversation ID</value></string>
+  <string><source>上次打开的云端会话范围</source><value>Last opened cloud conversation scope</value></string>
+  <string><source>上次自动安装未完成；当前版本保留，准备后会重试。</source><value>The last automatic installation did not finish. Your current version is unchanged; installation will retry when ready.</value></string>
+  <string><source>上移</source><value>Move up</value></string>
+  <string><source>下移</source><value>Move down</value></string>
+  <string><source>下载</source><value>Download</value></string>
+  <string><source>下载 </source><value>Download </value></string>
+  <string><source>下载中…</source><value>Downloading…</value></string>
+  <string><source>下载内容为空</source><value>The download is empty</value></string>
+  <string><source>下载图片</source><value>Download image</value></string>
+  <string><source>下载失败</source><value>Download failed</value></string>
+  <string><source>下载失败，服务器返回 </source><value>Download failed. Server returned </value></string>
+  <string><source>下载失败：</source><value>Download failed:</value></string>
+  <string><source>下载已取消</source><value>Download canceled</value></string>
+  <string><source>下载文件</source><value>Download file</value></string>
+  <string><source>下载附件</source><value>Download attachment</value></string>
+  <string><source>不支持此备份文件版本。</source><value>This backup version is not supported.</value></string>
+  <string><source>不支持的地址格式，请使用 http(s) 直链或 GitHub 仓库/文件地址</source><value>Unsupported URL format. Use an HTTP(S) direct link or a GitHub repository/file URL.</value></string>
+  <string><source>不是有效的 CX RAI 设置备份文件。</source><value>This is not a valid CX RAI settings backup.</value></string>
+  <string><source>与 RAI Web 同步的账号文件库</source><value>Your account's file library, synced with RAI Web</value></string>
+  <string><source>个性化</source><value>Personalization</value></string>
+  <string><source>中</source><value>Medium</value></string>
+  <string><source>临时 CRF 签名服务器</source><value>Temporary CRF signing server</value></string>
+  <string><source>临时 CRF 签名服务器地址</source><value>Temporary CRF signing server URL</value></string>
+  <string><source>临时 CRF 签名服务器地址已保存。</source><value>Temporary CRF signing server saved.</value></string>
+  <string><source>临时 CRF 签名服务器开关</source><value>Temporary CRF signing server switch</value></string>
+  <string><source>临时 CRF 签名服务器（仅供开发调试）</source><value>Temporary CRF signing server (development only)</value></string>
+  <string><source>临时对话</source><value>Temporary chat</value></string>
+  <string><source>临时签名服务器地址</source><value>Temporary signing server URL</value></string>
+  <string><source>为所有页面设置统一的图片背景，设置仅保存在本机。</source><value>Use one image background across all pages. Settings stay on this device.</value></string>
+  <string><source>主控</source><value>Coordinator</value></string>
+  <string><source>主控：</source><value>Coordinator:</value></string>
+  <string><source>主窗口不可用。</source><value>The main window is unavailable.</value></string>
+  <string><source>主题、界面背景和桌面视觉效果</source><value>Theme, background and desktop visual effects</value></string>
+  <string><source>主题、背景和桌面视觉效果</source><value>Theme, background and desktop visual effects</value></string>
+  <string><source>也可以输入自己的回答</source><value>Or enter your own answer</value></string>
+  <string><source>事件 </source><value>Events </value></string>
+  <string><source>云对话列表过大，请在 CX RAI 内打开该对话。</source><value>The cloud conversation list is too large. Open this conversation in CX RAI.</value></string>
+  <string><source>云对话链接无效或不是当前服务器；不会切换服务器或授权目录。</source><value>Invalid cloud conversation link or server mismatch. Neither the server nor the authorized folder will change.</value></string>
+  <string><source>云母效果不透明度</source><value>Mica opacity</value></string>
+  <string><source>云母透明度</source><value>Mica opacity</value></string>
+  <string><source>亚克力透明度</source><value>Acrylic transparency</value></string>
+  <string><source>亚克力透明度调节</source><value>Acrylic transparency</value></string>
+  <string><source>产品详情</source><value>Product details</value></string>
+  <string><source>亮度调节</source><value>Brightness</value></string>
+  <string><source>仅 Windows Phone 显示；未设置时跟随应用顶栏颜色。</source><value>Windows Phone only. When unset, the status bar follows the app's top bar.</value></string>
+  <string><source>仅 Windows 电脑支持在线控制。</source><value>Online control is supported on Windows PCs only.</value></string>
+  <string><source>仅第三方 API 模型对话支持上下文压缩</source><value>Context compression is available only for third-party API conversations.</value></string>
+  <string><source>仅适用于 Windows 10 1809 及以上桌面端；需开启本节的侧边栏透明效果且侧边栏不显示图片背景。数值越高越透明。</source><value>Windows 10 version 1809+ desktop only. Enable sidebar transparency above and disable the sidebar image background. Higher values are more transparent.</value></string>
+  <string><source>仅适用于 Windows 桌面端的行为与外观。</source><value>Behavior and appearance options for Windows desktop only.</value></string>
+  <string><source>今日已签到</source><value>Checked in today</value></string>
+  <string><source>仍要导出</source><value>Export anyway</value></string>
+  <string><source>从文件导入</source><value>Import from file</value></string>
+  <string><source>任务</source><value>Task</value></string>
+  <string><source>任务失效或执行/回执未知；不会自动重新执行此任务</source><value>The task expired or its result is unknown. It will not run again automatically.</value></string>
+  <string><source>会员与点数</source><value>Membership and points</value></string>
+  <string><source>会员信息同步失败（HTTP </source><value>Membership sync failed (HTTP </value></string>
+  <string><source>会员有效期由服务器同步。</source><value>Membership expiration is synced from the server.</value></string>
+  <string><source>会员状态同步失败。</source><value>Membership sync failed.</value></string>
+  <string><source>会员状态已更新。</source><value>Membership updated.</value></string>
+  <string><source>会话或账号已改变，请在原会话中回答。</source><value>The conversation or account changed. Answer in the original conversation.</value></string>
+  <string><source>会话标识不能为空。</source><value>Conversation ID cannot be empty.</value></string>
+  <string><source>传统临时对话</source><value>Classic temporary chat</value></string>
+  <string><source>位置：</source><value>Location:</value></string>
+  <string><source>低</source><value>Low</value></string>
+  <string><source>低（更透明）</source><value>Low (more transparent)</value></string>
+  <string><source>你可以通过工具（list_files / read_file / write_file / create_folder / delete_file / delete_folder / move_file）在工作目录内读写文件，路径由 App 管理，直接给文件名或相对路径即可：</source><value>Use tools (list_files / read_file / write_file / create_folder / delete_file / delete_folder / move_file) to access the working folder. The app manages paths; provide a filename or relative path:</value></string>
+  <string><source>你是一个专业的翻译助手。</source><value>You are a professional translation assistant.</value></string>
+  <string><source>你的回复已经生成，点击 CX RAI 查看。</source><value>Your reply is ready. Open CX RAI to view it.</value></string>
+  <string><source>使用 OpenAI 兼容的 Chat Completions API。显示名称仅用于应用界面；API 模型 ID 必须与服务商文档一致。API Key 使用系统凭据保险箱保存。</source><value>Use an OpenAI-compatible Chat Completions API. The display name is only used in the app; the API model ID must match your provider's documentation. API keys are stored in Windows Credential Locker.</value></string>
+  <string><source>使用临时签名服务器</source><value>Use temporary signing server</value></string>
+  <string><source>使用临时签名服务器（仅供开发调试）</source><value>Use temporary signing server (development only)</value></string>
+  <string><source>使用图片背景</source><value>Use image background</value></string>
+  <string><source>使用圆角控件、Fluent 图标和圆角悬停反馈。</source><value>Use rounded controls, Fluent icons and rounded hover feedback.</value></string>
+  <string><source>例如：UWP RAI GPT</source><value>For example: UWP RAI GPT</value></string>
+  <string><source>例如：gpt-5.5</source><value>For example: gpt-5.5</value></string>
+  <string><source>例如：帮我总结这段内容</source><value>For example: summarize this text</value></string>
+  <string><source>侧边栏</source><value>Sidebar</value></string>
+  <string><source>侧边栏、聊天和默认模型</source><value>Sidebar, chat and default model</value></string>
+  <string><source>侧边栏亚克力透明度（0-1，数值越高越透明）</source><value>Sidebar acrylic transparency (0–1; higher is more transparent)</value></string>
+  <string><source>侧边栏整体滚动</source><value>Unified sidebar scrolling</value></string>
+  <string><source>侧边栏菜单字体</source><value>Sidebar text size</value></string>
+  <string><source>侧边栏菜单字体大小</source><value>Sidebar menu text size</value></string>
+  <string><source>侧边栏透明效果</source><value>Sidebar transparency</value></string>
+  <string><source>侧边栏透明效果（Windows 10 1809+）</source><value>Sidebar transparency (Windows 10 1809+)</value></string>
+  <string><source>俄语</source><value>Russian</value></string>
+  <string><source>保存</source><value>Save</value></string>
+  <string><source>保存 API</source><value>Save API</value></string>
+  <string><source>保存个性化设置失败。</source><value>Could not save personalization settings.</value></string>
+  <string><source>保存临时签名服务器</source><value>Save temporary signing server</value></string>
+  <string><source>保存图片到设备</source><value>Save image to device</value></string>
+  <string><source>保存型临时对话</source><value>Saved temporary chat</value></string>
+  <string><source>保存失败</source><value>Save failed</value></string>
+  <string><source>保存成功</source><value>Saved</value></string>
+  <string><source>保存文件夹名称</source><value>Save folder name</value></string>
+  <string><source>保存服务器地址</source><value>Save server URL</value></string>
+  <string><source>保持当前线路</source><value>Keep current route</value></string>
+  <string><source>保留划词、翻译和系统托盘（默认）</source><value>Keep selection tools, translation and the system tray (default)</value></string>
+  <string><source>修改失败</source><value>Change failed</value></string>
+  <string><source>修改对话名称</source><value>Rename conversation</value></string>
+  <string><source>修改应用设置：</source><value>Change app settings:</value></string>
+  <string><source>修改文件：</source><value>Modify file:</value></string>
+  <string><source>修改用户名</source><value>Change username</value></string>
+  <string><source>停用</source><value>Disable</value></string>
+  <string><source>允许 Web 授权执行</source><value>Allow Web-approved execution</value></string>
+  <string><source>允许同账号 Web 授权远程执行</source><value>Allow remote execution approved by Web on the same account</value></string>
+  <string><source>允许本次</source><value>Allow once</value></string>
+  <string><source>兑换 </source><value>Redeem </value></string>
+  <string><source>兑换失败</source><value>Redemption failed</value></string>
+  <string><source>兑换成功</source><value>Redeemed</value></string>
+  <string><source>共 {0} 个技能：内置 {1} 个，第三方 {2} 个；已启用 {3} 个</source><value>{0} skills: {1} built-in, {2} third-party; {3} enabled</value></string>
+  <string><source>关</source><value>Off</value></string>
+  <string><source>关于</source><value>About</value></string>
+  <string><source>关闭</source><value>Close</value></string>
+  <string><source>关闭主窗口后</source><value>When the main window closes</value></string>
+  <string><source>关闭后宠物完全隐藏；重新开启后立即恢复显示。</source><value>Turning this off hides the pet completely. Turning it on makes the pet visible immediately.</value></string>
+  <string><source>其他模型</source><value>Other models</value></string>
+  <string><source>内存中的请求诊断已清空；不影响聊天和已有本地诊断日志。</source><value>In-memory request diagnostics cleared. Chats and existing diagnostic logs are unchanged.</value></string>
+  <string><source>内置</source><value>Built-in</value></string>
+  <string><source>内置技能</source><value>Built-in skills</value></string>
+  <string><source>内置技能不能删除，只能停用</source><value>Built-in skills cannot be deleted; disable them instead.</value></string>
+  <string><source>内置技能在安装包内，无法移动</source><value>Built-in skills are packaged with the app and cannot be moved.</value></string>
+  <string><source>内置技能随应用提供，只能停用。</source><value>Built-in skills are included with the app and can only be disabled.</value></string>
+  <string><source>内置技能（{0}/{1} 已启用 · 只读）</source><value>Built-in skills ({0}/{1} enabled · Read-only)</value></string>
+  <string><source>内联式重命名，适合短名称文件夹</source><value>Rename inline (best for short folder names)</value></string>
+  <string><source>写入图片数据</source><value>Write image data</value></string>
+  <string><source>写入失败: </source><value>Write failed: </value></string>
+  <string><source>写入失败：</source><value>Write failed:</value></string>
+  <string><source>写入失败：当前环境不支持提权写入。请使用官方模型对话（create_artifact / run_command）操作受保护位置。</source><value>Write failed: elevated writes are not supported here. Use an official model conversation (create_artifact / run_command) for protected locations.</value></string>
+  <string><source>写入已被取消。</source><value>The write was canceled.</value></string>
+  <string><source>写入技能目录失败</source><value>Could not write to the skills directory</value></string>
+  <string><source>写入文件</source><value>Write file</value></string>
+  <string><source>写入文件数据</source><value>Write file data</value></string>
+  <string><source>写入文件：</source><value>Write file:</value></string>
+  <string><source>写入文档失败: </source><value>Could not write document: </value></string>
+  <string><source>凭据已到期；暂停操作，等待 helper 后台续期原设备身份</source><value>Credentials expired. Operations are paused while Helper renews the original device identity in the background.</value></string>
+  <string><source>分享对话</source><value>Share conversation</value></string>
+  <string><source>分享已创建</source><value>Share created</value></string>
+  <string><source>分享已过期、撤销或暂时无法读取。</source><value>This share expired, was revoked or is temporarily unavailable.</value></string>
+  <string><source>分享操作未完成</source><value>Sharing incomplete</value></string>
+  <string><source>分享操作未成功，请检查登录状态后重试。</source><value>Sharing failed. Check your sign-in status and try again.</value></string>
+  <string><source>分享来源不是当前服务器或 RAI 官方站点，请在浏览器核实来源后打开。</source><value>This share is not from the current server or an official RAI site. Verify its source in your browser first.</value></string>
+  <string><source>分享的对话</source><value>Shared conversation</value></string>
+  <string><source>分享链接</source><value>Share link</value></string>
+  <string><source>分享链接格式不正确。</source><value>Invalid share link format.</value></string>
+  <string><source>分享需要安全的 HTTPS 服务器地址。</source><value>Sharing requires a secure HTTPS server URL.</value></string>
+  <string><source>切换后将退出当前账号并清除本机保存的聊天列表，以保护你的账号和聊天隐私。</source><value>Switching signs you out and clears the locally saved conversation list to protect your account and chat privacy.</value></string>
+  <string><source>切换失败</source><value>Switch failed</value></string>
+  <string><source>切换并退出登录</source><value>Switch and sign out</value></string>
+  <string><source>切换服务器</source><value>Switch server</value></string>
+  <string><source>切换服务器失败</source><value>Could not switch server</value></string>
+  <string><source>划词功能设置失败</source><value>Could not configure selection tools</value></string>
+  <string><source>划词功能设置失败：</source><value>Could not configure selection tools:</value></string>
+  <string><source>划词翻译</source><value>Selection translation</value></string>
+  <string><source>划词解释</source><value>Selection explanation</value></string>
+  <string><source>划词钩子未在运行。请完全关闭 CX RAI（包括托盘里的 CXRAIHelper 进程）后重新打开，再试一次。</source><value>The selection hook is not running. Fully exit CX RAI, including CXRAIHelper in the system tray, then reopen the app and try again.</value></string>
+  <string><source>创建</source><value>Create</value></string>
+  <string><source>创建与修改 Word 文档，支持标题、列表、表格与局部替换。</source><value>Create and edit Word documents with headings, lists, tables and targeted replacements.</value></string>
+  <string><source>创建分享</source><value>Create share</value></string>
+  <string><source>创建失败</source><value>Creation failed</value></string>
+  <string><source>创建对话失败</source><value>Could not create conversation</value></string>
+  <string><source>创建工作区文件：</source><value>Create workspace file:</value></string>
+  <string><source>创建开机自启任务失败（错误码 </source><value>Could not create startup task (error </value></string>
+  <string><source>创建开机自启任务失败：</source><value>Could not create startup task:</value></string>
+  <string><source>创建文件夹</source><value>Create folder</value></string>
+  <string><source>创建文件夹失败: </source><value>Could not create folder: </value></string>
+  <string><source>删除</source><value>Delete</value></string>
+  <string><source>删除 API</source><value>Delete API</value></string>
+  <string><source>删除“</source><value>Delete “</value></string>
+  <string><source>删除失败</source><value>Deletion failed</value></string>
+  <string><source>删除失败: </source><value>Deletion failed: </value></string>
+  <string><source>删除对话</source><value>Delete conversation</value></string>
+  <string><source>删除技能</source><value>Delete skill</value></string>
+  <string><source>删除技能失败</source><value>Could not delete skill</value></string>
+  <string><source>删除文件夹</source><value>Delete folder</value></string>
+  <string><source>删除文件夹失败: </source><value>Could not delete folder: </value></string>
+  <string><source>删除文件：</source><value>Delete file:</value></string>
+  <string><source>删除文件？</source><value>Delete file?</value></string>
+  <string><source>删除消息</source><value>Delete message</value></string>
+  <string><source>删除消息失败</source><value>Could not delete message</value></string>
+  <string><source>删除记忆</source><value>Delete memory</value></string>
+  <string><source>删除记忆失败</source><value>Could not delete memory</value></string>
+  <string><source>刷新</source><value>Refresh</value></string>
+  <string><source>刷新对话列表与当前对话</source><value>Refresh conversation list and current conversation</value></string>
+  <string><source>刷新接口返回了不完整的登录信息。</source><value>The refresh endpoint returned incomplete sign-in information.</value></string>
+  <string><source>刷新登录会话时发生网络或服务异常，请检查网络后重试。</source><value>Could not refresh your session due to a network or server error. Check your connection and try again.</value></string>
+  <string><source>刷新登录状态时发生未知错误，请检查网络后重试。</source><value>An unexpected error occurred while refreshing sign-in status. Check your connection and try again.</value></string>
+  <string><source>刷新登录设备</source><value>Refresh signed-in devices</value></string>
+  <string><source>剪贴板中没有可添加的文件或图片。</source><value>No file or image is available on the clipboard.</value></string>
+  <string><source>剪贴板中的图片</source><value>Clipboard image</value></string>
+  <string><source>功能</source><value>Features</value></string>
+  <string><source>功能在移动端不可用</source><value>This feature is unavailable on mobile</value></string>
+  <string><source>加载中...</source><value>Loading...</value></string>
+  <string><source>加载图片</source><value>Load image</value></string>
+  <string><source>加载更多</source><value>Load more</value></string>
+  <string><source>加载记忆失败</source><value>Could not load memories</value></string>
+  <string><source>动态效果</source><value>Animation</value></string>
+  <string><source>历史会话</source><value>Conversation history</value></string>
+  <string><source>历史消息数量</source><value>History message limit</value></string>
+  <string><source>压缩上下文</source><value>Compress context</value></string>
+  <string><source>压缩包内未找到 </source><value>The archive does not contain </value></string>
+  <string><source>压缩包无法解析</source><value>Could not read the archive</value></string>
+  <string><source>去Fast申请一个</source><value>Get a key from Fast</value></string>
+  <string><source>双因素认证</source><value>Two-factor authentication</value></string>
+  <string><source>双因素验证失败</source><value>Two-factor verification failed</value></string>
+  <string><source>双因素验证异常: {0}</source><value>Two-factor verification error: {0}</value></string>
+  <string><source>发送</source><value>Send</value></string>
+  <string><source>发送回答</source><value>Send answers</value></string>
+  <string><source>发送失败：网络请求未能完成。请检查网络后手动重试。</source><value>Send failed: the network request did not complete. Check your connection and retry manually.</value></string>
+  <string><source>发送给 RAI</source><value>Send to RAI</value></string>
+  <string><source>取 消</source><value>Cancel</value></string>
+  <string><source>取消</source><value>Cancel</value></string>
+  <string><source>取消全部已选技能</source><value>Clear all selected skills</value></string>
+  <string><source>取消导入</source><value>Cancel import</value></string>
+  <string><source>取消引用</source><value>Remove quote</value></string>
+  <string><source>取消新建文件夹</source><value>Cancel new folder</value></string>
+  <string><source>取消置顶</source><value>Unpin</value></string>
+  <string><source>取消该技能</source><value>Remove this skill</value></string>
+  <string><source>取消重命名</source><value>Cancel rename</value></string>
+  <string><source>另存为</source><value>Save as</value></string>
+  <string><source>另存为…</source><value>Save as…</value></string>
+  <string><source>另存为失败</source><value>Save as failed</value></string>
+  <string><source>只有第三方技能可以调整顺序</source><value>Only third-party skills can be reordered.</value></string>
+  <string><source>只读快照 · 不会自动导入或执行任何工具</source><value>Read-only snapshot · No automatic import or tool execution</value></string>
+  <string><source>可靠的提供商：</source><value>Trusted provider:</value></string>
+  <string><source>同时检查 GitHub 和 OneDrive，按版本号选择最新包。桌面端后台下载并验证签名，在关闭窗口或托盘退出时安装；生成中、独立窗口或远程服务仍在使用时延后。退出触发的更新不会重新打开窗口。手机由系统确认安装。</source><value>Check GitHub and OneDrive and choose the newest package by version. On desktop, download and verify its signature in the background, then install when the window or tray exits. Installation waits while generation, separate windows or remote services are active. Exit-triggered updates do not reopen the app. Mobile installation requires system confirmation.</value></string>
+  <string><source>名称不能为空</source><value>Name cannot be empty</value></string>
+  <string><source>名称过长（上限 60 字符）</source><value>Name is too long (maximum 60 characters)</value></string>
+  <string><source>后台续期暂不可用；等待验证原设备身份</source><value>Background renewal is unavailable. Waiting to verify the original device identity.</value></string>
+  <string><source>后台续期未完成；保留原设备许可，等待 helper 重试</source><value>Background renewal is incomplete. The original device permission is preserved while Helper retries.</value></string>
+  <string><source>向 Word/PPT 文档插入图片：
+文档 </source><value>Insert an image into a Word/PowerPoint document:
+Document </value></string>
+  <string><source>向自定义 API 请求流式 usage（include_usage）</source><value>Request streaming usage from custom APIs (include_usage)</value></string>
+  <string><source>启动恢复会话失败，请手动登录。</source><value>Could not restore your session at startup. Sign in manually.</value></string>
+  <string><source>启动时打开</source><value>Open on startup</value></string>
+  <string><source>启动时打开的位置</source><value>Startup destination</value></string>
+  <string><source>启用</source><value>Enable</value></string>
+  <string><source>启用 Windows 11 云母效果</source><value>Enable Windows 11 Mica</value></string>
+  <string><source>启用 Windows 11 视觉效果</source><value>Enable Windows 11 visual effects</value></string>
+  <string><source>启用桌面宠物</source><value>Enable desktop pet</value></string>
+  <string><source>启用自动登录（下次启动时自动登录已保存的账号）</source><value>Sign in automatically on the next launch using saved credentials</value></string>
+  <string><source>启用长期记忆</source><value>Enable long-term memory</value></string>
+  <string><source>命令不能为空。</source><value>Command cannot be empty.</value></string>
+  <string><source>命令执行超时（</source><value>Command timed out (</value></string>
+  <string><source>命令执行通道返回了无法解析的结果。</source><value>The command channel returned an unreadable result.</value></string>
+  <string><source>四个官方模型均支持视觉；上下文统一 256k（包含输入、输出与安全余量），长历史由服务端自动摘要压缩，原始历史仍然保留。</source><value>All four official models support vision and a 256k context window (input, output and safety margin included). Long histories are summarized automatically on the server; original history is preserved.</value></string>
+  <string><source>回复、未读提醒和下载通知</source><value>Replies, unread indicators and download notifications</value></string>
+  <string><source>回复通知（系统）</source><value>Reply notifications (Windows)</value></string>
+  <string><source>回车发送消息</source><value>Enter to send</value></string>
+  <string><source>图片</source><value>Image</value></string>
+  <string><source>图片下载完成通知</source><value>Image download notifications</value></string>
+  <string><source>图片保存失败</source><value>Could not save image</value></string>
+  <string><source>图片地址不能为空</source><value>Image URL cannot be empty</value></string>
+  <string><source>图片已下载</source><value>Image downloaded</value></string>
+  <string><source>图片文字识别</source><value>Image text recognition</value></string>
+  <string><source>图片无法预览，仍可保存</source><value>Preview unavailable; you can still save the image</value></string>
+  <string><source>图片缓存</source><value>Image cache</value></string>
+  <string><source>图片缓存已清除</source><value>Image cache cleared</value></string>
+  <string><source>图片背景在侧边栏显示</source><value>Show image background in sidebar</value></string>
+  <string><source>图片背景在标题栏显示</source><value>Show image background in top bar</value></string>
+  <string><source>图片超过 20 MB，无法在此设备上加载。</source><value>The image exceeds 20 MB and cannot be loaded on this device.</value></string>
+  <string><source>图片超过 8 MB，无法在此设备上导出到 CRF。</source><value>The image exceeds 8 MB and cannot be exported to CRF on this device.</value></string>
+  <string><source>图片超过 8 MB，无法导出到 CRF。</source><value>The image exceeds 8 MB and cannot be exported to CRF.</value></string>
+  <string><source>圆角</source><value>Rounded</value></string>
+  <string><source>在以下区域显示背景图片</source><value>Show the background image in</value></string>
+  <string><source>在任何可以选择文本的地方选中文字，即可弹出浮动操作条，一键解释或翻译。使用时请保持 CX RAI 在后台运行。</source><value>Select text in any app to show a floating toolbar for explanation or translation. Keep CX RAI running in the background.</value></string>
+  <string><source>在划词操作条中显示『翻译』按钮，将选中的内容翻译为简体中文（原文已是中文时翻译为英文）。</source><value>Show Translate in the selection toolbar. Translate selected text into Simplified Chinese, or into English if the source is already Chinese.</value></string>
+  <string><source>在划词操作条中显示『解释』按钮，解释选中的内容。</source><value>Show Explain in the selection toolbar to explain selected text.</value></string>
+  <string><source>在弹出的窗口中点击“更新”按钮以更新至CX RAI v {0}.appxbundle（文件名：{1}）</source><value>Click Update in the system dialog to install CX RAI v{0}.appxbundle (filename: {1}).</value></string>
+  <string><source>在独立窗口打开</source><value>Open in separate window</value></string>
+  <string><source>在线 · 远程执行由 Web 授权；PC 可随时关闭</source><value>Online · Remote execution is approved on Web; disable anytime on this PC</value></string>
+  <string><source>在线；连接与每次操作都需要本机确认</source><value>Online · Connections and every operation require approval on this PC</value></string>
+  <string><source>在资源管理器中打开</source><value>Show in File Explorer</value></string>
+  <string><source>在页面背景上显示 Windows 11 云母效果。</source><value>Show Windows 11 Mica behind pages.</value></string>
+  <string><source>地址无效</source><value>Invalid URL</value></string>
+  <string><source>基线提示词内容缓存</source><value>Baseline prompt content cache</value></string>
+  <string><source>基线提示词最近校验时间</source><value>Last baseline prompt verification</value></string>
+  <string><source>基线提示词校验状态</source><value>Baseline prompt verification status</value></string>
+  <string><source>基线提示词版本（commit）</source><value>Baseline prompt revision (commit)</value></string>
+  <string><source>处理 XLSX/CSV 表格：公式、图表与数据核对。</source><value>Work with XLSX/CSV spreadsheets: formulas, charts and data validation.</value></string>
+  <string><source>处理中</source><value>In progress</value></string>
+  <string><source>处理分享的文件时发生错误，请重试。</source><value>Could not process the shared file. Try again.</value></string>
+  <string><source>处理划词请求失败：</source><value>Could not process selection request:</value></string>
+  <string><source>备份中包含不支持的本地设置类型。</source><value>The backup contains an unsupported local setting type.</value></string>
+  <string><source>备份中包含无效的自定义 API 配置。</source><value>The backup contains an invalid custom API configuration.</value></string>
+  <string><source>备份中包含重复的自定义 API 配置。</source><value>The backup contains duplicate custom API configurations.</value></string>
+  <string><source>备份文件为空。</source><value>The backup file is empty.</value></string>
+  <string><source>备份文件格式无效或已损坏。</source><value>The backup format is invalid or corrupted.</value></string>
+  <string><source>复制</source><value>Copy</value></string>
+  <string><source>复制文件：</source><value>Copy file:</value></string>
+  <string><source>复制消息</source><value>Copy message</value></string>
+  <string><source>复制选择区域</source><value>Copy selection</value></string>
+  <string><source>复制链接</source><value>Copy link</value></string>
+  <string><source>外部目录</source><value>External directory</value></string>
+  <string><source>大</source><value>Large</value></string>
+  <string><source>失效</source><value>Expired</value></string>
+  <string><source>失败</source><value>Failed</value></string>
+  <string><source>头像、登录和自动登录</source><value>Avatar, sign-in and automatic sign-in</value></string>
+  <string><source>头像上传失败</source><value>Avatar upload failed</value></string>
+  <string><source>头像上传失败: {0}</source><value>Avatar upload failed: {0}</value></string>
+  <string><source>头像上传失败（HTTP </source><value>Avatar upload failed (HTTP </value></string>
+  <string><source>头像图片大小必须在 5 MB 以内</source><value>Avatar images must be no larger than 5 MB</value></string>
+  <string><source>头像地址</source><value>Avatar URL</value></string>
+  <string><source>头像将居中裁剪为方形</source><value>The avatar is cropped to a centered square</value></string>
+  <string><source>头像已更新</source><value>Avatar updated</value></string>
+  <string><source>始终以管理员模式运行辅助程序</source><value>Always run Helper as administrator</value></string>
+  <string><source>始终允许</source><value>Always allow</value></string>
+  <string><source>始终置顶</source><value>Always on top</value></string>
+  <string><source>安全</source><value>Safe</value></string>
+  <string><source>安全码 </source><value>Security code </value></string>
+  <string><source>安全记住密码</source><value>Remember password securely</value></string>
+  <string><source>安装</source><value>Install</value></string>
+  <string><source>安装、导入与管理 Skill 扩展</source><value>Install, import and manage skill extensions</value></string>
+  <string><source>安装后无法读回 description</source><value>Could not read the description after installation</value></string>
+  <string><source>安装后未找到 </source><value>Not found after installation: </value></string>
+  <string><source>安装失败</source><value>Installation failed</value></string>
+  <string><source>安装或导入技能</source><value>Install or import skills</value></string>
+  <string><source>完成</source><value>Done</value></string>
+  <string><source>完整历史</source><value>Full history</value></string>
+  <string><source>完整命令预览</source><value>Full command preview</value></string>
+  <string><source>宠物大小</source><value>Pet size</value></string>
+  <string><source>客户端请求 ID：</source><value>Client request ID:</value></string>
+  <string><source>密码</source><value>Password</value></string>
+  <string><source>对话</source><value>Conversation</value></string>
+  <string><source>对话内容保存本地</source><value>Save conversations locally</value></string>
+  <string><source>对话分类</source><value>Conversations section</value></string>
+  <string><source>对话名称不能为空。</source><value>Conversation name cannot be empty.</value></string>
+  <string><source>对话已从服务器导出为 CRF 文件，已包含官方签名。
+
+可在 </source><value>The conversation was exported from the server as a signed CRF file.
+
+Verify it at </value></string>
+  <string><source>对话已从服务器导出为 JSON 文件，已包含官方签名。
+
+可在 </source><value>The conversation was exported from the server as a signed JSON file.
+
+Verify it at </value></string>
+  <string><source>对话已保存为 UTF-8 编码的 CRF 文件。</source><value>Conversation saved as a UTF-8 CRF file.</value></string>
+  <string><source>对话已保存为 UTF-8 编码的 JSON 文件。</source><value>Conversation saved as a UTF-8 JSON file.</value></string>
+  <string><source>对话已导入到第三方模型对话。</source><value>Conversation imported into third-party model chats.</value></string>
+  <string><source>对话选项</source><value>Conversation options</value></string>
+  <string><source>导入 CRF 对话</source><value>Import CRF conversation</value></string>
+  <string><source>导入 CRF 文件</source><value>Import CRF file</value></string>
+  <string><source>导入 CX RAI 的 CRF 文件，系统会自动检测对话类型，并恢复其中的用户问题和 AI 回复。</source><value>Import a CX RAI CRF file. The conversation type is detected automatically, restoring user messages and AI replies.</value></string>
+  <string><source>导入会覆盖当前自定义 API 和备份中包含的本地设置。导入文件可能包含 API Key，请确认文件来源可信。</source><value>Importing replaces current custom APIs and the local settings included in the backup. The file may contain API keys; verify that its source is trustworthy.</value></string>
+  <string><source>导入失败</source><value>Import failed</value></string>
+  <string><source>导入已取消</source><value>Import canceled</value></string>
+  <string><source>导入成功</source><value>Imported</value></string>
+  <string><source>导入的官方对话</source><value>Imported official conversation</value></string>
+  <string><source>导入第三方模型对话</source><value>Import into third-party model chats</value></string>
+  <string><source>导入自定义 API</source><value>Import custom API</value></string>
+  <string><source>导入至第三方 AI</source><value>Import as third-party AI chat</value></string>
+  <string><source>导入设置</source><value>Import settings</value></string>
+  <string><source>导入过程中账户或服务器已改变，未完成导入，请切回原账户后重试。</source><value>The account or server changed during import. Import was not completed; switch back to the original account and retry.</value></string>
+  <string><source>导出 JSON</source><value>Export JSON</value></string>
+  <string><source>导出为 CRF</source><value>Export as CRF</value></string>
+  <string><source>导出可验证对话</source><value>Export verifiable conversation</value></string>
+  <string><source>导出失败</source><value>Export failed</value></string>
+  <string><source>导出成功</source><value>Exported</value></string>
+  <string><source>导出或导入自定义 API 和本地应用设置。备份文件包含 API Key，请务必妥善保存，谨防 API Key 泄露。</source><value>Export or import custom APIs and local app settings. Backups contain API keys. Keep them secure to prevent key exposure.</value></string>
+  <string><source>导出最近的脱敏事件、请求编号、耗时和流式统计。不含密钥、聊天正文、文件名或账号信息；只保存到你选择的位置，不会自动上传。</source><value>Export recent redacted events, request IDs, timings and streaming statistics. No keys, chat content, filenames or account details are included. Logs are saved only where you choose and are never uploaded automatically.</value></string>
+  <string><source>导出未完成，请重新选择保存位置。</source><value>Export incomplete. Choose a save location again.</value></string>
+  <string><source>导出的 TXT 文件包含所有自定义 API Key 和本地设置。请务必妥善保存文件，谨防 API Key 泄露。</source><value>The exported TXT file contains all custom API keys and local settings. Store it securely to prevent key exposure.</value></string>
+  <string><source>导出设置</source><value>Export settings</value></string>
+  <string><source>导出诊断日志</source><value>Export diagnostic logs</value></string>
+  <string><source>导航异常: {0}</source><value>Navigation error: {0}</value></string>
+  <string><source>将从本机删除「</source><value>This will delete “</value></string>
+  <string><source>将使用 </source><value>Will use </value></string>
+  <string><source>将删除客户端缓存的联网搜索图片和生成图片。已保存到其他位置的下载图片不会受影响。</source><value>Delete cached search images and generated images. Images saved to other locations are unaffected.</value></string>
+  <string><source>将删除本机保存的所有第三方模型对话。此操作不会访问 RAI 服务器。</source><value>Delete all third-party model conversations stored on this device. This does not access the RAI server.</value></string>
+  <string><source>将删除本机缓存的历史对话消息，不会删除服务器上的对话。</source><value>Delete locally cached conversation messages. Conversations on the server are not deleted.</value></string>
+  <string><source>将在后台检查 RAI 更新服务器、GitHub 和 OneDrive，自动选择最新版本。</source><value>The RAI server, GitHub and OneDrive will be checked in the background for the newest version.</value></string>
+  <string><source>将文件添加到 CX RAI 新对话</source><value>Add files to a new CX RAI conversation</value></string>
+  <string><source>将生成有效期 7 天的公开只读快照，持有链接的人均可查看用户问题与 RAI 正文。不会分享思考、工具记录、系统提示词或附件文件，但正文可能仍包含个人信息，请先检查。创建新链接会替换旧链接。</source><value>Create a public read-only snapshot valid for 7 days. Anyone with the link can view user questions and RAI's reply text. Reasoning, tool records, system prompts and attachment files are excluded, but reply text may contain personal information; review it first. A new link replaces the previous one.</value></string>
+  <string><source>小</source><value>Small</value></string>
+  <string><source>尚未保存长期记忆。</source><value>No long-term memories saved yet.</value></string>
+  <string><source>尚未安装第三方技能。可用上方的方式安装或导入。</source><value>No third-party skills installed. Install or import one above.</value></string>
+  <string><source>展开</source><value>Expand</value></string>
+  <string><source>展开文件夹</source><value>Expand folder</value></string>
+  <string><source>工作目录中找不到文件：</source><value>File not found in working folder:</value></string>
+  <string><source>工具操作</source><value>Tool operation</value></string>
+  <string><source>已与网页版会员状态同步。</source><value>Membership synced with RAI Web.</value></string>
+  <string><source>已交给系统打开</source><value>Opened with the system app</value></string>
+  <string><source>已保存</source><value>Saved</value></string>
+  <string><source>已保存到你选择的本地文件，未上传。</source><value>Saved to the local file you selected. Nothing was uploaded.</value></string>
+  <string><source>已保存，可在模型选择器中使用。</source><value>Saved. Available in the model selector.</value></string>
+  <string><source>已停止</source><value>Stopped</value></string>
+  <string><source>已停用</source><value>Disabled</value></string>
+  <string><source>已关闭自动压缩上下文</source><value>Automatic context compression disabled</value></string>
+  <string><source>已关闭；需要本机重新启用。网络不可达时服务器最迟 45 秒租约到期</source><value>Disabled. Enable again on this PC to reconnect. If offline, the server lease expires within 45 seconds.</value></string>
+  <string><source>已写入 </source><value>Written </value></string>
+  <string><source>已切换到：</source><value>Switched to:</value></string>
+  <string><source>已切换线路：</source><value>Route changed:</value></string>
+  <string><source>已创建文件夹：</source><value>Folder created:</value></string>
+  <string><source>已删除 API。</source><value>API deleted.</value></string>
+  <string><source>已删除文件夹 </source><value>Folder deleted: </value></string>
+  <string><source>已删除文件：</source><value>File deleted:</value></string>
+  <string><source>已取消</source><value>Canceled</value></string>
+  <string><source>已取消导出。</source><value>Export canceled.</value></string>
+  <string><source>已取消导出，未上传任何日志。</source><value>Export canceled. No logs were uploaded.</value></string>
+  <string><source>已取消技能：</source><value>Skill removed:</value></string>
+  <string><source>已同步到服务器。</source><value>Synced to the server.</value></string>
+  <string><source>已启用</source><value>Enabled</value></string>
+  <string><source>已安装「</source><value>Installed “</value></string>
+  <string><source>已安装技能</source><value>Installed skills</value></string>
+  <string><source>已完成</source><value>Completed</value></string>
+  <string><source>已导入「</source><value>Imported “</value></string>
+  <string><source>已导入的 API</source><value>Imported APIs</value></string>
+  <string><source>已展开，点击收起</source><value>Expanded; click to collapse</value></string>
+  <string><source>已开启自动压缩上下文</source><value>Automatic context compression enabled</value></string>
+  <string><source>已恢复自动择优</source><value>Automatic route selection restored</value></string>
+  <string><source>已拒绝</source><value>Denied</value></string>
+  <string><source>已撤销</source><value>Revoked</value></string>
+  <string><source>已撤销分享</source><value>Share revoked</value></string>
+  <string><source>已收起，点击展开</source><value>Collapsed; click to expand</value></string>
+  <string><source>已显示的联网搜索图片和生成图片会保存在本机，以便再次查看和保存时无需重复下载。</source><value>Viewed online search images and generated images are cached locally so they do not need downloading again for viewing or saving.</value></string>
+  <string><source>已更新登录设备列表。</source><value>Signed-in device list updated.</value></string>
+  <string><source>已查看的历史对话消息会保存在本机，以便再次打开时无需重复加载。</source><value>Viewed conversation history is cached locally so it opens without reloading.</value></string>
+  <string><source>已标记为良好回复</source><value>Marked as a good reply</value></string>
+  <string><source>已标记为较差回复</source><value>Marked as a poor reply</value></string>
+  <string><source>已清除 </source><value>Cleared </value></string>
+  <string><source>已用 </source><value>Used </value></string>
+  <string><source>已移动技能</source><value>Skill moved</value></string>
+  <string><source>已移动：</source><value>Moved:</value></string>
+  <string><source>已结束</source><value>Ended</value></string>
+  <string><source>已自动切换线路</source><value>Route switched automatically</value></string>
+  <string><source>已解析本机固定目录；等待 Web 逐次或持续授权</source><value>Fixed local directory resolved; waiting for one-time or ongoing Web approval</value></string>
+  <string><source>已选择技能：</source><value>Selected skills:</value></string>
+  <string><source>已选择，完成全部问题后点击发送回答。</source><value>Selected. Complete every question, then click Send answers.</value></string>
+  <string><source>常驻模式会保留后台处理服务；点击系统托盘图标可重新打开主窗口。托盘中的“退出”始终结束应用和辅助程序。</source><value>Resident mode keeps background services running. Click the tray icon to reopen the main window. Exit in the tray always closes the app and Helper.</value></string>
+  <string><source>应用会从可用线路中选择延迟最优的一条自动切换（空闲时执行，5 分钟内最多一次，切换失败自动回退）。也可以在这里手动指定线路。</source><value>The app automatically chooses the lowest-latency route when idle, at most once every 5 minutes, and rolls back if switching fails. You can also select a route manually here.</value></string>
+  <string><source>应用内</source><value>In-app</value></string>
+  <string><source>应用设置</source><value>App settings</value></string>
+  <string><source>应用运行期间收到回复时显示 Windows 通知</source><value>Show Windows notifications when replies arrive while the app is running</value></string>
+  <string><source>开</source><value>On</value></string>
+  <string><source>开发者请求诊断（本地元数据）</source><value>Developer request diagnostics (local metadata)</value></string>
+  <string><source>开发者选项</source><value>Developer options</value></string>
+  <string><source>开启</source><value>On</value></string>
+  <string><source>开启后仅在本次运行内保留最近 40 条模型请求的诊断元数据，关闭即清空。不会保存消息正文、密钥、完整 URL 或自动上传。输入/输出及缓存用量只显示接口实际上报的数据；未提供不等于 0。</source><value>Keep metadata for the most recent 40 model requests in memory during this run only. Disabling clears it. Message text, keys and full URLs are not stored, and nothing uploads automatically. Input, output and cache usage show only data reported by the API; missing does not mean zero.</value></string>
+  <string><source>开启后侧边栏使用 Windows 10 亚克力透明效果。</source><value>Use Windows 10 acrylic transparency in the sidebar.</value></string>
+  <string><source>开启后，RAI 会自动记住稳定的个人信息和偏好。</source><value>RAI remembers stable personal information and preferences automatically when enabled.</value></string>
+  <string><source>开启后，双因素验证使用兼容输入界面，Markdown 删除线按普通文本显示。</source><value>Use the compatible two-factor input interface and display Markdown strikethrough as plain text.</value></string>
+  <string><source>开启后，同账号 Web 可以逐次授权或持续授权，在此电脑执行文件操作和全信任命令；不再要求每次回电脑确认。全信任命令可操作整台电脑，不受工作目录沙箱限制，请仅在可信账号/设备上启用。
+优先使用原云对话的本机目录；从未绑定时使用下方默认目录。目录实际目标及身份固定；不可用或变化会拒绝。Web 会在授权前显示完整实际目录，不能传入路径切根。
+helper 仅保活/必要时唤醒 CX；不审批、不领取任务。授权加密保存在本 Windows 用户；关闭开关、退出 helper、注销或切换账号/服务器立即停止本机操作。Web 的持续授权直到撤销或该 Web 登录退出/失效。旧许可不会自动升级。
+默认目录：</source><value>When enabled, Web on the same account can grant one-time or ongoing approval for file operations and full-trust commands on this PC, without returning to the PC for each confirmation. Full-trust commands can access the entire PC and are not sandboxed to the working folder. Enable only for trusted accounts and devices.
+Use the cloud conversation's existing local folder when bound; otherwise use the default below. The resolved target and identity are fixed; changes or unavailable folders are rejected. Web shows the complete actual directory before approval and cannot provide a replacement root.
+Helper only keeps the connection alive or wakes CX RAI; it does not approve or claim tasks. Authorization is encrypted for this Windows user. Turning this off, exiting Helper, signing out or switching account/server stops local operations. Ongoing Web approval lasts until revoked or that Web session ends or expires. Existing permissions are not upgraded automatically.
+Default folder:</value></string>
+  <string><source>开启后，在资源管理器中打开 .crf 文件会直接导入为第三方模型本地对话。</source><value>Opening a .crf file in File Explorer imports it directly as a local third-party model conversation.</value></string>
+  <string><source>开启后，宠物窗口始终悬浮在其他窗口之上。</source><value>Keep the pet above other windows.</value></string>
+  <string><source>遵循 Windows 动画设置。关闭动效时，桌宠保留当前工作姿态。</source><value>Respects Windows animation settings. With motion off, your pet holds the pose for the current activity.</value></string>
+  <string><source>开启后，登录 Windows 时自动在后台运行 CX RAI 并常驻系统托盘；点击托盘图标即可打开窗口。不会弹窗，仅在需要管理员权限的操作时才会请求授权。</source><value>Run CX RAI in the background at Windows sign-in and keep its tray icon available. Click the icon to open the window. No window opens automatically; administrator approval is requested only when needed.</value></string>
+  <string><source>开启后，辅助程序以管理员权限运行：需要管理员权限的命令直接执行、不再逐个弹授权窗口。开启时会弹一次系统授权窗口，且开机自启将按最高权限启动（登录时同样只弹一次）。</source><value>Run Helper as administrator. Commands requiring elevation run without separate prompts. Enabling requests Windows approval once; startup uses elevated privileges and may request approval once at sign-in.</value></string>
+  <string><source>开启记忆后，RAI 会读取最近 10 条对话标题作为滚动短期记忆。</source><value>When memory is enabled, RAI uses the ten latest conversation titles as rolling short-term memory.</value></string>
+  <string><source>开启（优先于系统）</source><value>On (override system transparency)</value></string>
+  <string><source>开启（默认）</source><value>On (default)</value></string>
+  <string><source>开始更新</source><value>Start update</value></string>
+  <string><source>开机自启</source><value>Run at startup</value></string>
+  <string><source>开机自启、系统划词和桌面宠物</source><value>Startup, selection tools and desktop pet</value></string>
+  <string><source>开机自启设置失败</source><value>Could not configure startup</value></string>
+  <string><source>开机自启设置失败：</source><value>Could not configure startup:</value></string>
+  <string><source>引用 </source><value>Quote </value></string>
+  <string><source>引用 AI</source><value>Quote AI</value></string>
+  <string><source>引用 AI 选区</source><value>Quote AI selection</value></string>
+  <string><source>引用消息</source><value>Quote message</value></string>
+  <string><source>引用消息选区</source><value>Quote message selection</value></string>
+  <string><source>引用选择区域</source><value>Quote selection</value></string>
+  <string><source>弹窗式重命名，适合长名称文件夹</source><value>Rename in a dialog (best for long folder names)</value></string>
+  <string><source>强调色</source><value>Accent color</value></string>
+  <string><source>强调色 </source><value>Accent color </value></string>
+  <string><source>当前为更高档位</source><value>You already have a higher tier</value></string>
+  <string><source>当前会员: </source><value>Current membership: </value></string>
+  <string><source>当前到期: </source><value>Current expiration: </value></string>
+  <string><source>当前对话内该类型操作不再询问，自动处理</source><value>Do not ask again for this type of operation in the current conversation</value></string>
+  <string><source>当前对话已绑定本地电脑工作目录：</source><value>This conversation is linked to the local working folder:</value></string>
+  <string><source>当前对话没有可查询的标识。</source><value>The current conversation has no queryable ID.</value></string>
+  <string><source>当前对话消息较少，无需压缩</source><value>Too few messages to need compression</value></string>
+  <string><source>当前已是最新版本；已比较可用更新源。</source><value>You have the latest version; available update sources were compared.</value></string>
+  <string><source>当前服务器尚不支持分享，或该对话已删除。</source><value>This server does not support sharing yet, or the conversation was deleted.</value></string>
+  <string><source>当前消息已有附件。是否替换为新文件或图片？</source><value>This message already has an attachment. Replace it with the new file or image?</value></string>
+  <string><source>当前消息快照：长按或拖动文字精确选择，可跨消息和表格复制。</source><value>Current message snapshot: hold or drag to select text precisely, including across messages and tables.</value></string>
+  <string><source>当前点数</source><value>Current points</value></string>
+  <string><source>当前系统为 Windows 10 build 14393，已强制开启且无法关闭。</source><value>Windows 10 build 14393 requires this compatibility mode; it cannot be disabled.</value></string>
+  <string><source>当前线路不可达，候选 </source><value>Current route is unavailable; candidate </value></string>
+  <string><source>当前线路劣化（</source><value>Current route degraded (</value></string>
+  <string><source>当前线路：</source><value>Current route:</value></string>
+  <string><source>当前自定义 API 仅支持文本对话。请移除附件后重试。</source><value>This custom API currently supports text only. Remove the attachment and try again.</value></string>
+  <string><source>当前账号中未找到此云对话；请确认两端是同一账号。</source><value>This cloud conversation was not found in the current account. Confirm both devices use the same account.</value></string>
+  <string><source>待处理的分享会话 ID</source><value>Pending shared conversation ID</value></string>
+  <string><source>待处理的分享文件</source><value>Pending shared file</value></string>
+  <string><source>待处理的分享文件夹</source><value>Pending shared folder</value></string>
+  <string><source>德语</source><value>German</value></string>
+  <string><source>快速</source><value>Fast</value></string>
+  <string><source>快速研究</source><value>Quick research</value></string>
+  <string><source>忽略</source><value>Ignore</value></string>
+  <string><source>思考</source><value>Thinking</value></string>
+  <string><source>思考档位</source><value>Reasoning effort</value></string>
+  <string><source>思考档位（auto/low/medium/high/max；默认 max）</source><value>Reasoning effort (auto/low/medium/high/max; default max)</value></string>
+  <string><source>思考模式</source><value>Thinking mode</value></string>
+  <string><source>恢复失败</source><value>Restore failed</value></string>
+  <string><source>恢复失败；设备已停用，请检查登录、网络和目录权限后重新启用</source><value>Restore failed and the device was disabled. Check sign-in, connectivity and folder permissions before enabling again.</value></string>
+  <string><source>恢复系统强调色</source><value>Use system accent</value></string>
+  <string><source>恢复自动</source><value>Resume automatic</value></string>
+  <string><source>恢复自动择优失败，请检查网络后重试。</source><value>Could not restore automatic route selection. Check your connection and try again.</value></string>
+  <string><source>您的版本{0}.{1}.{2}.{3}服务器版本{4}</source><value>Your version: {0}.{1}.{2}.{3}; server version: {4}</value></string>
+  <string><source>意大利语</source><value>Italian</value></string>
+  <string><source>或</source><value>or</value></string>
+  <string><source>所有线路均不可达，保持当前线路</source><value>No routes are reachable. Keeping the current route.</value></string>
+  <string><source>所有设备已退出登录。</source><value>All devices signed out.</value></string>
+  <string><source>手动选择线路</source><value>Select route manually</value></string>
+  <string><source>手机/Web 请求操作电脑</source><value>Phone/Web requests an operation on this PC</value></string>
+  <string><source>手机/其他设备上的 RAI Web → 更多 → 连接 CX RAI。新启用须明确允许 Web 逐次或持续授权文件及全信任命令，不再逐次回电脑确认；脚本可操作整台电脑，并非目录沙箱。目录仅由本机解析，变化/不可用则拒绝。helper 只保活和必要时唤醒 CX。绿点在线、黄点验证/执行中、红点离线或需重启用。PC 关闭开关/退出 helper/注销可停止；Web 可撤销持续授权。旧许可仍本机逐次确认，关闭后重新明确启用才升级。默认关闭，不随账号同步。</source><value>On another device, open RAI Web &gt; More &gt; Connect CX RAI. Enabling explicitly permits one-time or ongoing Web approval for files and full-trust commands without confirming again on the PC. Scripts can access the whole PC; this is not a directory sandbox. Only this PC resolves folders; unavailable or changed targets are rejected. Helper only keeps the connection alive and wakes CX RAI when necessary. Green: online; amber: verifying/running; red: offline or must be enabled again. Disable on this PC, exit Helper or sign out to stop. Web can revoke ongoing approval. Old permissions retain per-operation PC confirmation until explicitly disabled and enabled again. Off by default; not synced across accounts.</value></string>
+  <string><source>手机已拒绝此次登录</source><value>The phone denied this sign-in</value></string>
+  <string><source>打包构建: Master Tea</source><value>Package build: Master Tea</value></string>
+  <string><source>打开 / 预览</source><value>Open / Preview</value></string>
+  <string><source>打开 CX RAI</source><value>Open CX RAI</value></string>
+  <string><source>打开保存位置</source><value>Open save location</value></string>
+  <string><source>打开设置</source><value>Open settings</value></string>
+  <string><source>执行 PowerShell 脚本：
+</source><value>Run PowerShell script:
+</value></string>
+  <string><source>执行命令</source><value>Run command</value></string>
+  <string><source>执行应用设置操作：</source><value>Run app settings operation:</value></string>
+  <string><source>扫码已失效、被拒绝或网络异常，请关闭后重试。</source><value>The QR code expired, was denied or encountered a network error. Close and try again.</value></string>
+  <string><source>扫码授权另一台设备登录</source><value>Scan to authorize another device to sign in</value></string>
+  <string><source>扫码授权请求未完成</source><value>QR authorization request incomplete</value></string>
+  <string><source>扫码登录</source><value>Sign in with QR code</value></string>
+  <string><source>扫码登录未完成，请检查网络后重新尝试。</source><value>QR sign-in incomplete. Check your connection and try again.</value></string>
+  <string><source>扫码登录请求未完成</source><value>QR sign-in request incomplete</value></string>
+  <string><source>找到这些网络图片：</source><value>Found these online images:</value></string>
+  <string><source>技能</source><value>Skills</value></string>
+  <string><source>技能不存在</source><value>Skill not found</value></string>
+  <string><source>技能位置</source><value>Skill location</value></string>
+  <string><source>技能位置：应用内目录 + </source><value>Skill location: app directory + </value></string>
+  <string><source>技能位置：应用内目录（LocalState\skills）</source><value>Skill location: App folder (LocalState\skills)</value></string>
+  <string><source>技能内容不是 UTF-8 文本</source><value>The skill is not UTF-8 text</value></string>
+  <string><source>技能内容为空</source><value>The skill is empty</value></string>
+  <string><source>技能内容无法解析</source><value>Could not parse the skill</value></string>
+  <string><source>技能内容过短（少于 </source><value>The skill is too short (fewer than </value></string>
+  <string><source>技能包过大，上限 2 MB</source><value>The skill package exceeds the 2 MB limit</value></string>
+  <string><source>技能已写入但未能登记，请检查 </source><value>The skill was saved but could not be registered. Check </value></string>
+  <string><source>技能已安装</source><value>Skill installed</value></string>
+  <string><source>技能已导入</source><value>Skill imported</value></string>
+  <string><source>技能正文 </source><value>Skill content: </value></string>
+  <string><source>技能目录不可用</source><value>The skills folder is unavailable</value></string>
+  <string><source>技能管理</source><value>Skill management</value></string>
+  <string><source>技能缺少 description 字段，无法登记</source><value>The skill has no description field and cannot be registered</value></string>
+  <string><source>技能默认全部可供 AI 按需调用，开启不等于立即加载。输入 @ 选择技能，会要求本条消息读取并使用；未使用的长正文不会自动发送。内置技能只读，第三方技能可安装和管理。</source><value>Enabled skills are available to AI on demand, not loaded immediately. Select a skill with @ to require its use for this message; unused skill content is not sent automatically. Built-in skills are read-only. Third-party skills can be installed and managed.</value></string>
+  <string><source>把 </source><value>Save </value></string>
+  <string><source>把附件保存到其他位置</source><value>Save attachment elsewhere</value></string>
+  <string><source>折叠此类目</source><value>Collapse section</value></string>
+  <string><source>拒绝</source><value>Deny</value></string>
+  <string><source>持续授权</source><value>Ongoing approval</value></string>
+  <string><source>指定技能（持续使用，直到取消）</source><value>Selected skills (used until removed)</value></string>
+  <string><source>按 Enter 发送消息</source><value>Press Enter to send</value></string>
+  <string><source>控制打开对话时显示的最近消息数量，以及每次发送给模型的上下文数量。完整历史仍会保存在本机和服务器。</source><value>Choose how many recent messages appear when opening a conversation and how much context is sent to the model. Full history remains saved locally and on the server.</value></string>
+  <string><source>推理过程</source><value>Reasoning</value></string>
+  <string><source>描述想生成的图片...</source><value>Describe the image you want to generate...</value></string>
+  <string><source>提权实例启动失败：</source><value>Could not start the elevated instance: </value></string>
+  <string><source>提权辅助进程不可用（CXRAIHelperAdmin.exe 缺失）。</source><value>The administrator helper is unavailable (CXRAIHelperAdmin.exe is missing).</value></string>
+  <string><source>提示</source><value>Notice</value></string>
+  <string><source>提问选项未完整生成，请重试本次回答。</source><value>Question options were not generated completely. Try generating this answer again.</value></string>
+  <string><source>搜索图片地址必须是 HTTP 或 HTTPS URL</source><value>Search image URLs must use HTTP or HTTPS</value></string>
+  <string><source>搜索对话</source><value>Search conversations</value></string>
+  <string><source>搜索文件名</source><value>Search filenames</value></string>
+  <string><source>搜索设置</source><value>Search settings</value></string>
+  <string><source>搜索资料</source><value>Search the web</value></string>
+  <string><source>撤销分享</source><value>Revoke share</value></string>
+  <string><source>撤销后，已发出的分享链接将无法查看。是否继续？</source><value>Revoking this share makes the existing link unavailable. Continue?</value></string>
+  <string><source>撤销更改</source><value>Undo changes</value></string>
+  <string><source>撤销链接</source><value>Revoke link</value></string>
+  <string><source>操作 ID：</source><value>Operation ID: </value></string>
+  <string><source>操作失败: </source><value>Operation failed: </value></string>
+  <string><source>操作应用设置：</source><value>Change app settings: </value></string>
+  <string><source>操作开机自启失败：</source><value>Could not change startup settings: </value></string>
+  <string><source>操作未完成，请检查网络和登录状态后重试。</source><value>The operation did not finish. Check your connection and sign-in status, then try again.</value></string>
+  <string><source>操作被撤销或账号已变更；不会自动重试</source><value>The operation was revoked or the account changed. It will not retry automatically.</value></string>
+  <string><source>操作超时（</source><value>Operation timed out (</value></string>
+  <string><source>支持 http(s) 直链（SKILL.md 或 .zip）、GitHub 仓库/文件地址，以及从本机导入 zip 或 md 文件。</source><value>Install from an HTTP(S) direct link (SKILL.md or .zip), a GitHub repository/file URL, or a local ZIP or Markdown file.</value></string>
+  <string><source>收起</source><value>Collapse</value></string>
+  <string><source>收起文件夹</source><value>Collapse folder</value></string>
+  <string><source>敏感操作</source><value>Sensitive operation</value></string>
+  <string><source>文件</source><value>File</value></string>
+  <string><source>文件上传失败</source><value>File upload failed</value></string>
+  <string><source>文件不存在：</source><value>File not found: </value></string>
+  <string><source>文件加载失败，请检查网络和登录状态后重试。</source><value>Could not load files. Check your connection and sign-in status, then try again.</value></string>
+  <string><source>文件夹</source><value>Folders</value></string>
+  <string><source>文件夹、置顶和对话共用一个滚动列表。点击各分类标题即可展开或折叠。</source><value>Folders, pinned conversations and other conversations share one scroll area. Click a section heading to expand or collapse it.</value></string>
+  <string><source>文件夹不存在：</source><value>Folder not found: </value></string>
+  <string><source>文件夹区块展开状态</source><value>Folders section expansion state</value></string>
+  <string><source>文件夹名称</source><value>Folder name</value></string>
+  <string><source>文件夹命名方式</source><value>Folder naming style</value></string>
+  <string><source>文件夹对话展开高度</source><value>Expanded folder conversation height</value></string>
+  <string><source>文件夹对话高度</source><value>Folder conversation height</value></string>
+  <string><source>文件夹选项</source><value>Folder options</value></string>
+  <string><source>文件已修改：</source><value>File updated: </value></string>
+  <string><source>文件已生成：</source><value>File created: </value></string>
+  <string><source>文件操作完成</source><value>File operation complete</value></string>
+  <string><source>文件操作需关闭深度思考，已自动切换</source><value>File operations require deep thinking to be off. The mode was switched automatically.</value></string>
+  <string><source>文件操作：</source><value>File operation: </value></string>
+  <string><source>文件无法上传。请确认网络正常且文件不超过 20 MB 后重试。</source><value>Could not upload the file. Check your connection and make sure the file is no larger than 20 MB, then try again.</value></string>
+  <string><source>文件暂时无法打开</source><value>File temporarily unavailable</value></string>
+  <string><source>文件生成或修改完成时显示 Windows 通知</source><value>Show Windows notifications when files are created or updated</value></string>
+  <string><source>文件签名验证失败。为避免将被修改的内容识别为官方对话，只能将其导入至第三方 AI 本地对话。</source><value>Signature verification failed. To avoid treating modified content as an official conversation, this file can only be imported as a local third-party AI conversation.</value></string>
+  <string><source>文件超出服务器允许的大小上限。</source><value>The file exceeds the server size limit.</value></string>
+  <string><source>文件超过 {0} MB 上限。</source><value>The file exceeds the {0} MB limit.</value></string>
+  <string><source>文字消息与生成图片缓存</source><value>Text message and generated image cache</value></string>
+  <string><source>文字消息缓存</source><value>Text message cache</value></string>
+  <string><source>文字消息缓存已清除</source><value>Text message cache cleared</value></string>
+  <string><source>文档过大（超过 50 MB），无法解析。</source><value>The document exceeds 50 MB and cannot be read.</value></string>
+  <string><source>新增 API</source><value>Add API</value></string>
+  <string><source>新对话</source><value>New conversation</value></string>
+  <string><source>新建保存临时对话</source><value>New saved temporary chat</value></string>
+  <string><source>新建对话</source><value>New conversation</value></string>
+  <string><source>新建小窗口对话</source><value>New chat in a separate window</value></string>
+  <string><source>新建文件夹</source><value>New folder</value></string>
+  <string><source>新建新对话</source><value>New conversation</value></string>
+  <string><source>新建普通临时对话</source><value>New temporary chat</value></string>
+  <string><source>新打开的对话会默认使用此模型，仍可在输入框旁临时切换。</source><value>Newly opened conversations use this model by default. You can still switch models beside the message box.</value></string>
+  <string><source>方角</source><value>Square</value></string>
+  <string><source>无效的会员档位。</source><value>Invalid membership tier.</value></string>
+  <string><source>无有效诊断记录。</source><value>No valid diagnostic records.</value></string>
+  <string><source>无法与划词辅助进程通信。请稍后重试，或重启 CX RAI。</source><value>Could not communicate with the selection helper. Try again later or restart CX RAI.</value></string>
+  <string><source>无法为分享的文件创建对话，请检查网络连接后重试。</source><value>Could not create a conversation for the shared file. Check your connection and try again.</value></string>
+  <string><source>无法从内容确定技能名称，请提供 name 字段</source><value>Could not determine the skill name. Provide a name field.</value></string>
+  <string><source>无法从服务器导出对话，请稍后重试。</source><value>Could not export the conversation from the server. Try again later.</value></string>
+  <string><source>无法修改对话名称，请检查网络连接后重试。</source><value>Could not rename the conversation. Check your connection and try again.</value></string>
+  <string><source>无法修改对话名称，请稍后重试。</source><value>Could not rename the conversation. Try again later.</value></string>
+  <string><source>无法创建临时对话，请检查网络连接后重试。</source><value>Could not create a temporary chat. Check your connection and try again.</value></string>
+  <string><source>无法创建官方对话。</source><value>Could not create an official conversation.</value></string>
+  <string><source>无法创建对话，请稍后重试。</source><value>Could not create the conversation. Try again later.</value></string>
+  <string><source>无法创建本地新对话。</source><value>Could not create a local conversation.</value></string>
+  <string><source>无法创建翻译会话，请检查登录状态。</source><value>Could not create the translation conversation. Check your sign-in status.</value></string>
+  <string><source>无法删除</source><value>Could not delete</value></string>
+  <string><source>无法删除该对话，请检查网络连接后重试。</source><value>Could not delete the conversation. Check your connection and try again.</value></string>
+  <string><source>无法删除长期记忆，请检查网络后重试。</source><value>Could not delete the memory. Check your connection and try again.</value></string>
+  <string><source>无法刷新登录令牌（HTTP </source><value>Could not refresh the sign-in token (HTTP </value></string>
+  <string><source>无法刷新登录令牌，请检查网络后重试。</source><value>Could not refresh the sign-in token. Check your connection and try again.</value></string>
+  <string><source>无法刷新登录会话。</source><value>Could not refresh your sign-in session.</value></string>
+  <string><source>无法刷新登录会话（HTTP {0}）</source><value>Could not refresh your sign-in session (HTTP {0})</value></string>
+  <string><source>无法刷新登录状态，请检查网络后重试。</source><value>Could not refresh sign-in status. Check your connection and try again.</value></string>
+  <string><source>无法加载个性化设置。</source><value>Could not load personalization settings.</value></string>
+  <string><source>无法加载登录设备（HTTP </source><value>Could not load signed-in devices (HTTP </value></string>
+  <string><source>无法加载解释。</source><value>Could not load the explanation.</value></string>
+  <string><source>无法加载解释记录: </source><value>Could not load explanation history: </value></string>
+  <string><source>无法加载解释记录。</source><value>Could not load explanation history.</value></string>
+  <string><source>无法加载记忆。</source><value>Could not load memories.</value></string>
+  <string><source>无法加载记忆设置，请检查网络后重试。</source><value>Could not load memory settings. Check your connection and try again.</value></string>
+  <string><source>无法加载长期记忆，请检查网络后重试。</source><value>Could not load long-term memories. Check your connection and try again.</value></string>
+  <string><source>无法后台常驻</source><value>Background operation unavailable</value></string>
+  <string><source>无法启动命令进程。</source><value>Could not start the command process.</value></string>
+  <string><source>无法启动语音输入。请检查麦克风、网络连接和 Windows 在线语音识别设置。</source><value>Could not start voice input. Check your microphone, connection and Windows online speech recognition settings.</value></string>
+  <string><source>无法启用在线连接；请确认已登录且网络可用。</source><value>Could not enable the online connection. Make sure you are signed in and online.</value></string>
+  <string><source>无法恢复登录会话，请检查网络后重试。</source><value>Could not restore your sign-in session. Check your connection and try again.</value></string>
+  <string><source>无法打开 CX RAI，请重试。</source><value>Could not open CX RAI. Try again.</value></string>
+  <string><source>无法打开主页，请重新登录。</source><value>Could not open the home page. Sign in again.</value></string>
+  <string><source>无法打开分享</source><value>Could not open share</value></string>
+  <string><source>无法打开原生云对话</source><value>Could not open cloud conversation</value></string>
+  <string><source>无法打开安装程序，请手动打开下载的更新包</source><value>Could not open the installer. Open the downloaded update package manually.</value></string>
+  <string><source>无法找到本机文件</source><value>Local file not found</value></string>
+  <string><source>无法提交划词请求：</source><value>Could not submit the selection request: </value></string>
+  <string><source>无法暂存分享的文件，请重试。</source><value>Could not stage the shared file. Try again.</value></string>
+  <string><source>无法更新系统划词功能状态，请确认辅助进程正在运行。</source><value>Could not update selection tools. Make sure Helper is running.</value></string>
+  <string><source>无法更新辅助程序管理员模式。</source><value>Could not change Helper administrator mode.</value></string>
+  <string><source>无法更新长期记忆设置，请检查网络后重试。</source><value>Could not update memory settings. Check your connection and try again.</value></string>
+  <string><source>无法核实此云对话的账号权限，请检查登录。</source><value>Could not verify this account can access the cloud conversation. Check your sign-in status.</value></string>
+  <string><source>无法添加长期记忆，请检查网络后重试。</source><value>Could not add the memory. Check your connection and try again.</value></string>
+  <string><source>无法添加附件</source><value>Could not add attachment</value></string>
+  <string><source>无法清空长期记忆，请检查网络后重试。</source><value>Could not clear memories. Check your connection and try again.</value></string>
+  <string><source>无法获取结果。</source><value>Could not retrieve the result.</value></string>
+  <string><source>无法访问命令执行通道。</source><value>Could not access the command channel.</value></string>
+  <string><source>无法访问开机自启注册表项。</source><value>Could not access the startup registry key.</value></string>
+  <string><source>无法识别这张图片中的文字。</source><value>Could not recognize text in this image.</value></string>
+  <string><source>无法读取剪贴板中的文件或图片，请重试。</source><value>Could not read the clipboard file or image. Try again.</value></string>
+  <string><source>无法读取剪贴板中的附件，请重新复制后再试。</source><value>Could not read the clipboard attachment. Copy it again and retry.</value></string>
+  <string><source>无法读取开机自启状态：</source><value>Could not read startup status: </value></string>
+  <string><source>无法读取所选文件</source><value>Could not read the selected file</value></string>
+  <string><source>无法读取拖入的文件或图片，请重试。</source><value>Could not read the dropped file or image. Try again.</value></string>
+  <string><source>无法跳转到主页，请重试</source><value>Could not open the home page. Try again.</value></string>
+  <string><source>无法连接下载地址</source><value>Could not connect to the download URL</value></string>
+  <string><source>无法连接到 GitHub。</source><value>Could not connect to GitHub.</value></string>
+  <string><source>无法连接服务器以保存个性化设置。</source><value>Could not connect to the server to save personalization settings.</value></string>
+  <string><source>无法连接服务器以加载个性化设置。</source><value>Could not connect to the server to load personalization settings.</value></string>
+  <string><source>无法连接服务器以加载登录设备。</source><value>Could not connect to the server to load signed-in devices.</value></string>
+  <string><source>无法连接服务器以加载记忆。</source><value>Could not connect to the server to load memories.</value></string>
+  <string><source>无法连接服务器以同步会员信息。</source><value>Could not connect to the server to sync membership.</value></string>
+  <string><source>无法连接服务器以处理记忆。</source><value>Could not connect to the server to update memories.</value></string>
+  <string><source>无法连接服务器以验证软件客户端身份。</source><value>Could not connect to the server to verify this client.</value></string>
+  <string><source>无法连接，请从Github页面手动下载最新版本</source><value>Could not connect. Download the latest version from GitHub manually.</value></string>
+  <string><source>无法连接，请从Github页面手动下载最新版本。</source><value>Could not connect. Download the latest version from GitHub manually.</value></string>
+  <string><source>无法选择目录</source><value>Could not select folder</value></string>
+  <string><source>无法验证 CRF 来源</source><value>CRF source could not be verified</value></string>
+  <string><source>无法验证来源 · 已导入至第三方 AI 本地对话。</source><value>Unverified source - Imported as a local third-party AI conversation.</value></string>
+  <string><source>无法验证此CRF的来源，您可将其导入第三方模型对话或终止导入。</source><value>This CRF source could not be verified. Import it as a third-party model conversation, or cancel the import.</value></string>
+  <string><source>日语</source><value>Japanese</value></string>
+  <string><source>旧回复的折叠标记未能同步到服务器，刷新会话后可能仍会显示旧回复。</source><value>The old reply collapse marker could not be synced. The old reply may reappear after refreshing.</value></string>
+  <string><source>旧版界面背景不透明度（读取后迁移为亮度）</source><value>Legacy background opacity (migrated to brightness when read)</value></string>
+  <string><source>旧许可：每次本机确认；如需由 Web 授权，请关闭后在本机重新明确启用。</source><value>Legacy permission: confirm each operation on this PC. To use Web approval, disable and explicitly enable it again on this PC.</value></string>
+  <string><source>旧链接已失效。</source><value>The old link is no longer valid.</value></string>
+  <string><source>时发生错误: </source><value> failed: </value></string>
+  <string><source>显示主界面</source><value>Show main window</value></string>
+  <string><source>显示名称</source><value>Display name</value></string>
+  <string><source>显示宠物</source><value>Show pet</value></string>
+  <string><source>显示模式</source><value>Appearance</value></string>
+  <string><source>显示模式（system/light/dark）</source><value>Appearance (system/light/dark)</value></string>
+  <string><source>智能模型</source><value>Smart model</value></string>
+  <string><source>暂无模型请求诊断。启用后发送新消息；未提供的用量不会用字符数估算。</source><value>No model request diagnostics yet. Enable diagnostics and send a new message. Missing usage is never estimated from character counts.</value></string>
+  <string><source>暂时无法加载活动会话。</source><value>Active sessions are temporarily unavailable.</value></string>
+  <string><source>暂时无法恢复登录会话，请检查网络后重试。</source><value>Your sign-in session could not be restored right now. Check your connection and try again.</value></string>
+  <string><source>暂时无法验证登录会话。</source><value>Your sign-in session could not be verified right now.</value></string>
+  <string><source>更多功能</source><value>More options</value></string>
+  <string><source>更多功能 · 当前模型: </source><value>More options - Current model: </value></string>
+  <string><source>更换头像</source><value>Change avatar</value></string>
+  <string><source>更换工作路径</source><value>Change working folder</value></string>
+  <string><source>更换服务器会退出当前账户并清除本机聊天列表。</source><value>Switching servers signs you out and clears the local conversation list.</value></string>
+  <string><source>更新 Excel：</source><value>Update Excel: </value></string>
+  <string><source>更新包下载完成</source><value>Update downloaded</value></string>
+  <string><source>更新包保存失败。</source><value>Could not save the update package.</value></string>
+  <string><source>更新包文件名无效。</source><value>Invalid update package filename.</value></string>
+  <string><source>更新已准备就绪</source><value>Update ready</value></string>
+  <string><source>更新未准备完成；保留当前版本，稍后自动重试。</source><value>The update is not ready. Your current version is unchanged; it will retry automatically later.</value></string>
+  <string><source>更新源</source><value>Update source</value></string>
+  <string><source>更新用户资料失败（HTTP </source><value>Could not update your profile (HTTP </value></string>
+  <string><source>替换</source><value>Replace</value></string>
+  <string><source>替换附件？</source><value>Replace attachment?</value></string>
+  <string><source>最新 ARM 包已下载；手机需由系统安装程序确认安装。</source><value>The latest ARM package was downloaded. Installation requires confirmation in the phone system installer.</value></string>
+  <string><source>最新版本下载未完成；不会降级安装，稍后会重试。</source><value>The latest version has not finished downloading. No downgrade will be installed; it will retry later.</value></string>
+  <string><source>最终输出长度须为 100–8000 token。</source><value>Final output must be between 100 and 8,000 tokens.</value></string>
+  <string><source>最近 </source><value>Last </value></string>
+  <string><source>最近模型请求（工具循环每轮单独显示）</source><value>Recent model requests (each tool round is shown separately)</value></string>
+  <string><source>服务器不支持 web-v2；未启用远程执行。</source><value>The server does not support web-v2. Remote execution was not enabled.</value></string>
+  <string><source>服务器响应无法解析。</source><value>Could not read the server response.</value></string>
+  <string><source>服务器地址</source><value>Server URL</value></string>
+  <string><source>服务器地址必须是有效的 HTTPS 地址，例如 https://rai.rick.sarl</source><value>Enter a valid HTTPS server URL, such as https://rai.rick.sarl</value></string>
+  <string><source>服务器地址无效</source><value>Invalid server URL</value></string>
+  <string><source>服务器拒绝了导出请求。</source><value>The server rejected the export request.</value></string>
+  <string><source>服务器未能删除该消息。请检查网络后重试。</source><value>The server could not delete the message. Check your connection and try again.</value></string>
+  <string><source>服务器未返回有效令牌</source><value>The server did not return a valid token</value></string>
+  <string><source>服务器未返回此消息的标识，无法安全同步删除。请刷新会话后重试。</source><value>The server did not return a message ID, so deletion cannot be synced safely. Refresh the conversation and try again.</value></string>
+  <string><source>服务器未返回解释记录。</source><value>The server did not return an explanation record.</value></string>
+  <string><source>服务器没有返回图片数据。</source><value>The server did not return image data.</value></string>
+  <string><source>服务器请求 ID：</source><value>Server request ID: </value></string>
+  <string><source>服务器返回 </source><value>Server returned </value></string>
+  <string><source>服务器返回 {0}: {1}</source><value>Server returned {0}: {1}</value></string>
+  <string><source>服务器返回 {0}: 请求失败。</source><value>Server returned {0}: Request failed.</value></string>
+  <string><source>服务器返回了无法识别的双因素验证响应。</source><value>The server returned an unrecognized two-factor verification response.</value></string>
+  <string><source>服务器返回了无法识别的响应。</source><value>The server returned an unrecognized response.</value></string>
+  <string><source>服务器返回了无法识别的登录响应。</source><value>The server returned an unrecognized sign-in response.</value></string>
+  <string><source>服务器返回的内容不是图片。</source><value>The server response is not an image.</value></string>
+  <string><source>服务器返回的分享链接无效。</source><value>The server returned an invalid share link.</value></string>
+  <string><source>未分类对话展开高度</source><value>Expanded conversation section height</value></string>
+  <string><source>未分类对话高度</source><value>Conversation section height</value></string>
+  <string><source>未启用</source><value>Disabled</value></string>
+  <string><source>未启用；电脑不会接受远程操作</source><value>Disabled - This PC will not accept remote operations</value></string>
+  <string><source>未命名技能</source><value>Unnamed skill</value></string>
+  <string><source>未命名设备</source><value>Unnamed device</value></string>
+  <string><source>未完成</source><value>Incomplete</value></string>
+  <string><source>未找到可续期的登录会话，请重新登录。</source><value>No renewable sign-in session was found. Sign in again.</value></string>
+  <string><source>未指定技能</source><value>No skill selected</value></string>
+  <string><source>未提供</source><value>Not provided</value></string>
+  <string><source>未提供安装地址</source><value>No installation URL provided</value></string>
+  <string><source>未提供模型</source><value>No model provided</value></string>
+  <string><source>未登录</source><value>Not signed in</value></string>
+  <string><source>未知</source><value>Unknown</value></string>
+  <string><source>未知崩溃</source><value>Unknown crash</value></string>
+  <string><source>未知操作：</source><value>Unknown operation: </value></string>
+  <string><source>未知错误</source><value>Unknown error</value></string>
+  <string><source>未能完整保存导入的消息，未完成导入。原始 CRF 文件未被修改，请检查本地存储空间，稍后重试。</source><value>Not all imported messages could be saved, so import was not completed. The original CRF file is unchanged. Check available storage and try again later.</value></string>
+  <string><source>未能获取可用线路</source><value>Could not retrieve available routes</value></string>
+  <string><source>未认证 · 对话已正常导入。</source><value>Unverified - Conversation imported successfully.</value></string>
+  <string><source>未认证 · 当前无法完成验签，对话已正常导入。</source><value>Unverified - Signature verification is unavailable; the conversation was imported successfully.</value></string>
+  <string><source>未读回复角标</source><value>Unread reply badge</value></string>
+  <string><source>未选择文件</source><value>No file selected</value></string>
+  <string><source>未选择目标位置</source><value>No destination selected</value></string>
+  <string><source>本地工作目录、命令执行与安全边界说明。</source><value>Local working folders, command execution and security boundaries.</value></string>
+  <string><source>本地应用设置</source><value>Local app setting</value></string>
+  <string><source>本地操作</source><value>Local operation</value></string>
+  <string><source>本地电脑</source><value>Local computer</value></string>
+  <string><source>本地电脑工作目录</source><value>Local working folder</value></string>
+  <string><source>本地电脑工作目录不可用</source><value>Local working folder unavailable</value></string>
+  <string><source>本地闲话发送失败，请确认桌宠已开启并重新打开 CX RAI。</source><value>Could not send local chatter. Make sure the desktop pet is enabled and reopen CX RAI.</value></string>
+  <string><source>本地闲话已发送到桌面宠物。</source><value>Local chatter sent to the desktop pet.</value></string>
+  <string><source>本地（每 3-5 分钟一句）</source><value>Local (every 3-5 minutes)</value></string>
+  <string><source>本对话解释</source><value>Conversation explanations</value></string>
+  <string><source>本对话还没有选词解释记录。</source><value>No selection explanations in this conversation yet.</value></string>
+  <string><source>本机</source><value>This PC</value></string>
+  <string><source>本机 CX RAI 应用设置类操作（清理缓存、通知开关、开机自启、自定义 API 列表等）由客户端工具 cxrai_setting 在本机直接执行，直接调用该工具即可，不要指导用户手动操作或输出教程。</source><value>Local CX RAI settings operations (cache cleanup, notification switches, startup and custom APIs) run on this PC through cxrai_setting. Call that tool directly instead of giving manual instructions.</value></string>
+  <string><source>本机信息用于登录会话识别，云端会话由服务器统一审计。</source><value>Device details identify sign-in sessions. Cloud sessions are audited by the server.</value></string>
+  <string><source>本次请求已处理；下次操作仍需本机单独确认</source><value>This request was processed. The next operation still requires separate approval on this PC.</value></string>
+  <string><source>本次请求已处理；后续操作仍须有效 Web 授权</source><value>This request was processed. Further operations still require valid Web approval.</value></string>
+  <string><source>查看 </source><value>View </value></string>
+  <string><source>查看 token 用量、缓存率和流式性能</source><value>View token usage, cache hit rates and streaming performance</value></string>
+  <string><source>查看完整命令</source><value>View full command</value></string>
+  <string><source>查看完整的命令/脚本内容</source><value>View the full command or script</value></string>
+  <string><source>查看本对话解释</source><value>View conversation explanations</value></string>
+  <string><source>标准</source><value>Standard</value></string>
+  <string><source>标题栏</source><value>Title bar</value></string>
+  <string><source>桌宠调试</source><value>Pet debugging</value></string>
+  <string><source>桌面宠物</source><value>Desktop pet</value></string>
+  <string><source>桌面程序</source><value>Desktop app</value></string>
+  <string><source>桌面视觉效果</source><value>Desktop visual effects</value></string>
+  <string><source>检查更新</source><value>Check for updates</value></string>
+  <string><source>检查更新失败：{0}</source><value>Update check failed: {0}</value></string>
+  <string><source>检测到仍有窗口或辅助程序运行；更新已延后。</source><value>Other windows or Helper are still running. Installation was postponed.</value></string>
+  <string><source>模型                 Free / Pro / MAX
+GPT 6.2 Astra           3 / 50 / 80 次
+GPT 6.2 Sol          50 / 100 / 200 次
+GPT 6 Luna          100 / 200 / 500 次</source><value>Model                Free / Pro / MAX
+GPT 6.2 Astra           3 / 50 / 80
+GPT 6.2 Sol          50 / 100 / 200
+GPT 6 Luna          100 / 200 / 500</value></string>
+  <string><source>模型 · </source><value>Model - </value></string>
+  <string><source>模型 · ≤</source><value>Model - &lt;=</value></string>
+  <string><source>模型 · 智能模型</source><value>Model - Smart model</value></string>
+  <string><source>模型名称、API URL 和 API Key</source><value>Model name, API URL and API key</value></string>
+  <string><source>模型请求诊断</source><value>Model request diagnostics</value></string>
+  <string><source>模式已自动切换</source><value>Mode switched automatically</value></string>
+  <string><source>模糊材质</source><value>Blur material</value></string>
+  <string><source>模糊材质（system/on/off；开启优先于系统透明效果）</source><value>Blur material (system/on/off; On overrides system transparency)</value></string>
+  <string><source>正在下载 </source><value>Downloading </value></string>
+  <string><source>正在下载...</source><value>Downloading...</value></string>
+  <string><source>正在下载图片 </source><value>Downloading image </value></string>
+  <string><source>正在下载图片 0%</source><value>Downloading image 0%</value></string>
+  <string><source>正在下载更新...</source><value>Downloading update...</value></string>
+  <string><source>正在下载更新... {0:P0}</source><value>Downloading update... {0:P0}</value></string>
+  <string><source>正在保存...</source><value>Saving...</value></string>
+  <string><source>正在准备...</source><value>Preparing...</value></string>
+  <string><source>正在准备研究任务…</source><value>Preparing research...</value></string>
+  <string><source>正在刷新...</source><value>Refreshing...</value></string>
+  <string><source>正在加载…</source><value>Loading...</value></string>
+  <string><source>正在加载图片</source><value>Loading image</value></string>
+  <string><source>正在加载登录设备...</source><value>Loading signed-in devices...</value></string>
+  <string><source>正在加载解释...</source><value>Loading explanation...</value></string>
+  <string><source>正在加载解释记录...</source><value>Loading explanation history...</value></string>
+  <string><source>正在压缩上下文，请稍候…</source><value>Compressing context. Please wait...</value></string>
+  <string><source>正在同步会员状态...</source><value>Syncing membership...</value></string>
+  <string><source>正在后台下载最新版本 </source><value>Downloading the latest version in the background: </value></string>
+  <string><source>正在导入...</source><value>Importing...</value></string>
+  <string><source>正在恢复会话</source><value>Restoring session</value></string>
+  <string><source>正在提交图片提示词...</source><value>Submitting image prompt...</value></string>
+  <string><source>正在检查 RAI 更新服务器、GitHub 和 OneDrive 并准备最新版本…</source><value>Checking the RAI server, GitHub and OneDrive and preparing the latest version...</value></string>
+  <string><source>正在检查更新...</source><value>Checking for updates...</value></string>
+  <string><source>正在比较 RAI 更新服务器、GitHub 与 OneDrive 的最新版本…</source><value>Comparing versions from the RAI server, GitHub and OneDrive...</value></string>
+  <string><source>正在添加...</source><value>Adding...</value></string>
+  <string><source>正在清空...</source><value>Clearing...</value></string>
+  <string><source>正在清除...</source><value>Clearing...</value></string>
+  <string><source>正在生成二维码…</source><value>Generating QR code...</value></string>
+  <string><source>正在生成回复，请稍后再压缩上下文</source><value>A reply is being generated. Compress context after it finishes.</value></string>
+  <string><source>正在生成图片中...</source><value>Generating image...</value></string>
+  <string><source>正在生成结果，请稍候…</source><value>Generating result. Please wait...</value></string>
+  <string><source>正在登出...</source><value>Signing out...</value></string>
+  <string><source>正在询问...</source><value>Asking...</value></string>
+  <string><source>正在请求 AI 闲话，请稍候……</source><value>Requesting AI chatter. Please wait...</value></string>
+  <string><source>正在读取技能…</source><value>Reading skill...</value></string>
+  <string><source>正在验证在线连接；尚未授权任何新操作</source><value>Verifying online connection; no new operations have been authorized</value></string>
+  <string><source>此对话使用了本地电脑工作目录：
+</source><value>This conversation uses the local working folder:
+</value></string>
+  <string><source>此对话使用过本地电脑</source><value>This conversation has used the local computer</value></string>
+  <string><source>此对话使用过本地电脑
+最近工作目录：</source><value>This conversation has used the local computer
+Latest working folder: </value></string>
+  <string><source>此对话没有可导出的消息。</source><value>This conversation has no messages to export.</value></string>
+  <string><source>此对话的本地目录权限不可用或需升级确认，请在本机重新选择目录。</source><value>Local folder permission is unavailable or needs renewed approval. Select the folder again on this PC.</value></string>
+  <string><source>此应用未提供可读取的选区。请按 Ctrl+C 复制选中文字后使用划词。</source><value>This app does not expose readable selected text. Press Ctrl+C to copy the selection, then use selection tools.</value></string>
+  <string><source>此设备不支持自动续期，请在令牌过期后重新登录。</source><value>This device does not support automatic session renewal. Sign in again when the token expires.</value></string>
+  <string><source>每日签到 +20</source><value>Daily check-in +20</value></string>
+  <string><source>每日签到奖励已到账。</source><value>Daily check-in reward received.</value></string>
+  <string><source>每条消息最多指定 8 个技能，请先移除部分技能</source><value>Select up to 8 skills per message. Remove some skills first.</value></string>
+  <string><source>每条消息最多指定 8 个技能，请移除部分技能后重试。</source><value>Select up to 8 skills per message. Remove some skills and try again.</value></string>
+  <string><source>气泡样式</source><value>Bubble style</value></string>
+  <string><source>没有匹配技能（Esc 关闭）</source><value>No matching skills (Esc to close)</value></string>
+  <string><source>没有匹配的文件，可上传文件或更换搜索词。</source><value>No matching files. Upload a file or try another search.</value></string>
+  <string><source>没有历史登录会话。</source><value>No previous sign-in sessions.</value></string>
+  <string><source>没有可下载的 OneDrive 更新包。</source><value>No OneDrive update package is available to download.</value></string>
+  <string><source>没有可下载的 appxbundle 更新包。</source><value>No appxbundle update package is available to download.</value></string>
+  <string><source>没有可用的地址</source><value>No available URL</value></string>
+  <string><source>没有可翻译的内容。</source><value>No text to translate.</value></string>
+  <string><source>没有可询问的选区内容。</source><value>No selected text to ask about.</value></string>
+  <string><source>没有找到匹配的设置。</source><value>No matching settings found.</value></string>
+  <string><source>没有找到可靠的API？</source><value>Need a reliable API provider?</value></string>
+  <string><source>没有收到翻译结果。</source><value>No translation was received.</value></string>
+  <string><source>没有收到解释内容。</source><value>No explanation was received.</value></string>
+  <string><source>没有活动登录会话。</source><value>No active sign-in sessions.</value></string>
+  <string><source>法语</source><value>French</value></string>
+  <string><source>注册失败</source><value>Registration failed</value></string>
+  <string><source>注册成功，请登录</source><value>Account created. Sign in to continue.</value></string>
+  <string><source>泰语</source><value>Thai</value></string>
+  <string><source>活动会话</source><value>Active sessions</value></string>
+  <string><source>流式 usage</source><value>Streaming usage</value></string>
+  <string><source>浅色</source><value>Light</value></string>
+  <string><source>浏览器内核：</source><value>Browser engine: </value></string>
+  <string><source>浏览文件</source><value>Browse files</value></string>
+  <string><source>消息内容更新未能同步到服务器，刷新会话后可能显示编辑前的文本。</source><value>Your message edit could not be synced. The original text may reappear after refreshing.</value></string>
+  <string><source>深度思考模式下无法进行文件操作，已自动关闭本地电脑</source><value>File operations are unavailable in deep thinking mode. Local computer access was disabled automatically.</value></string>
+  <string><source>深度研究</source><value>Deep research</value></string>
+  <string><source>深度研究 · 多模型</source><value>Deep research - Multiple models</value></string>
+  <string><source>深色</source><value>Dark</value></string>
+  <string><source>添加一条希望 RAI 长期记住的信息</source><value>Add something you want RAI to remember</value></string>
+  <string><source>添加到文件夹</source><value>Add to folder</value></string>
+  <string><source>添加到消息</source><value>Add to message</value></string>
+  <string><source>添加剪贴板图片为附件</source><value>Attach clipboard image</value></string>
+  <string><source>添加记忆</source><value>Add memory</value></string>
+  <string><source>添加记忆失败</source><value>Could not add memory</value></string>
+  <string><source>添加附件</source><value>Add attachment</value></string>
+  <string><source>清空</source><value>Clear</value></string>
+  <string><source>清空记录</source><value>Clear history</value></string>
+  <string><source>清空记忆</source><value>Clear memories</value></string>
+  <string><source>清空记忆失败</source><value>Could not clear memories</value></string>
+  <string><source>清除</source><value>Clear</value></string>
+  <string><source>清除图片缓存</source><value>Clear image cache</value></string>
+  <string><source>清除文字消息缓存</source><value>Clear text message cache</value></string>
+  <string><source>清除第三方模型对话缓存</source><value>Clear third-party model conversations</value></string>
+  <string><source>源文件不存在：</source><value>Source file not found: </value></string>
+  <string><source>滚动 24 小时对话额度</source><value>Rolling 24-hour conversation quota</value></string>
+  <string><source>点击</source><value>Click</value></string>
+  <string><source>点击宠物</source><value>When the pet is clicked</value></string>
+  <string><source>点击展开模型发言和状态</source><value>Click to expand model messages and status</value></string>
+  <string><source>点击指定技能（Esc 关闭）</source><value>Click to select a skill (Esc to close)</value></string>
+  <string><source>点数不足</source><value>Not enough points</value></string>
+  <string><source>点数兑换会员</source><value>Redeem points for membership</value></string>
+  <string><source>点数可长期累积，可兑换 Pro 或 MAX。</source><value>Points accumulate over time and can be redeemed for Pro or MAX.</value></string>
+  <string><source>版本 </source><value>Version </value></string>
+  <string><source>版本、系统信息和项目链接</source><value>Version, system information and project links</value></string>
+  <string><source>特大</source><value>Extra large</value></string>
+  <string><source>状态更新</source><value>Status update</value></string>
+  <string><source>状态未记录</source><value>Status not recorded</value></string>
+  <string><source>结果未确认</source><value>Result not confirmed</value></string>
+  <string><source>结果回传失败</source><value>Result delivery failed</value></string>
+  <string><source>模型未返回有效回复，请重试。</source><value>The model did not return a valid answer. Please try again.</value></string>
+  <string><source>服务端返回了无法识别的响应，已停止执行。已有内容已保留。</source><value>The server returned an invalid response. Execution stopped and received content is preserved.</value></string>
+  <string><source>本机工具结果回传失败，任务已停止。工具可能已经执行，请检查文件后再决定是否重试。</source><value>The local tool result could not be delivered, so the task stopped. The tool may have already run. Check your files before deciding whether to retry.</value></string>
+  <string><source>状态栏颜色</source><value>Status bar color</value></string>
+  <string><source>现在让宠物冒泡（AI）</source><value>Say something now (AI)</value></string>
+  <string><source>现在让宠物冒泡（本地）</source><value>Say something now (local)</value></string>
+  <string><source>生成与编辑 PPTX 演示文稿，支持主题与分页内容。</source><value>Create and edit PPTX presentations with themes and slide content.</value></string>
+  <string><source>生成回答</source><value>Generating answer</value></string>
+  <string><source>生成图片</source><value>Generate image</value></string>
+  <string><source>生成未完成</source><value>Generation incomplete</value></string>
+  <string><source>生成未完成：</source><value>Generation incomplete: </value></string>
+  <string><source>正在自动重试</source><value>Retrying automatically</value></string>
+  <string><source>用于新对话</source><value>For new conversations</value></string>
+  <string><source>用已登录 RAI 的手机扫码，核对安全码并确认。二维码每 3 秒轮换，2 分钟后失效。</source><value>Scan with a phone signed in to RAI, compare the security code and confirm. The QR code rotates every 3 seconds and expires after 2 minutes.</value></string>
+  <string><source>用户</source><value>User</value></string>
+  <string><source>用户名</source><value>Username</value></string>
+  <string><source>用户名不能超过 80 个字符。</source><value>Username must be no longer than 80 characters.</value></string>
+  <string><source>用户名已更新</source><value>Username updated</value></string>
+  <string><source>用户名已更新。</source><value>Username updated.</value></string>
+  <string><source>用户名更新失败</source><value>Could not update username</value></string>
+  <string><source>用户名更新失败: </source><value>Could not update username: </value></string>
+  <string><source>用户名更新失败。</source><value>Could not update username.</value></string>
+  <string><source>用户拒绝了系统授权，无法以管理员权限执行。</source><value>Windows administrator approval was declined. The operation cannot run as administrator.</value></string>
+  <string><source>用户提问且 AI 成功答完计 1 次；失败、取消、供应商重试及内部工具调用不重复扣次。各模型独立按滚动 24 小时计算，同账号 Web 与 CX RAI 共用额度，达到上限后等待恢复，不自动扣积分。DeepSeek V4.1 Flash 未设置本表次数上限。研究使用的每个 GPT 模型每轮问答最多计 1 次。</source><value>One use is counted only after a user question receives a completed AI answer. Failures, cancellations, provider retries and internal tool calls are not charged again. Each model has a rolling 24-hour quota shared by Web and CX RAI on the same account. At the limit, wait for quota to recover; points are not deducted automatically. DeepSeek V4.1 Flash has no limit in this table. Each GPT model used in research counts at most once per question-and-answer round.</value></string>
+  <string><source>用默认应用打开 </source><value>Open with the default app: </value></string>
+  <string><source>界面线程</source><value>UI thread</value></string>
+  <string><source>界面背景</source><value>App background</value></string>
+  <string><source>界面背景亮度（0-1）</source><value>App background brightness (0-1)</value></string>
+  <string><source>界面背景图片文件名（图片本体不包含在备份中）</source><value>Background image filename (image data is not included in the backup)</value></string>
+  <string><source>界面背景模式（default/image）</source><value>App background mode (default/image)</value></string>
+  <string><source>界面语言</source><value>App language</value></string>
+  <string><source>界面颜色</source><value>App colors</value></string>
+  <string><source>登 录</source><value>Sign in</value></string>
+  <string><source>登出失败</source><value>Sign-out failed</value></string>
+  <string><source>登出所有设备</source><value>Sign out all devices</value></string>
+  <string><source>登出所有设备失败</source><value>Could not sign out all devices</value></string>
+  <string><source>登出所有设备失败: </source><value>Could not sign out all devices: </value></string>
+  <string><source>登录上下文已变化，已忽略旧续期响应。</source><value>Sign-in context changed. The outdated renewal response was ignored.</value></string>
+  <string><source>登录中...</source><value>Signing in...</value></string>
+  <string><source>登录会话已失效，请手动登录后完成双因素验证。</source><value>Your session expired. Sign in manually and complete two-factor verification.</value></string>
+  <string><source>登录会话已失效，请重新登录。</source><value>Your session expired. Sign in again.</value></string>
+  <string><source>登录响应不完整</source><value>Incomplete sign-in response</value></string>
+  <string><source>登录失败</source><value>Sign-in failed</value></string>
+  <string><source>登录失败，请重试。</source><value>Sign-in failed. Try again.</value></string>
+  <string><source>登录已失效，请重新登录后再上传。</source><value>Your session expired. Sign in again before uploading.</value></string>
+  <string><source>登录已失效，请重新登录后再上传头像</source><value>Your session expired. Sign in again before uploading an avatar.</value></string>
+  <string><source>登录已失效，请重新登录后再修改用户名。</source><value>Your session expired. Sign in again before changing your username.</value></string>
+  <string><source>登录已失效，请重新登录后重试。</source><value>Your session expired. Sign in again and retry.</value></string>
+  <string><source>登录异常: {0}</source><value>Sign-in error: {0}</value></string>
+  <string><source>登录成功</source><value>Signed in</value></string>
+  <string><source>登录成功，但服务器未返回可续期的登录凭据，请在令牌过期后重新登录。</source><value>Signed in, but no renewable credentials were returned. Sign in again when the token expires.</value></string>
+  <string><source>登录状态已失效，正在尝试恢复登录。</source><value>Your session expired. Trying to restore sign-in.</value></string>
+  <string><source>登录状态已失效，请重新登录。</source><value>Your session expired. Sign in again.</value></string>
+  <string><source>登录状态已失效，请重新登录后再试。</source><value>Your session expired. Sign in again and retry.</value></string>
+  <string><source>登录状态已改变，请重新打开链接。</source><value>Sign-in status changed. Open the link again.</value></string>
+  <string><source>登录状态未恢复</source><value>Sign-in could not be restored</value></string>
+  <string><source>登录续期未完成或账号已改变，请重新打开链接。</source><value>Session renewal is incomplete or the account changed. Open the link again.</value></string>
+  <string><source>登录设备管理</source><value>Signed-in devices</value></string>
+  <string><source>目前每条消息支持一个附件，请每次拖入或粘贴一个文件。</source><value>One attachment is supported per message. Drop or paste one file at a time.</value></string>
+  <string><source>目前每条消息支持一个附件，请每次粘贴一个文件。</source><value>One attachment is supported per message. Paste one file at a time.</value></string>
+  <string><source>目录: </source><value>Folder: </value></string>
+  <string><source>目录列出失败: </source><value>Could not list folder contents: </value></string>
+  <string><source>目标位置与当前位置相同</source><value>The destination is the current location</value></string>
+  <string><source>目标位置写入失败</source><value>Could not write to the destination</value></string>
+  <string><source>目标线路不可达，已回退原线路：</source><value>The selected route is unreachable. Restored the original route: </value></string>
+  <string><source>知道了</source><value>Got it</value></string>
+  <string><source>研究</source><value>Research</value></string>
+  <string><source>研究与任务进度</source><value>Research and task progress</value></string>
+  <string><source>研究已停止或中断；已收到的讨论保留在此。</source><value>Research stopped or was interrupted. Discussion received so far is kept here.</value></string>
+  <string><source>研究流程已结束；最终回答见下方。</source><value>Research finished. See the final answer below.</value></string>
+  <string><source>研究讨论已结束</source><value>Research discussion finished</value></string>
+  <string><source>研究轮次须为 1–50。</source><value>Research rounds must be between 1 and 50.</value></string>
+  <string><source>确定</source><value>OK</value></string>
+  <string><source>确定要删除「{0}」吗？其中的对话会保留在对话列表中。</source><value>Delete "{0}"? Its conversations will remain in the conversation list.</value></string>
+  <string><source>确定要删除「{0}」吗？此操作不可撤销。</source><value>Delete "{0}"? This cannot be undone.</value></string>
+  <string><source>确定要删除这条消息吗？此操作不可撤销。</source><value>Delete this message? This cannot be undone.</value></string>
+  <string><source>确定要删除这条消息吗？此操作会同步删除服务器上的消息。</source><value>Delete this message? It will also be deleted from the server.</value></string>
+  <string><source>确定要删除这条长期记忆吗？此操作无法撤销。</source><value>Delete this long-term memory? This cannot be undone.</value></string>
+  <string><source>确定要清空全部长期记忆吗？此操作无法撤销。</source><value>Clear all long-term memories? This cannot be undone.</value></string>
+  <string><source>确认兑换</source><value>Confirm redemption</value></string>
+  <string><source>确认登出</source><value>Confirm sign-out</value></string>
+  <string><source>移出文件夹</source><value>Remove from folder</value></string>
+  <string><source>移动</source><value>Move</value></string>
+  <string><source>移动/重命名文件：</source><value>Move or rename file: </value></string>
+  <string><source>移动失败</source><value>Move failed</value></string>
+  <string><source>移动失败: </source><value>Move failed: </value></string>
+  <string><source>移动技能失败</source><value>Could not move skill</value></string>
+  <string><source>移动端不支持划词功能。</source><value>Selection tools are unavailable on mobile.</value></string>
+  <string><source>移动端不支持执行命令。</source><value>Command execution is unavailable on mobile.</value></string>
+  <string><source>移动端不支持访问本地电脑目录。</source><value>Local computer folder access is unavailable on mobile.</value></string>
+  <string><source>移除图片</source><value>Remove image</value></string>
+  <string><source>移除工作目录</source><value>Remove working folder</value></string>
+  <string><source>移除附件</source><value>Remove attachment</value></string>
+  <string><source>稍后更新</source><value>Update later</value></string>
+  <string><source>空闲时宠物偶尔在旁边冒个泡。AI 闲话频率由服务端节制，网络异常时静默跳过。</source><value>The pet occasionally says something while idle. AI chatter is rate-limited by the server and skipped silently when the network is unavailable.</value></string>
+  <string><source>立即注册</source><value>Create account</value></string>
+  <string><source>立即让桌面宠物冒泡一句闲话（不改变自动调度计划；AI 闲话受服务端节流限制；请求完成后会在此处显示结果）。</source><value>Make the desktop pet say something now. This does not change the automatic schedule. AI chatter is rate-limited by the server; the result appears here when the request finishes.</value></string>
+  <string><source>第三方</source><value>Third-party</value></string>
+  <string><source>第三方 API 模型的本地对话仅保存在此设备，不会同步到 RAI 服务器。</source><value>Local conversations with third-party API models stay on this device and are not synced to the RAI server.</value></string>
+  <string><source>第三方模型对话</source><value>Third-party model conversations</value></string>
+  <string><source>第三方模型对话保存到本地</source><value>Save third-party conversations locally</value></string>
+  <string><source>第三方模型对话缓存</source><value>Third-party conversation cache</value></string>
+  <string><source>第三方模型对话缓存已清除</source><value>Third-party conversation cache cleared</value></string>
+  <string><source>等待中</source><value>Waiting</value></string>
+  <string><source>等待本机处理</source><value>Waiting for this PC</value></string>
+  <string><source>等待本机核对连接安全码和工作目录</source><value>Waiting for this PC to verify the security code and working folder</value></string>
+  <string><source>等待本机确认本次操作</source><value>Waiting for approval on this PC</value></string>
+  <string><source>等待结果超时。请确认 CX RAI 正在运行（窗口可以最小化），然后点“重试”。</source><value>Timed out waiting for a result. Make sure CX RAI is running (it can be minimized), then click Retry.</value></string>
+  <string><source>等待验证码</source><value>Waiting for verification code</value></string>
+  <string><source>答：CX RAI 的账号系统主要用于同步用户信息、统计应用使用情况以及支持 RAI 项目的持续开发。</source><value>A: CX RAI accounts sync user information, record app usage and support continued development of RAI.</value></string>
+  <string><source>答：RAI 的账号系统主要用于同步用户信息、统计应用使用情况以及支持 RAI 项目的持续开发。</source><value>A: RAI accounts sync user information, record app usage and support continued development of RAI.</value></string>
+  <string><source>签到中...</source><value>Checking in...</value></string>
+  <string><source>签到失败</source><value>Check-in failed</value></string>
+  <string><source>签到成功</source><value>Checked in</value></string>
+  <string><source>签名验证失败 · 已导入至第三方 AI 本地对话。</source><value>Signature verification failed - Imported as a local third-party AI conversation.</value></string>
+  <string><source>简体中文</source><value>Simplified Chinese</value></string>
+  <string><source>管理 RAI 保存的长期记忆。临时对话不会读取长期记忆。</source><value>Manage long-term memories saved by RAI. Temporary chats do not read long-term memory.</value></string>
+  <string><source>管理 Windows 11 云母效果和 Windows 10 侧边栏亚克力效果。</source><value>Manage Windows 11 Mica and Windows 10 sidebar acrylic effects.</value></string>
+  <string><source>管理员权限写入失败（退出码 </source><value>Administrator write failed (exit code </value></string>
+  <string><source>管理员模式设置失败</source><value>Could not change administrator mode</value></string>
+  <string><source>管理长期记忆和个人偏好</source><value>Manage long-term memory and preferences</value></string>
+  <string><source>系统 UAC 已被禁用或当前账户无法提权，无法以管理员权限执行。</source><value>Windows UAC is disabled or this account cannot elevate. The operation cannot run as administrator.</value></string>
+  <string><source>系统信息: {0} {1}</source><value>System information: {0} {1}</value></string>
+  <string><source>系统划词</source><value>System-wide selection tools</value></string>
+  <string><source>系统未允许后台处理服务。主窗口将保留，以确保划词和翻译可用。</source><value>Windows did not allow background processing. The main window will stay open so selection tools and translation remain available.</value></string>
+  <string><source>系统版本：</source><value>System version: </value></string>
+  <string><source>繁体中文</source><value>Traditional Chinese</value></string>
+  <string><source>约 28 天签到可兑换</source><value>Redeem after about 28 days of check-ins</value></string>
+  <string><source>线路</source><value>Route</value></string>
+  <string><source>线路已切换</source><value>Route changed</value></string>
+  <string><source>线路自动择优</source><value>Automatic route selection</value></string>
+  <string><source>终止导入</source><value>Cancel import</value></string>
+  <string><source>结果提交未确认（结果未知）；不会自动重新执行此任务</source><value>Result submission was not confirmed. The outcome is unknown; this task will not run again automatically.</value></string>
+  <string><source>结果超限；请缩小查询范围，文件未被删除。</source><value>The result exceeds the limit. Narrow your query; no files were deleted.</value></string>
+  <string><source>继续导出</source><value>Continue export</value></string>
+  <string><source>续期 30 天</source><value>Renew for 30 days</value></string>
+  <string><source>续期凭据尚未有效；等待 helper 后台续期</source><value>Renewal credentials are not valid yet. Waiting for Helper to renew them in the background.</value></string>
+  <string><source>缓存与存储</source><value>Cache and storage</value></string>
+  <string><source>缓存命中率 = 缓存读取 token / 总输入 token。Anthropic 的未缓存输入、缓存读取与缓存写入合并为总输入；不同请求不会把最终累计用量重复相加。模型名称按本机内置表显示，未知名称标为 other。</source><value>Cache hit rate = cache-read tokens / total input tokens. Anthropic uncached input, cache reads and cache writes are combined into total input. Final cumulative usage is not counted repeatedly across requests. Model names use the built-in catalog; unknown names appear as other.</value></string>
+  <string><source>缓存命中率：</source><value>Cache hit rate: </value></string>
+  <string><source>缓存读取 </source><value>Cache reads: </value></string>
+  <string><source>编辑 API</source><value>Edit API</value></string>
+  <string><source>缺少解释所需的对话信息。</source><value>The conversation details needed for an explanation are missing.</value></string>
+  <string><source>网络/服务暂不可用；暂停操作，重试原设备身份（不会自动注册）</source><value>Network or service unavailable. Operations are paused while the original device identity retries; no automatic registration.</value></string>
+  <string><source>网络异常；没有授予目录或工具权限。</source><value>Network error. No folder or tool permissions were granted.</value></string>
+  <string><source>网络或服务异常，请稍后重试。</source><value>Network or service error. Try again later.</value></string>
+  <string><source>网络请求失败（无法连接服务器）：</source><value>Network request failed (could not reach the server): </value></string>
+  <string><source>网络连接中断，未能接收完整回复。</source><value>The connection was interrupted before the full reply was received.</value></string>
+  <string><source>网络连接失败，请检查网络后重试。</source><value>Connection failed. Check your connection and try again.</value></string>
+  <string><source>置顶</source><value>Pin</value></string>
+  <string><source>置顶分类</source><value>Pinned section</value></string>
+  <string><source>置顶对话</source><value>Pinned conversations</value></string>
+  <string><source>置顶对话展开高度</source><value>Expanded pinned conversation height</value></string>
+  <string><source>置顶对话高度</source><value>Pinned conversation height</value></string>
+  <string><source>翻译</source><value>Translate</value></string>
+  <string><source>翻译 → </source><value>Translate to </value></string>
+  <string><source>翻译失败: </source><value>Translation failed: </value></string>
+  <string><source>翻译失败。</source><value>Translation failed.</value></string>
+  <string><source>翻译成</source><value> to </value></string>
+  <string><source>翻译请求失败，请重试。</source><value>Translation request failed. Try again.</value></string>
+  <string><source>翻译请求超时，请重试。</source><value>Translation request timed out. Try again.</value></string>
+  <string><source>聊天内容文字大小</source><value>Message text size</value></string>
+  <string><source>聊天字体大小</source><value>Chat text size</value></string>
+  <string><source>聊天显示与输入</source><value>Chat appearance and input</value></string>
+  <string><source>聊天记录保留条数</source><value>Chat history limit</value></string>
+  <string><source>联系我们</source><value>Contact us</value></string>
+  <string><source>联网搜索</source><value>Web search</value></string>
+  <string><source>背景亮度</source><value>Background brightness</value></string>
+  <string><source>背景图片</source><value>Background image</value></string>
+  <string><source>背景图片模糊度</source><value>Background image blur</value></string>
+  <string><source>背景图片模糊度（0-24 px）</source><value>Background image blur (0-24 px)</value></string>
+  <string><source>脱敏诊断 JSON</source><value>Redacted diagnostic JSON</value></string>
+  <string><source>自动压缩上下文</source><value>Automatic context compression</value></string>
+  <string><source>自动导入 CRF 文件</source><value>Import CRF files automatically</value></string>
+  <string><source>自动更新已关闭；仍可手动检查更新。</source><value>Automatic updates are off. You can still check manually.</value></string>
+  <string><source>自动检查并更新</source><value>Automatic updates</value></string>
+  <string><source>自动检查并更新（默认开启）</source><value>Automatic updates (on by default)</value></string>
+  <string><source>自动检测</source><value>Detect automatically</value></string>
+  <string><source>自动登录</source><value>Automatic sign-in</value></string>
+  <string><source>自动（选最新）</source><value>Automatic (newest version)</value></string>
+  <string><source>自定义 API Key 功能旨在为高级用户提供更多选择，同时保持普通用户开箱即用的体验。</source><value>Custom API keys give advanced users more choice while keeping the app ready to use for everyone else.</value></string>
+  <string><source>自定义 API 不支持附件</source><value>Custom API attachments unavailable</value></string>
+  <string><source>自定义 API 和本地设置已导入。请妥善处理备份文件，谨防 API Key 泄露。</source><value>Custom APIs and local settings imported. Keep the backup secure to prevent API key exposure.</value></string>
+  <string><source>自定义 API 未配置，无法压缩上下文</source><value>Configure a custom API before compressing context</value></string>
+  <string><source>自定义 API 流式 usage（默认关闭）</source><value>Custom API streaming usage (off by default)</value></string>
+  <string><source>自定义 API 管理</source><value>Custom APIs</value></string>
+  <string><source>自定义 API 配置不完整，请在设置中重新导入。</source><value>Custom API configuration is incomplete. Import it again in Settings.</value></string>
+  <string><source>自定义 CX RAI 内按钮、选中项等强调主题色，不再跟随系统。</source><value>Choose an accent color for buttons and selected items in CX RAI instead of following Windows.</value></string>
+  <string><source>自定义强调主题色、界面背景和桌面视觉效果。RAI 的基础行为规则由应用内置，不能修改。</source><value>Customize the accent color, app background and desktop effects. RAI core behavior rules are built in and cannot be changed.</value></string>
+  <string><source>自定义强调色</source><value>Custom accent color</value></string>
+  <string><source>自定义强调色（#RRGGBB，缺失表示跟随系统）</source><value>Custom accent color (#RRGGBB; unset follows Windows)</value></string>
+  <string><source>自定义状态栏颜色…</source><value>Custom status bar color...</value></string>
+  <string><source>自定义颜色…</source><value>Custom color...</value></string>
+  <string><source>自适应</source><value>Adaptive</value></string>
+  <string><source>良好回复</source><value>Good response</value></string>
+  <string><source>英语</source><value>English</value></string>
+  <string><source>菜单和侧边栏默认跟随系统透明效果；手动开启后忽略系统透明效果开关。高对比度、旧系统或不支持的显卡仍使用清晰的不透明背景。</source><value>Menus and the sidebar follow Windows transparency by default. On overrides that setting. High contrast, older Windows versions and unsupported GPUs still use a clear, opaque fallback.</value></string>
+  <string><source>葡萄牙语</source><value>Portuguese</value></string>
+  <string><source>表格</source><value>Table</value></string>
+  <string><source>西班牙语</source><value>Spanish</value></string>
+  <string><source>覆盖并导入</source><value>Replace and import</value></string>
+  <string><source>解释</source><value>Explain</value></string>
+  <string><source>解释  ·  </source><value>Explanation - </value></string>
+  <string><source>解释请求失败，请重试。</source><value>Explanation request failed. Try again.</value></string>
+  <string><source>解释请求超时，请重试。</source><value>Explanation request timed out. Try again.</value></string>
+  <string><source>解除外部目录</source><value>Disconnect external folder</value></string>
+  <string><source>记住密码</source><value>Remember password</value></string>
+  <string><source>记忆操作失败。</source><value>Memory operation failed.</value></string>
+  <string><source>设备/认证已失效；请在本机重新启用，不会自动注册</source><value>Device or authentication expired. Enable again on this PC; no automatic registration.</value></string>
+  <string><source>设备：</source><value>Device: </value></string>
+  <string><source>设置</source><value>Settings</value></string>
+  <string><source>设置备份</source><value>Settings backup</value></string>
+  <string><source>设置已导入。请检查自定义 API 配置后再发送请求。</source><value>Settings imported. Check your custom API configuration before sending requests.</value></string>
+  <string><source>设置已导出。文件包含 API Key，请妥善保存并避免分享。</source><value>Settings exported. The file contains API keys; keep it secure and do not share it.</value></string>
+  <string><source>识别图片文字</source><value>Recognize image text</value></string>
+  <string><source>识别本机并同步设备名称、系统版本和浏览器内核。</source><value>Identify this device and sync its name, system version and browser engine.</value></string>
+  <string><source>诊断已保存。分享前可以自行检查文件；应用不会自动上传。</source><value>Diagnostics saved. Review the file before sharing it; the app never uploads it automatically.</value></string>
+  <string><source>诊断日志</source><value>Diagnostic logs</value></string>
+  <string><source>询问任何问题 :D</source><value>Ask anything :D</value></string>
+  <string><source>询问选区</source><value>Ask about selection</value></string>
+  <string><source>询问选择区域</source><value>Ask about selected text</value></string>
+  <string><source>该名称与内置技能冲突，请改用其他名字</source><value>This name conflicts with a built-in skill. Choose another name.</value></string>
+  <string><source>该名称无效，不能为空或使用默认占位标题。</source><value>Enter a valid name, not an empty or placeholder title.</value></string>
+  <string><source>该地址返回的是网页而不是技能文件，请使用 raw 直链</source><value>This URL returns a web page, not a skill file. Use a raw file URL.</value></string>
+  <string><source>该对话不存在或已被删除。</source><value>This conversation does not exist or was deleted.</value></string>
+  <string><source>该文件已不在工作目录中，可能已被移动或删除。</source><value>This file is no longer in the working folder. It may have been moved or deleted.</value></string>
+  <string><source>该格式不自动打开，请选择另存为后自行检查。</source><value>This format is not opened automatically. Choose Save as and inspect the file yourself.</value></string>
+  <string><source>该附件仅保留数天，已无法从服务器下载。</source><value>This attachment was kept for only a few days and can no longer be downloaded.</value></string>
+  <string><source>语言更改将在下次启动 CX RAI 时生效，不会中断当前对话或清除草稿。</source><value>Language changes take effect next time you start CX RAI. Current conversations and drafts are preserved.</value></string>
+  <string><source>语音输入</source><value>Voice input</value></string>
+  <string><source>请先在 CX RAI 登录与 Web 相同的账号，然后重新打开此链接。</source><value>Sign in to CX RAI with the same account used on Web, then open this link again.</value></string>
+  <string><source>请先填写技能下载地址（http/https 直链或 GitHub 地址）。</source><value>Enter a skill download URL (HTTP(S) direct link or GitHub URL) first.</value></string>
+  <string><source>请先完成每一个问题，也可以填写自己的回答。</source><value>Answer every question first. You can also enter your own answers.</value></string>
+  <string><source>请先登录后再导出官方对话。</source><value>Sign in before exporting an official conversation.</value></string>
+  <string><source>请先登录账号。</source><value>Sign in to your account first.</value></string>
+  <string><source>请先确认本次会话的研究配置。</source><value>Confirm the research configuration for this conversation first.</value></string>
+  <string><source>请关闭提示后重试。若仍失败，请在反馈中说明操作时间，以便核对诊断日志。</source><value>Close this message and try again. If it still fails, include the time of the problem in your feedback so diagnostic logs can be checked.</value></string>
+  <string><source>请填写所有字段</source><value>Fill in all fields</value></string>
+  <string><source>请填写有效的 HTTPS 服务器地址</source><value>Enter a valid HTTPS server URL</value></string>
+  <string><source>请把下面的文本从</source><value>Translate the following text from </value></string>
+  <string><source>请把下面的文本翻译成</source><value>Translate the following text into </value></string>
+  <string><source>请求失败: </source><value>Request failed: </value></string>
+  <string><source>请求失败，请重试。</source><value>Request failed. Try again.</value></string>
+  <string><source>请求模型：</source><value>Requested model: </value></string>
+  <string><source>请求诊断、token 用量、缓存率和服务器</source><value>Request diagnostics, token usage, cache hit rates and server</value></string>
+  <string><source>请求诊断已关闭。开启后发送新消息，再到此页查看；不会补录历史消息。</source><value>Request diagnostics are off. Enable them and send a new message to see results here. Previous messages are not backfilled.</value></string>
+  <string><source>请求详情</source><value>Request details</value></string>
+  <string><source>请说出要输入的消息</source><value>Speak your message</value></string>
+  <string><source>请输入双因素验证码</source><value>Enter your two-factor verification code</value></string>
+  <string><source>请输入密码</source><value>Enter your password</value></string>
+  <string><source>请输入有效的 HTTP 或 HTTPS 根地址，例如 https://rai.rick.sarl:3005</source><value>Enter a valid HTTP or HTTPS root URL, such as https://rai.rick.sarl:3005</value></string>
+  <string><source>请输入有效的 HTTPS 地址，例如 https://rai.rick.sarl</source><value>Enter a valid HTTPS URL, such as https://rai.rick.sarl</value></string>
+  <string><source>请输入邮箱</source><value>Enter your email address</value></string>
+  <string><source>请选择</source><value>Select an option</value></string>
+  <string><source>请选择 1–4 个不同的有效子模型。</source><value>Choose 1-4 different supported discussion models.</value></string>
+  <string><source>请选择 JPG、PNG、GIF 或 WebP 图片</source><value>Choose a JPG, PNG, GIF or WebP image</value></string>
+  <string><source>请选择头像图片</source><value>Choose an avatar image</value></string>
+  <string><source>请选择快速或深度研究。</source><value>Choose quick or deep research.</value></string>
+  <string><source>请选择有效的主控模型。</source><value>Choose a supported coordinator model.</value></string>
+  <string><source>请重新登录。</source><value>Sign in again.</value></string>
+  <string><source>读取失败: </source><value>Read failed: </value></string>
+  <string><source>读取技能</source><value>Read skill</value></string>
+  <string><source>读取技能列表失败。</source><value>Could not read the skill list.</value></string>
+  <string><source>读取文件</source><value>Read file</value></string>
+  <string><source>读取文档失败: </source><value>Could not read document: </value></string>
+  <string><source>读取本机文件</source><value>Read local file</value></string>
+  <string><source>读取附件</source><value>Read attachment</value></string>
+  <string><source>调整侧边栏、聊天和默认模型。</source><value>Adjust the sidebar, chat and default model.</value></string>
+  <string><source>调整汉堡菜单中对话、文件夹与操作项的文字大小。</source><value>Adjust the text size of conversations, folders and actions in the sidebar menu.</value></string>
+  <string><source>调整顺序失败</source><value>Could not change order</value></string>
+  <string><source>调节图片背景亮度；100% 为原图，数值越低越暗。</source><value>Adjust image background brightness. 100% shows the original image; lower values make it darker.</value></string>
+  <string><source>账号或服务器已变更；连接已停止，需要重新明确启用</source><value>Account or server changed. The connection stopped and must be enabled again explicitly.</value></string>
+  <string><source>账号文件</source><value>Account files</value></string>
+  <string><source>账户</source><value>Account</value></string>
+  <string><source>账户设置</source><value>Account settings</value></string>
+  <string><source>越南语</source><value>Vietnamese</value></string>
+  <string><source>跟随系统</source><value>Follow system</value></string>
+  <string><source>跟随系统（默认）</source><value>Follow system (default)</value></string>
+  <string><source>跟随顶栏</source><value>Follow top bar</value></string>
+  <string><source>路径无效（不允许绝对路径、盘符或 .. 穿越）</source><value>Invalid path (absolute paths, drive letters and .. traversal are not allowed)</value></string>
+  <string><source>轮</source><value>rounds</value></string>
+  <string><source>软件客户端身份验证失败（HTTP </source><value>Client verification failed (HTTP </value></string>
+  <string><source>较差回复</source><value>Poor response</value></string>
+  <string><source>辅助程序报错时显示 Windows 通知</source><value>Show Windows notifications for Helper errors</value></string>
+  <string><source>辅助程序错误通知（默认关闭）</source><value>Helper error notifications (off by default)</value></string>
+  <string><source>辅助进程未能启动，请重新打开 CX RAI 后重试。</source><value>Helper could not start. Reopen CX RAI and try again.</value></string>
+  <string><source>输入 </source><value>Input </value></string>
+  <string><source>输入 API Key</source><value>Enter API key</value></string>
+  <string><source>输入框中有未发送的草稿，请先处理草稿；不会覆盖你的文字。</source><value>You have an unsent draft. Send or clear it first; your text will not be overwritten.</value></string>
+  <string><source>输入消息开始对话</source><value>Enter a message to start a conversation</value></string>
+  <string><source>输入消息，@ 技能</source><value>Message, @ skill</value></string>
+  <string><source>输入消息，输入 @ 调用技能；可粘贴文件或图片</source><value>Enter a message, type @ for skills, or paste a file or image</value></string>
+  <string><source>输入用户名</source><value>Enter username</value></string>
+  <string><source>输入语言</source><value>Input language</value></string>
+  <string><source>输入身份验证器验证码或恢复码</source><value>Enter an authenticator code or recovery code</value></string>
+  <string><source>输出语言</source><value>Output language</value></string>
+  <string><source>输出速率：</source><value>Output speed: </value></string>
+  <string><source>返回对话</source><value>Back to conversation</value></string>
+  <string><source>返回登录</source><value>Back to sign-in</value></string>
+  <string><source>返回设置</source><value>Back to settings</value></string>
+  <string><source>返回账户</source><value>Back to account</value></string>
+  <string><source>这不是有效的 CX RAI CRF 文件。</source><value>This is not a valid CX RAI CRF file.</value></string>
+  <string><source>这将立即退出包括本机在内的所有登录设备。</source><value>This immediately signs out all devices, including this one.</value></string>
+  <string><source>进行中</source><value>In progress</value></string>
+  <string><source>远程执行 · 由 Web 授权（逐次或持续授权）</source><value>Remote execution - Web approval (one-time or ongoing)</value></string>
+  <string><source>远程执行中 · 本机已确认</source><value>Remote execution in progress - Approved on this PC</value></string>
+  <string><source>远程执行中 · 由 Web </source><value>Remote execution in progress - Web </value></string>
+  <string><source>远程执行已关闭</source><value>Remote execution disabled</value></string>
+  <string><source>远程控制需要 HTTPS 服务器。</source><value>Remote control requires an HTTPS server.</value></string>
+  <string><source>远程数据超限。</source><value>Remote data exceeds the limit.</value></string>
+  <string><source>连接失败: {0}</source><value>Connection failed: {0}</value></string>
+  <string><source>连接已中断，回答可能尚未完成。请重试；已有内容已保留。</source><value>The connection was interrupted; the answer may be incomplete. Try again. Received content is preserved.</value></string>
+  <string><source>连接请求已过期、协议/目录不可用或授权被撤销；未授权。旧目录请在本机重新选择。</source><value>The connection request expired, its protocol or folder is unavailable, or approval was revoked. No access was granted. Select the folder again on this PC.</value></string>
+  <string><source>退出</source><value>Exit</value></string>
+  <string><source>退出应用和辅助程序</source><value>Exit app and Helper</value></string>
+  <string><source>退出登录</source><value>Sign out</value></string>
+  <string><source>适合重度使用场景</source><value>For heavy use</value></string>
+  <string><source>选区解释</source><value>Selection explanation</value></string>
+  <string><source>选择 CX RAI 完成登录恢复后显示的内容；新对话会在首次发送内容时创建。</source><value>Choose what appears after CX RAI restores your sign-in. A new conversation is created only when you send the first message.</value></string>
+  <string><source>选择一个分类以管理 RAI。</source><value>Choose a category to manage RAI.</value></string>
+  <string><source>选择位置...</source><value>Choose location...</value></string>
+  <string><source>选择图片</source><value>Choose image</value></string>
+  <string><source>选择复制消息</source><value>Select messages to copy</value></string>
+  <string><source>选择外部技能目录</source><value>Choose external skills folder</value></string>
+  <string><source>选择对话分类默认展开还是折叠。</source><value>Choose whether the conversation section starts expanded or collapsed.</value></string>
+  <string><source>选择左侧的对话开始聊天</source><value>Choose a conversation on the left to start chatting</value></string>
+  <string><source>选择已保留；请等待当前生成结束后发送。</source><value>Your selection is preserved. Wait until generation finishes before sending.</value></string>
+  <string><source>选择并授权一个工作目录；不会授予整个磁盘访问权。联网搜索和显示图片不需要此权限。</source><value>Select and authorize a working folder. This does not grant access to the whole disk. Web search and online images do not need this permission.</value></string>
+  <string><source>选择技能</source><value>Choose skill</value></string>
+  <string><source>选择此文件夹作为工作目录</source><value>Use this folder as the working folder</value></string>
+  <string><source>选择消息复制</source><value>Select messages to copy</value></string>
+  <string><source>选择线路失败</source><value>Could not select route</value></string>
+  <string><source>选择置顶分类默认展开还是折叠。</source><value>Choose whether the pinned section starts expanded or collapsed.</value></string>
+  <string><source>选词解释失败。</source><value>Selection explanation failed.</value></string>
+  <string><source>逐次授权</source><value>One-time approval</value></string>
+  <string><source>通用</source><value>General</value></string>
+  <string><source>通知</source><value>Notifications</value></string>
+  <string><source>邮箱</source><value>Email</value></string>
+  <string><source>重命名</source><value>Rename</value></string>
+  <string><source>重命名失败</source><value>Rename failed</value></string>
+  <string><source>重命名技能</source><value>Rename skill</value></string>
+  <string><source>重命名技能失败</source><value>Could not rename skill</value></string>
+  <string><source>重命名文件夹</source><value>Rename folder</value></string>
+  <string><source>重命名显示名</source><value>Rename display name</value></string>
+  <string><source>重新生成</source><value>Regenerate</value></string>
+  <string><source>重新编辑</source><value>Edit and resend</value></string>
+  <string><source>重新编辑不支持附件</source><value>Attachments unavailable when editing</value></string>
+  <string><source>重新编辑消息时暂不支持更换或新增附件，请先移除附件后重试。</source><value>Changing or adding attachments is not supported when editing a message. Remove the attachment and try again.</value></string>
+  <string><source>重新选择工作目录</source><value>Select working folder again</value></string>
+  <string><source>重试</source><value>Retry</value></string>
+  <string><source>重试加载</source><value>Retry loading</value></string>
+  <string><source>重试预览</source><value>Retry preview</value></string>
+  <string><source>钩子</source><value>Hook</value></string>
+  <string><source>链接 7 天有效；可从会话更多菜单随时撤销。接收方可在网页查看，或通过网页打开 CX RAI。</source><value>This link is valid for 7 days and can be revoked from the conversation menu at any time. Recipients can view it on the web or open CX RAI from the web page.</value></string>
+  <string><source>链接无效或网络异常，请稍后重试。</source><value>The link is invalid or the network is unavailable. Try again later.</value></string>
+  <string><source>错误：不支持该文档格式（仅支持 docx / xlsx / pptx / pdf）。</source><value>Error: Unsupported document format (supported: docx / xlsx / pptx / pdf).</value></string>
+  <string><source>错误：文件名无效</source><value>Error: Invalid filename</value></string>
+  <string><source>错误：源路径无效</source><value>Error: Invalid source path</value></string>
+  <string><source>错误：目标路径无效</source><value>Error: Invalid destination path</value></string>
+  <string><source>错误：路径无效（不允许绝对路径、盘符或 .. 穿越）</source><value>Error: Invalid path (absolute paths, drive letters and .. traversal are not allowed)</value></string>
+  <string><source>长期记忆</source><value>Long-term memory</value></string>
+  <string><source>长期记忆和个人偏好管理</source><value>Long-term memory and preferences</value></string>
+  <string><source>问：为什么使用自己的 API Key，仍然需要登录 RAI 账号？</source><value>Q: Why do I need to sign in to RAI when using my own API key?</value></string>
+  <string><source>闲话频率</source><value>Chatter frequency</value></string>
+  <string><source>阿拉伯语</source><value>Arabic</value></string>
+  <string><source>附件</source><value>Attachment</value></string>
+  <string><source>附件已过期</source><value>Attachment expired</value></string>
+  <string><source>隐藏宠物</source><value>Hide pet</value></string>
+  <string><source>需要双因素验证码</source><value>Two-factor verification required</value></string>
+  <string><source>需要安装地址</source><value>Installation URL required</value></string>
+  <string><source>韩语</source><value>Korean</value></string>
+  <string><source>页面暂时无法打开</source><value>Page temporarily unavailable</value></string>
+  <string><source>预览</source><value>Preview</value></string>
+  <string><source>预览图片</source><value>Preview image</value></string>
+  <string><source>首字 </source><value>First content: </value></string>
+  <string><source>验 证</source><value>Verify</value></string>
+  <string><source>验证</source><value>Verify</value></string>
+  <string><source>验证中...</source><value>Verifying...</value></string>
+  <string><source>高</source><value>High</value></string>
+  <string><source>高（更不透明）</source><value>High (more opaque)</value></string>
+  <string><source>麦克风权限未授予。请在 Windows 设置中允许 CX RAI 使用麦克风。</source><value>Microphone permission was not granted. Allow CX RAI to use the microphone in Windows Settings.</value></string>
+  <string><source>默认关闭。启用后仅为后续自定义 API 请求添加 stream_options.include_usage；部分服务不支持此参数，遇到 400 请关闭。不自动重发请求，也不改变正式服务端的协议。</source><value>is turned off by default. After enabling, only stream_options.include_usage will be added for subsequent custom API requests; some services do not support this parameter, please close if you encounter 400. It does not automatically resend the request, nor does it change the protocol of the official server.</value></string>
+  <string><source>默认关闭并使用正式 CRF 服务。开启后仅替换签名和公钥接口，不影响验证页、登录及普通对话请求。</source><value>Off by default; uses the official CRF service. Enabling replaces only signing and public key endpoints, not verification pages, sign-in or ordinary conversation requests.</value></string>
+  <string><source>默认关闭；开启后，辅助程序启动失败、操作超时或返回错误时会通知。</source><value>Off by default. When enabled, you receive notifications if Helper cannot start, an operation times out or an error is returned.</value></string>
+  <string><source>默认安装在应用沙箱内（LocalState\skills）。若要用外部目录（如 ~/.vibe/skills），先把它选为技能目录。</source><value>Skills are installed in the app sandbox (LocalState\skills) by default. To use an external folder such as ~/.vibe/skills, select it as the skills folder first.</value></string>
+  <string><source>首次使用智能模型和 low 思考，之后记住上次选择的模型与思考等级。手动开启思考时使用自适应。GPT 6.2 Sol 不支持关闭思考，返回的思考内容会显示。智能模型由服务端配置。</source><value>New users start with Smart Model and low reasoning. Your last model and reasoning level are remembered. Turning thinking on selects Adaptive. GPT 6.2 Sol cannot disable thinking; returned reasoning is shown. Smart Model routing is configured by the server.</value></string>
+  <string><source>该模型不支持关闭思考</source><value>This model does not support turning thinking off.</value></string>
+  <string><source>默认模型</source><value>Default model</value></string>
+  <string><source>默认跟随系统；也可以强制 CX RAI 使用浅色或深色显示。</source><value>Follow Windows by default, or choose light or dark for CX RAI.</value></string>
+  <string><source>（仅使用同时上报输入与缓存 token 的 </source><value>(only requests reporting both input and cached tokens; </value></string>
+  <string><source>（共 </source><value>(total </value></string>
+  <string><source>（写入单元格/公式/图表，会覆盖保存）</source><value>(writes cells, formulas or charts and overwrites the saved file)</value></string>
+  <string><source>（含 </source><value>(including </value></string>
+  <string><source>（如需在受保护位置写入，请在系统授权窗口点击"是"后重试）</source><value>(To write to a protected location, approve the Windows administrator prompt, then try again)</value></string>
+  <string><source>（工作目录内，不可撤销）</source><value>(within the working folder; cannot be undone)</value></string>
+  <string><source>（工作目录）</source><value>(working folder)</value></string>
+  <string><source>（工作目录，会覆盖保存）</source><value>(working folder; overwrites the saved file)</value></string>
+  <string><source>（已省略部分）</source><value>(some omitted)</value></string>
+  <string><source>（无描述）</source><value>(No description)</value></string>
+  <string><source>（本地摘要）</source><value>(local summary)</value></string>
+  <string><source>（本机）</source><value>(this PC)</value></string>
+  <string><source>（涉及删除/清理后果，请确认）</source><value>(deletes or clears data; confirmation required)</value></string>
+  <string><source>（涉及联网同步，请确认）</source><value>(syncs online; confirmation required)</value></string>
+  <string><source>（默认全部可用，按需读取；@ 为明确使用要求）。</source><value>(all enabled by default, read on demand; @ explicitly requires use).</value></string>
+  <string><source>） · 输出 </source><value>) - Output </value></string>
+  <string><source>）；关闭窗口或托盘退出时自动更新。</source><value>); installation runs when the window or tray exits.</value></string>
+  <string><source>，修改时间 </source><value>, modified </value></string>
+  <string><source>，当前许可状态以 Web 为准</source><value>, current approval status is shown on Web</value></string>
+  <string><source>，系统将按实测延迟自动选择更优线路。</source><value>. The best route is selected automatically using measured latency.</value></string>
+  <string><source>，该目录已登记为外部技能目录。</source><value>. This folder is registered as an external skills folder.</value></string>
+  <string><source>，路径 </source><value>, path </value></string>
+  <string><source>：自定义回答</source><value>: custom answer</value></string>
+  <string><source>；PC 可随时关闭</source><value>; disable anytime on this PC</value></string>
+  <string><source>；参与：</source><value>; Participants: </value></string>
+  <string><source>；最多 </source><value>; Up to </value></string>
+  <string><source>；最近一次执行：</source><value>; Last run: </value></string>
+  <string><source>执行过程</source><value>Execution</value></string>
+  <string><source>工具调用</source><value>Tool activity</value></string>
+  <string><source>工具</source><value>Tool</value></string>
+  <string><source>参数</source><value>Arguments</value></string>
+  <string><source>结果</source><value>Result</value></string>
+  <string><source>状态</source><value>Status</value></string>
+  <string><source>附件缓存</source><value>Attachment cache</value></string>
+  <string><source>发送的截图和文件会保留一份本机副本，并向 RAI 提供可用路径。默认自动清理 7 天未使用的副本，不删除原始文件；正在使用的文件不会被清除。</source><value>Sent screenshots and files keep a local copy with an available path for RAI. Copies unused for 7 days are automatically removed by default. Originals and files in active use are not deleted.</value></string>
+  <string><source>自动清理 7 天未使用的附件</source><value>Automatically remove attachments unused for 7 days</value></string>
+  <string><source>清除附件缓存</source><value>Clear attachment cache</value></string>
+  <string><source>附件缓存：{0:F1} MB</source><value>Attachment cache: {0:F1} MB</value></string>
+  <string><source>暂时无法读取附件缓存大小。</source><value>The attachment cache size is temporarily unavailable.</value></string>
+  <string><source>仅清除此账号的本机附件副本，不删除原始文件或服务器附件。正在生成或使用的文件会保留。</source><value>Only local attachment copies for this account are removed. Original files, server attachments and files currently in use are kept.</value></string>
+  <string><source>附件缓存已清除</source><value>Attachment cache cleared</value></string>
+  <string><source>部分附件暂时无法清除，请稍后重试。</source><value>Some attachments could not be removed. Please try again later.</value></string>
+  <string><source>本轮内容仍保留在页面中，但暂时无法保存到本机。请检查可用存储空间后重试。</source><value>This turn remains visible, but could not be saved locally. Check available storage and try again.</value></string>
+  <string><source>触摸与悬停光晕</source><value>Touch and hover glow</value></string>
+  <string><source>记忆备份</source><value>Memory backups</value></string>
+  <string><source>删除所选记忆</source><value>Delete selected memories</value></string>
+  <string><source>导出当前对话</source><value>Export current conversation</value></string>
+  <string><source>无需登录即可阅读；登录后可选择导入自己的对话列表并继续交流。</source><value>Read without signing in. Sign in to import a copy into your conversation list and continue.</value></string>
+  <string><source>请在分享来源的 RAI Web 登录并导入，或先在 CX RAI 设置相同的服务器。</source><value>Sign in and import on the source RAI Web, or select the same server in CX RAI first.</value></string>
+  <string><source>导入并继续</source><value>Import and continue</value></string>
+  <string><source>登录后导入</source><value>Sign in to import</value></string>
+  <string><source>登录状态或服务器已变化，请重新打开分享。</source><value>Your sign-in or server changed. Open the share again.</value></string>
+  <string><source>账号或服务器已变化，请重新打开分享。</source><value>Your account or server changed. Open the share again.</value></string>
+  <string><source>账号已变化，请重新打开分享。</source><value>Your account changed. Open the share again.</value></string>
+  <string><source>无法导入，请检查登录状态或分享是否已过期。</source><value>Cannot import. Check your sign-in or whether the share expired.</value></string>
+  <string><source>服务器未返回有效的导入对话。</source><value>The server did not return a valid imported conversation.</value></string>
+  <string><source>未找到结果</source><value>No results found</value></string>
+  <string><source>管理员面板</source><value>Administrator</value></string>
+<string><source>Agent 模式</source><value>Agent mode</value></string>
+<string><source>Agent 工作目录</source><value>Agent workspace</value></string>
+<string><source>编码命令</source><value>Coding commands</value></string>
+<string><source>极简编码</source><value>Minimal coding</value></string>
+<string><source>审查变更</source><value>Review changes</value></string>
+<string><source>审查代码</source><value>Audit code</value></string>
+<string><source>技术债务</source><value>Technical debt</value></string>
+<string><source>节省基准</source><value>Savings benchmark</value></string>
+<string><source>编码技能帮助</source><value>Coding skill help</value></string>
+<string><source>自然写作</source><value>Natural writing</value></string>
+<string><source>技能适用模式</source><value>Skill mode</value></string>
+<string><source>Humanizer：减少文字中的 AI 写作痕迹。默认关闭，需手动开启。</source><value>Humanizer removes AI writing patterns. Off by default; enable it manually.</value></string>
+<string><source>用最小完整改动完成编码任务。Agent 模式默认启用。</source><value>Complete coding tasks with the smallest complete change. Enabled by default in Agent mode.</value></string>
+<string><source>审查代码变更的逻辑、安全、性能与必要性。</source><value>Review changes for correctness, safety, performance and necessity.</value></string>
+<string><source>审计整个仓库，按严重程度报告问题，不修改代码。</source><value>Audit the repository and rank findings without changing code.</value></string>
+<string><source>整理代码中明确标注的暂缓事项。</source><value>List explicitly marked deferred work in the code.</value></string>
+<string><source>展示上游公开性能与成本基准，不虚构当前仓库节省量。</source><value>Show published upstream performance and cost benchmarks, without inventing savings for this repository.</value></string>
+<string><source>查看极简编码的级别和命令帮助。</source><value>View minimal coding levels and command help.</value></string>
+<string><source>此命令的技能未在当前模式启用，请开启 Agent 模式或在技能设置中启用。</source><value>This skill is disabled in the current mode. Turn on Agent mode or enable it in skill settings.</value></string>
+  <string><source>此对话使用过 Agent 模式</source><value>This conversation has used Agent mode</value></string>
+  <string><source>此对话使用过 Agent 模式
+最近工作目录：</source><value>This conversation has used Agent mode
+Last workspace:</value></string>
+  <string><source>Agent 工作目录不可用</source><value>Agent workspace unavailable</value></string>
+  <string><source>此对话使用了 Agent 工作目录：
+</source><value>This conversation used an Agent workspace:
+</value></string>
+  <string><source>当前对话已绑定 Agent 工作目录：</source><value>This conversation is linked to the Agent workspace:</value></string>
+  <string><source>当前设备不支持 Agent 工作目录。</source><value>This device does not support Agent workspaces.</value></string>
+  <string><source>请先登录 RAI 账号后使用自定义 API。</source><value>Sign in with your RAI account to use a custom API.</value></string>
+  <string><source>无法验证 RAI 登录状态，请登录后重试自定义 API。</source><value>Could not verify your RAI session. Sign in and try the custom API again.</value></string>
+  <string><source>请求流式用量</source><value>Request stream usage</value></string>
+  <string><source>自定义 API 需登录 RAI 账号。日志记录用量、缓存读取和写入，不上传 Key 或正文；服务商不支持流式用量时可关闭，未知数据不会记为零。</source><value>Custom APIs require a RAI account. Logs include token usage and cache reads and writes, excluding keys and message text. Turn usage reporting off if your provider does not support it. Unreported values remain unknown.</value></string>
+  <string><source>第三方对话同步到 RAI 账号，API Key 只保存在本机并直连服务商。日志仅记录用量与缓存计费；服务商不支持流式用量时可关闭，未知数据不会记为零。</source><value>Third-party conversations sync to your RAI account. API keys stay on this device and go directly to your provider. Activity logs contain only usage and cache billing. Disable usage reporting if unsupported; missing values remain unknown.</value></string>
+  <string><source>第三方对话同步失败，已有内容保留在本机。请刷新会话后重试。</source><value>Third-party conversation sync failed. Existing content is kept on this device. Refresh the conversation and try again.</value></string>
+  <string><source>本轮内容仍保留在页面中，本机保存或服务器同步失败。请检查网络和存储后重试。</source><value>This turn is still visible, but local saving or cloud sync failed. Check your connection and storage, then try again.</value></string>
+  <string><source>登录状态已失效，请打开 CX RAI 重新登录。</source><value>Your session expired. Open CX RAI and sign in again.</value></string>
+  <string><source>划词功能已关闭。</source><value>Text selection features are turned off.</value></string>
+  <string><source>没有收到结果。</source><value>No result was received.</value></string>
+  <string><source>请求已取消。</source><value>Request cancelled.</value></string>
+  <string><source>请求已取消或超时；请确认登录状态后重试。</source><value>The request was cancelled or timed out. Check your sign-in status and try again.</value></string>
+  <string><source>网络请求失败，请重试。</source><value>The network request failed. Try again.</value></string>
+</strings>
