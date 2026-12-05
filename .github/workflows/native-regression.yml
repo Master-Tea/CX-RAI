@@ -60,6 +60,13 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw 'Hidden pet input regression failed' }
           powershell -NoProfile -ExecutionPolicy Bypass -File Tests/TeaMotionRegression.ps1
           if ($LASTEXITCODE -ne 0) { throw 'Tea motion and appearance regression failed' }
+      - name: Register x64 SDK frameworks for UWP activation tests
+        shell: powershell
+        run: |
+          $sdk = Join-Path ${env:ProgramFiles(x86)} 'Microsoft SDKs/Windows Kits/10/ExtensionSDKs'
+          foreach ($framework in @('Microsoft.VCLibs/14.0/Appx/Debug/x64/Microsoft.VCLibs.x64.Debug.14.00.appx', 'Microsoft.NET.CoreRuntime/1.1/AppX/x64/Microsoft.NET.CoreRuntime.1.1.appx')) {
+            Add-AppxPackage -Path (Join-Path $sdk $framework) -ErrorAction Stop
+          }
       - name: Verify local Quick ask, artifact delivery, native activation and desktop settings
         shell: powershell
         run: |
