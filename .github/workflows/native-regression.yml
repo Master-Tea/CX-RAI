@@ -20,13 +20,13 @@ jobs:
           ref: 714156a2e71f3232b179bb2dfa2c4f347fc5f64b
           path: RAI-Web-Source
           persist-credentials: false
-      - name: Restore the production JSON parser for executable regressions
+      - name: Restore production UWP dependencies for executable regressions
         shell: powershell
         run: |
-          $dependencyProject = Join-Path $env:RUNNER_TEMP 'CxRaiRegressionDependencies.csproj'
-          [IO.File]::WriteAllText($dependencyProject, '<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>netstandard2.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup><ItemGroup><PackageReference Include="Newtonsoft.Json" Version="13.0.3" /></ItemGroup></Project>')
-          dotnet restore $dependencyProject --packages (Join-Path $env:USERPROFILE '.nuget/packages') --verbosity quiet
-          if ($LASTEXITCODE -ne 0) { throw 'Production JSON parser dependency restore failed' }
+          $vs = & "${env:ProgramFiles(x86)}/Microsoft Visual Studio/Installer/vswhere.exe" -latest -products '*' -requires Microsoft.Component.MSBuild -property installationPath | Select-Object -First 1
+          $packages = Join-Path $env:USERPROFILE '.nuget/packages'
+          & "$vs/MSBuild/Current/Bin/MSBuild.exe" 'CX RAI/CX RAI.csproj' /t:Restore /p:Configuration=Debug /p:Platform=x64 "/p:RestorePackagesPath=$packages" /nr:false /v:minimal /nologo
+          if ($LASTEXITCODE -ne 0) { throw 'Production UWP dependency restore failed' }
       - name: Reject invalid release evidence and exercise real localization
         shell: powershell
         run: |
